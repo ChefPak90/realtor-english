@@ -93,13 +93,14 @@ h3{font:800 18px "Noto Sans KR";margin:18px 0 4px}
 <script src="lessons.js"></script>
 <script>
 {
-const L = (window.LESSONS || []).slice().sort((a,b)=>b.date.localeCompare(a.date));
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 /* ---------- 날짜 ---------- */
 const ymd = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const TODAY = ymd(new Date());
+// 미리 만들어 둔 앞날 연습은 그날이 될 때까지 숨긴다
+const L = (window.LESSONS || []).filter(x=>x.date<=TODAY).sort((a,b)=>b.date.localeCompare(a.date));
 const addDays = (s,n) => {const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return ymd(d)};
 
 /* ---------- 연습 항목 목록 (복습에 쓰임) ---------- */

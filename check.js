@@ -29,4 +29,8 @@ for (const D of L || []) {
   }
 }
 if (err.length) { console.log('FAIL\n' + err.join('\n')); process.exit(1); }
-console.log('OK · ' + L.length + '일 · 단어 ' + words.size + '개 · 최근 ' + [...dates].sort().pop());
+const d = new Date(), today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const missing = [];
+for (let i = 0; i < 7; i++) { const x = new Date(today + 'T12:00:00'); x.setDate(x.getDate() + i); const s = x.toISOString().slice(0, 10); if (!dates.has(s)) missing.push(s); }
+console.log('OK · ' + L.length + '일 · 단어 ' + words.size + '개 · 가장 늦은 날 ' + [...dates].sort().pop() +
+  (missing.length ? ' · 앞으로 7일 중 빠진 날: ' + missing.join(', ') : ' · 앞으로 7일 모두 있음'));
