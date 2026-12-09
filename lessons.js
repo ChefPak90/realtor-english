@@ -3,6 +3,50 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-15",
+  title: "모기지·금융 — 사전승인과 다운페이먼트",
+  sentences: [
+    {src:"Claude 초안", en:"Have you been pre-approved for a mortgage yet?", ko:"모기지 사전승인은 이미 받으셨나요?", tip:"<b>MOR</b>-gij · mortgage의 t는 소리 안 남"},
+    {src:"Claude 초안", en:"I'd recommend speaking with a mortgage broker before we start looking.", ko:"집을 보러 다니기 전에 모기지 브로커와 상담해 보시길 권해요.", tip:"<b>BROH</b>-ker · broker의 r을 또렷이"},
+    {src:"Claude 초안", en:"How much are you planning to put down?", ko:"다운페이먼트는 얼마쯤 생각하세요?", tip:"put <b>DOWN</b> · put의 t는 가볍게 붙여서"},
+    {src:"Claude 초안", en:"The lender will send an appraiser to value the home.", ko:"대출 기관이 감정사를 보내 집값을 평가할 거예요.", tip:"uh-<b>PRAY</b>-zer · appraiser의 pr을 p-r로 끊지 않기"},
+    {src:"Claude 초안", en:"Please send me the approval letter as soon as you get it.", ko:"승인서를 받는 대로 저한테 보내 주세요.", tip:"uh-<b>PROO</b>-vul <b>LET</b>-er · letter의 tt는 가볍게"}
+  ],
+  words: [
+    {w:"pre-approval", say:"pree-uh-<b>PROO</b>-vul", mean:"모기지 사전승인 — 대출 가능한 한도를 미리 확인받는 것", src:"Claude 초안",
+      ex:[["A pre-approval shows sellers that you're serious.","사전승인이 있으면 셀러에게 진지한 바이어라는 걸 보여 줄 수 있어요."],["Is your pre-approval still valid?","사전승인이 아직 유효한가요?"]]},
+    {w:"down payment", say:"<b>DOWN</b> <b>PAY</b>-ment", mean:"계약 시 처음 내는 자기 자금 (다운페이먼트)", src:"Claude 초안",
+      ex:[["Where is the down payment coming from?","다운페이먼트는 어디서 나오나요?"],["Your down payment will be due on closing day.","다운페이먼트는 클로징 날에 필요해요."]]},
+    {w:"appraisal", say:"uh-<b>PRAY</b>-zul", mean:"감정 평가 — 대출 기관이 집값을 확인하는 절차", src:"Claude 초안",
+      ex:[["The appraisal came in right on the price.","감정가가 거래 가격과 딱 맞게 나왔어요."],["We're waiting on the appraisal before the approval.","승인 전에 감정 결과를 기다리고 있어요."]]},
+    {w:"mortgage broker", say:"<b>MOR</b>-gij <b>BROH</b>-ker", mean:"모기지 브로커 — 여러 대출 기관 중에서 조건을 비교해 주는 중개인", src:"Claude 초안",
+      ex:[["I can introduce you to a mortgage broker.","모기지 브로커를 소개해 드릴 수 있어요."],["Her mortgage broker is very responsive.","그분 모기지 브로커는 응답이 빨라요."]]},
+    {w:"lender", say:"<b>LEN</b>-der", mean:"대출 기관 — 은행 등 돈을 빌려주는 곳", src:"Claude 초안",
+      ex:[["The lender needs one more document from you.","대출 기관에서 서류 하나가 더 필요하대요."],["Which lender are you working with?","어느 대출 기관과 진행 중이세요?"]]},
+    {w:"rate hold", say:"<b>RAYT</b> <b>HOHLD</b>", mean:"금리 보장 — 정해진 기간 동안 승인 때 금리를 유지해 주는 것", src:"Claude 초안",
+      ex:[["Does your pre-approval include a rate hold?","사전승인에 금리 보장이 포함돼 있나요?"],["The rate hold gives you some peace of mind.","금리 보장이 있으면 마음이 한결 놓여요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 바이어의 대출 상황 확인", src:"Claude 초안", other:"Mike", lines:[
+      ["Mike","Hi Kay, thanks for the offer. Are your buyers pre-approved?","안녕하세요 Kay, 오퍼 감사해요. 바이어분들 사전승인은 받으셨어요?"],
+      ["Kay","Yes, they have a pre-approval, and I can send you the letter.","네, 사전승인이 있고 승인서를 보내드릴 수 있어요."],
+      ["Mike","Great. Is the offer conditional on financing?","좋아요. 오퍼에 파이낸싱 조건이 들어 있나요?"],
+      ["Kay","It is, for three business days. The lender is booking the appraisal.","네, 영업일 사흘이에요. 대출 기관이 감정을 잡고 있어요."],
+      ["Mike","Is the down payment already in their account?","다운페이먼트는 이미 계좌에 있나요?"],
+      ["Kay","Yes, and the deposit is ready. I'll confirm receipt with you once it's in.","네, 디파짓도 준비됐어요. 들어오면 받았다고 확인해 드릴게요."],
+      ["Mike","Perfect. Let me know if the dates need to be flexible.","좋아요. 날짜를 조정해야 하면 알려 주세요."]]},
+    {name:"고객 상담 — 집 보기 전 대출 준비", src:"Claude 초안", other:"Sarah", lines:[
+      ["Sarah","We want to start looking at houses this month.","이번 달부터 집을 보러 다니고 싶어요."],
+      ["Kay","Great. Have you spoken with a mortgage broker?","좋아요. 모기지 브로커와 얘기해 보셨어요?"],
+      ["Sarah","Not yet. What should we ask?","아직요. 뭘 물어봐야 하죠?"],
+      ["Kay","Ask about the pre-approval and whether it comes with a rate hold.","사전승인이 어떤지, 금리 보장이 있는지 물어보세요."],
+      ["Sarah","And how much should we put down?","다운페이먼트는 얼마나 해야 해요?"],
+      ["Kay","That depends on your budget. Your broker can go over the options.","예산에 따라 달라요. 브로커가 선택지를 설명해 줄 거예요."],
+      ["Sarah","Okay. Is the appraisal something we pay attention to?","알겠어요. 감정 평가도 신경 써야 하나요?"],
+      ["Kay","Yes. If it comes in low, we may need to negotiate or add a condition.","네. 감정가가 낮게 나오면 협상하거나 조건을 넣어야 할 수 있어요."]]}
+  ]
+},
+{
   date: "2026-12-14",
   title: "리스팅 상담 — 셀러와 가격·집 단장",
   sentences: [
