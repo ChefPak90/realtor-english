@@ -90,9 +90,8 @@ h3{font:800 18px "Noto Sans KR";margin:18px 0 4px}
 <div id="view"></div>
 </div></main>
 
-<script src="lessons.js"></script>
 <script>
-{
+function startApp(){
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -353,7 +352,21 @@ $('#day').innerHTML=L.map(x=>`<option>${esc(x.date)}${x.date===TODAY?' (오늘)'
 $('#day').onchange=render;
 tab = dueList().length ? 'r' : 's';
 render();
+// 홈 화면 앱은 어제 화면을 그대로 띄워 둘 수 있다 — 날짜가 바뀌었으면 새로 불러온다
+const freshIfNewDay=()=>{ if(!document.hidden && ymd(new Date())!==TODAY) location.reload(); };
+document.addEventListener('visibilitychange',freshIfNewDay);
+window.addEventListener('pageshow',freshIfNewDay);
+window.addEventListener('focus',freshIfNewDay);
+setInterval(freshIfNewDay,60000);
 }
+// 연습 파일은 매번 새로 받는다(휴대폰이 옛 파일을 들고 있지 않게)
+(function(){
+  const s=document.createElement('script');
+  s.src='lessons.js?v='+Date.now();
+  s.onload=startApp;
+  s.onerror=function(){document.getElementById('view').innerHTML='<p class="warn">연습 파일을 불러오지 못했어요. 인터넷 연결을 확인하고 앱을 닫았다가 다시 열어 주세요.</p>'};
+  document.head.appendChild(s);
+})();
 </script>
 </body>
 </html>
