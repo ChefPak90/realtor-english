@@ -4,20 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kay의 리얼터 영어 연습</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="리얼터 영어">
+<meta name="theme-color" content="#c8102e">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1b1b1b,#f2f0ec);--mute:light-dark(#5c5c5c,#a9a59f);--red:light-dark(#c8102e,#ff5a6e);--sage:light-dark(#e8efe7,#1f2a22);--line:light-dark(#e4e1dc,#2c2c2c);--card:light-dark(#fafaf8,#1c1c1c);--rec:light-dark(#d62828,#ff6b6b)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1b1b1b,#f2f0ec);--mute:light-dark(#5c5c5c,#a9a59f);--red:light-dark(#c8102e,#ff5a6e);--sage:light-dark(#e8efe7,#1f2a22);--line:light-dark(#e4e1dc,#2c2c2c);--card:light-dark(#fafaf8,#1c1c1c);--rec:light-dark(#d62828,#ff6b6b);--ok:light-dark(#2f7d32,#7bd17f);--mid:light-dark(#a86b00,#f0b648)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif}
 .band{padding:18px max(5vw,16px)}
 .wrap{max-width:860px;margin:0 auto}
-header{background:var(--red);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 24px)}
-h1{font:800 clamp(28px,6vw,40px)/1.05 Figtree,"Noto Sans KR",sans-serif;margin:0 0 8px;letter-spacing:-.02em}
-header select{font:600 16px "Noto Sans KR";padding:8px 10px;border-radius:10px;border:0;max-width:100%}
-.player{position:sticky;top:0;z-index:5;background:var(--sage);border-bottom:1px solid var(--line)}
+header{background:var(--red);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 20px)}
+h1{font:800 clamp(26px,6vw,38px)/1.05 Figtree,"Noto Sans KR",sans-serif;margin:0 0 6px;letter-spacing:-.02em}
+.today{margin:0 0 10px;opacity:.95}
+header select{font:600 15px "Noto Sans KR";padding:7px 10px;border-radius:10px;border:0;max-width:100%}
+.player{position:sticky;top:0;z-index:5;background:var(--sage);border-bottom:1px solid var(--line);padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:10px}
 .player .wrap{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
-.now-en{font:700 18px/1.3 Figtree,sans-serif}.now-ko{color:var(--mute);font-size:14px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.now-en{font:700 17px/1.3 Figtree,sans-serif}.now-ko{color:var(--mute);font-size:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tabs button{border-color:#fff;color:#fff;background:transparent}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--red)}
 button{font:600 15px "Noto Sans KR",sans-serif;border-radius:999px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);min-height:44px;padding:0 14px;cursor:pointer}
 button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -26,7 +35,8 @@ button:disabled{opacity:.35;cursor:default}
 .recbtn{border-color:var(--rec);color:var(--rec)}
 .recbtn.on{background:var(--rec);color:#fff;animation:pulse 1s infinite}
 @keyframes pulse{50%{opacity:.6}}
-h2{font:800 24px/1.15 Figtree,"Noto Sans KR",sans-serif;margin:22px 0 4px}
+h2{font:800 23px/1.15 Figtree,"Noto Sans KR",sans-serif;margin:22px 0 4px}
+h3{font:800 18px "Noto Sans KR";margin:18px 0 4px}
 .sub{color:var(--mute);margin:0 0 10px;font-size:15px}
 .item{padding:14px 0;border-top:1px solid var(--line)}
 .item.on{background:var(--sage);margin-inline:-12px;padding-inline:12px;border-radius:10px}
@@ -38,52 +48,96 @@ h2{font:800 24px/1.15 Figtree,"Noto Sans KR",sans-serif;margin:22px 0 4px}
 .ex{margin-top:8px;padding-left:12px;border-left:3px solid var(--line)}
 .ex .en{font-size:16px}
 .who{font:800 13px Figtree;color:var(--red)}.who.o{color:var(--mute)}
-.src{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}
+.src{display:inline-block;font:500 12px "Noto Sans KR";color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}
 .ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.ctl button{min-height:40px;font-size:14px;padding:0 12px}
-.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:24px 0;font-size:15px}
+.ctl button{min-height:42px;font-size:14px;padding:0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.card .q{font:700 20px/1.4 "Noto Sans KR"}
+.card .kind{font-size:13px;color:var(--mute);margin-bottom:6px}
+.ans{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.rate{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.rate button{border-radius:12px;min-height:56px;line-height:1.2}
+.rate .r0{border-color:var(--rec);color:var(--rec)}.rate .r1{border-color:var(--mid);color:var(--mid)}.rate .r2{border-color:var(--ok);color:var(--ok)}
+.rate small{display:block;font-weight:400;font-size:12px}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden;margin:6px 0 2px}.bar i{display:block;height:100%;background:var(--ok)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:20px 0;font-size:15px}
+.how ol{padding-left:22px}.how li{margin:6px 0}
 .warn{color:var(--red);font-weight:600}
-@media(max-width:600px){.player .wrap{grid-template-columns:1fr}}
+@media(max-width:600px){.player .wrap{grid-template-columns:1fr}.tabs button{flex:1 1 40%;padding:0 8px;font-size:14px}}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
 <h1>Kay의 리얼터 영어 연습</h1>
+<p class="today" id="plan"></p>
 <label>날짜 <select id="day"></select></label>
-<div class="tabs" role="tablist">
-<button data-tab="s" aria-pressed="true">① 읽고 녹음</button>
-<button data-tab="w" aria-pressed="false">② 업무 단어·예문</button>
-<button data-tab="d" aria-pressed="false">③ 대화 연습</button>
+<div class="tabs">
+<button data-tab="r" aria-pressed="false">⓪ 복습 <span id="dueN"></span></button>
+<button data-tab="s" aria-pressed="false">① 읽고 녹음</button>
+<button data-tab="w" aria-pressed="false">② 단어·예문</button>
+<button data-tab="d" aria-pressed="false">③ 대화</button>
+<button data-tab="h" aria-pressed="false">📱 사용법</button>
 </div>
 </div></header>
 
 <div class="player band"><div class="wrap">
-<div><div class="now-en" id="nowEn">▶ 원어민 듣기 · ● 내 목소리 녹음 · ⇄ 둘을 이어 듣기</div><div class="now-ko" id="nowKo">휴대폰 무음 모드를 꺼 주세요</div></div>
+<div><div class="now-en" id="nowEn">▶ 원어민 · ● 녹음 · ⇄ 원어민→나</div><div class="now-ko" id="nowKo">아이폰은 옆 무음 스위치를 꺼야 소리가 납니다</div></div>
 <div class="ctl" style="margin:0"><button id="spd" aria-pressed="false">천천히</button><button id="stop">■ 정지</button></div>
 </div></div>
 
 <main class="band"><div class="wrap">
 <p class="warn" id="noMic" hidden></p>
 <div id="view"></div>
-<div class="note">
-<b>녹음은 이 기기 안에만 저장됩니다.</b> 인터넷(GitHub)에는 올라가지 않아요. 같은 줄을 다시 녹음하면 이전 녹음은 지워집니다.<br>
-<b>꼬리표</b> — 「12/8 듣기」: 12월 8일 듣기 페이지에 있던 내용 · 「Claude 초안」: 새로 쓴 뜻·예문·대화(확인 전).
-</div>
 </div></main>
 
 <script src="lessons.js"></script>
 <script>
 {
-const L = window.LESSONS || [];
+const L = (window.LESSONS || []).slice().sort((a,b)=>b.date.localeCompare(a.date));
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const strip = s => String(s).replace(/<[^>]+>/g,'');
+
+/* ---------- 날짜 ---------- */
+const ymd = d => d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const TODAY = ymd(new Date());
+const addDays = (s,n) => {const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+n);return ymd(d)};
+
+/* ---------- 연습 항목 목록 (복습에 쓰임) ---------- */
+const keyOf=(day,id)=>day+'|'+id;
+const ITEMS = {};
+L.forEach(D=>{
+  D.sentences.forEach((s,i)=>ITEMS[keyOf(D.date,'s'+i)]={kind:'문장',q:s.ko,en:s.en,tip:s.tip,day:D.date});
+  D.words.forEach((w,i)=>{
+    ITEMS[keyOf(D.date,'w'+i)]={kind:'단어',q:w.mean,en:w.w,tip:w.say,day:D.date};
+    w.ex.forEach((e,j)=>ITEMS[keyOf(D.date,'w'+i+'e'+j)]={kind:'예문 · '+w.w,q:e[1],en:e[0],day:D.date});
+  });
+  D.dialogues.forEach((g,gi)=>g.lines.forEach((ln,i)=>{ if(ln[0]==='Kay') ITEMS[keyOf(D.date,'d'+gi+'_'+i)]={kind:'대화 · '+g.name,q:ln[2],en:ln[1],day:D.date,prev:i?g.lines[i-1]:null}; }));
+});
+
+/* ---------- 간격 반복 ----------
+   처음 연습한 다음 날 → 3일 → 7일 → 16일 → 35일 → 80일 뒤 다시 나온다 (약 2.2배씩 늘어남).
+   「몰랐어요」는 내일 처음부터, 「헷갈려요」는 같은 간격을 한 번 더, 「알았어요」는 다음 간격으로. */
+const GAPS=[1,3,7,16,35,80];
+const MAX_REVIEW=20;
+const SRS_KEY='kay-srs-v1';
+let srs={}; try{srs=JSON.parse(localStorage.getItem(SRS_KEY)||'{}')}catch(e){}
+const saveSrs=()=>{try{localStorage.setItem(SRS_KEY,JSON.stringify(srs))}catch(e){}};
+function enroll(k){ if(ITEMS[k]&&!srs[k]){srs[k]={box:0,due:addDays(TODAY,1),first:TODAY,n:0};saveSrs();updateCounts()} }
+function rate(k,r){
+  const s=srs[k]||{box:0,first:TODAY,n:0};
+  if(r===0) s.box=0; else if(r===2) s.box=Math.min(s.box+1,GAPS.length-1);
+  s.due=addDays(TODAY, r===0?1:GAPS[s.box]); s.n=(s.n||0)+1; s.last=TODAY; s.lastR=r;
+  srs[k]=s; saveSrs();
+}
+const dueList=()=>Object.keys(srs).filter(k=>ITEMS[k]&&srs[k].due<=TODAY&&srs[k].last!==TODAY).sort((a,b)=>srs[a].due.localeCompare(srs[b].due)||srs[a].box-srs[b].box);
+const doneToday=()=>Object.keys(srs).filter(k=>srs[k].last===TODAY).length;
 
 /* ---------- 녹음 저장소 (IndexedDB) ---------- */
-let dbp = new Promise((ok,no)=>{const r=indexedDB.open('kay-english',1);r.onupgradeneeded=()=>r.result.createObjectStore('rec');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const dbp = new Promise((ok,no)=>{const r=indexedDB.open('kay-english',1);r.onupgradeneeded=()=>r.result.createObjectStore('rec');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const dbGet = k => dbp.then(db=>new Promise(ok=>{const q=db.transaction('rec').objectStore('rec').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}));
 const dbPut = (k,v) => dbp.then(db=>new Promise(ok=>{const t=db.transaction('rec','readwrite');t.objectStore('rec').put(v,k);t.oncomplete=ok}));
 const dbDel = k => dbp.then(db=>new Promise(ok=>{const t=db.transaction('rec','readwrite');t.objectStore('rec').delete(k);t.oncomplete=ok}));
+if(navigator.storage&&navigator.storage.persist) navigator.storage.persist().catch(()=>{});
 
 /* ---------- 원어민 음성 ---------- */
 const synth = window.speechSynthesis;
@@ -131,7 +185,8 @@ async function startRec(key,btn){
   if(!navigator.mediaDevices||!window.MediaRecorder) return warn('이 브라우저에서는 녹음이 안 됩니다. 휴대폰은 Safari·Chrome 최신판으로 열어 주세요.');
   let stream;
   try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}
-  catch(e){return warn(e&&e.name==='NotFoundError'?'마이크를 찾지 못했어요. 마이크가 연결돼 있는지 봐 주세요.':'마이크 사용이 막혀 있어요. Chrome은 주소창 왼쪽 아이콘 → 마이크 「허용」, 아이폰은 설정 → Safari → 마이크 「허용」 후 다시 눌러 주세요. (Claude 앱 안의 미리보기 창은 마이크를 아예 막습니다.)')}
+  catch(e){return warn(e&&e.name==='NotFoundError'?'마이크를 찾지 못했어요. 마이크가 연결돼 있는지 봐 주세요.':'마이크 사용이 막혀 있어요. 「📱 사용법」 탭의 「마이크가 막혔을 때」를 봐 주세요. (Claude 앱 안의 미리보기 창은 마이크를 아예 막습니다.)')}
+  $('#noMic').hidden=true;
   const chunks=[]; recorder=new MediaRecorder(stream); recKey=key;
   recorder.ondataavailable=e=>e.data.size&&chunks.push(e.data);
   recorder.onstop=async()=>{
@@ -141,7 +196,7 @@ async function startRec(key,btn){
     recorder=null; recKey=null; refreshMine();
   };
   recorder.start(); btn.classList.add('on'); btn.textContent='■ 녹음 끝';
-  $('#nowEn').textContent='녹음 중… 다 읽으면 「■ 녹음 끝」'; $('#nowKo').textContent='';
+  $('#nowEn').textContent='녹음 중… 다 말하면 「■ 녹음 끝」'; $('#nowKo').textContent='';
 }
 async function refreshMine(){
   for(const b of document.querySelectorAll('[data-act=mine],[data-act=cmp],[data-act=del]')){
@@ -150,7 +205,6 @@ async function refreshMine(){
 }
 
 /* ---------- 화면 ---------- */
-const keyOf=(day,id)=>day+'|'+id;
 const ctl=(k,en,other)=>`<div class="ctl">
 <button data-act="tts" data-k="${k}" data-en="${esc(en)}" ${other?'data-other="1"':''}>▶ 원어민</button>
 <button data-act="slow" data-k="${k}" data-en="${esc(en)}">🐢</button>
@@ -160,9 +214,83 @@ ${other?'':`<button class="recbtn" data-act="rec" data-k="${k}">● 녹음</butt
 <button data-act="del" data-k="${k}" disabled aria-label="녹음 지우기">🗑</button>`}
 </div>`;
 const src=s=>s?`<span class="src">${esc(s)}</span>`:'';
-let tab='s';
+let tab=null, revShown=false;
+
+function updateCounts(){
+  const due=dueList().length, done=doneToday();
+  $('#dueN').textContent=due?`(${Math.min(due,MAX_REVIEW)})`:'';
+  const newest=L[0];
+  $('#plan').textContent = `오늘 ${TODAY.slice(5).replace('-','/')} · 복습 ${Math.min(due,MAX_REVIEW)}개 남음${done?` (${done}개 함)`:''} → 그다음 ${newest&&newest.date===TODAY?'오늘의 새 연습':'최근 연습'}`;
+}
+
+function renderReview(){
+  const due=dueList(), total=Math.min(due.length,MAX_REVIEW)+doneToday();
+  let h=`<h2>오늘의 복습</h2><p class="sub">한국어를 보고 <b>먼저 영어로 소리 내어 말한 뒤</b> 정답을 여세요. 정답을 바로 보는 것보다 떠올려 보는 쪽이 오래 남습니다.</p>`;
+  if(total) h+=`<div class="bar"><i style="width:${Math.round(doneToday()/total*100)}%"></i></div><p class="sub">${doneToday()} / ${total}</p>`;
+  if(!due.length||doneToday()>=MAX_REVIEW){
+    const enrolled=Object.keys(srs).length;
+    h+=`<div class="card"><div class="q">${enrolled?'오늘 복습 끝! 👏':'아직 복습할 것이 없어요'}</div>
+<p class="sub" style="margin-top:8px">${enrolled?'새 연습(① ② ③)으로 넘어가세요.':'① ② ③에서 ▶ 듣기나 ● 녹음을 한 줄은 내일부터 복습에 나옵니다.'}</p>
+<p class="sub">복습에 들어간 줄: ${enrolled}개</p></div>`;
+    $('#view').innerHTML=h; return;
+  }
+  const k=due[0], it=ITEMS[k], s=srs[k];
+  const prev=it.prev?`<div class="tip">상대: “${esc(it.prev[1])}”</div>`:'';
+  h+=`<div class="card item" data-k="${k}">
+<div class="kind">${esc(it.kind)} · ${it.day.slice(5).replace('-','/')} 연습 · ${s.n?`${s.n}번째 복습`:'첫 복습'}</div>
+${prev}<div class="q">${esc(it.q)}</div>
+${revShown?`<div class="ans"><div class="${it.kind==='단어'?'word':'en'}">${esc(it.en)}</div>${it.tip?`<div class="tip">${it.tip}</div>`:''}${ctl(k,it.en)}
+<div class="rate">
+<button class="r0" data-rate="0">몰랐어요<small>내일 다시</small></button>
+<button class="r1" data-rate="1">헷갈려요<small>${GAPS[s.box]}일 뒤</small></button>
+<button class="r2" data-rate="2">알았어요<small>${GAPS[Math.min(s.box+1,GAPS.length-1)]}일 뒤</small></button>
+</div></div>`:`<div class="ctl" style="margin-top:14px"><button class="recbtn" data-act="rec" data-k="${k}">● 내 답 녹음</button><button class="primary" id="reveal">정답 보기</button></div>`}
+</div>`;
+  $('#view').innerHTML=h; refreshMine();
+}
+
+function renderHow(){
+  $('#view').innerHTML=`<div class="how">
+<h2>휴대폰에서 쓰는 법</h2>
+<h3>1. 처음 한 번: 홈 화면에 아이콘 만들기</h3>
+<p><b>아이폰</b></p>
+<ol><li><b>Safari</b>로 이 주소를 엽니다: chefpak90.github.io/realtor-english</li>
+<li>아래쪽(또는 위쪽) 가운데 <b>공유 버튼</b>(네모에서 위로 화살표 ⬆️)을 누릅니다.</li>
+<li>목록을 위로 밀어 <b>「홈 화면에 추가」</b>를 누르고, 오른쪽 위 <b>「추가」</b>를 누릅니다.</li>
+<li>홈 화면에 빨간 「리얼터 영어」 아이콘이 생깁니다. <b>앞으로는 이 아이콘으로만 여세요.</b> (Safari로 열 때와 아이콘으로 열 때 녹음·복습 기록이 따로 저장됩니다.)</li></ol>
+<p><b>갤럭시(안드로이드)</b></p>
+<ol><li><b>Chrome</b>으로 위 주소를 엽니다.</li>
+<li>오른쪽 위 <b>⋮</b> → <b>「홈 화면에 추가」</b>(또는 「앱 설치」) → <b>「추가」</b>.</li></ol>
+<h3>2. 처음 녹음할 때: 마이크 허용</h3>
+<ol><li>「● 녹음」을 누르면 “마이크 접근을 허용하겠습니까?”가 뜹니다 → <b>「허용」</b>.</li>
+<li>아이폰은 하루에 한 번쯤 다시 물을 수 있어요. 그때도 「허용」.</li></ol>
+<h3>3. 매일 하는 순서 (10~15분)</h3>
+<ol><li>아이콘을 열면 맨 위에 <b>「복습 N개 남음」</b>이 보입니다.</li>
+<li><b>⓪ 복습</b>: 한국어를 보고 → 영어로 소리 내 말하기(● 녹음해도 좋음) → 「정답 보기」 → ▶ 원어민·⇄ 비교 → <b>몰랐어요 / 헷갈려요 / 알았어요</b> 중 하나.</li>
+<li><b>① 읽고 녹음</b>: 새 문장마다 ▶ 원어민 → ● 녹음 → ⇄ 원어민→나 로 이어 들으며 다른 곳 찾기.</li>
+<li><b>② 단어·예문</b>: 뜻 읽고, 단어와 예문 2개를 듣고 따라 말하기.</li>
+<li><b>③ 대화</b>: 「원어민으로 전체」로 한 번 듣고 → Kay 줄을 녹음 → 「내 목소리로 대화 듣기」.</li></ol>
+<p>①②③에서 ▶ 듣기나 ● 녹음을 누른 줄은 <b>다음 날부터 복습에 자동으로</b> 들어갑니다.</p>
+<h3>4. 소리가 안 날 때</h3>
+<ol><li>아이폰 왼쪽 옆 <b>무음 스위치</b>를 끄고(주황색이 안 보이게), 소리 크기를 올립니다.</li>
+<li>블루투스 이어폰이 연결돼 있으면 거기로 나갑니다.</li></ol>
+<h3>5. 마이크가 막혔을 때</h3>
+<ol><li><b>아이폰</b>: 설정 → 앱 → <b>Safari</b> → 마이크 → 「허용」 또는 「묻기」. 또는 Safari 주소창 왼쪽 <b>「가가」(aA)</b> → 웹 사이트 설정 → 마이크 → 「허용」.</li>
+<li><b>갤럭시 Chrome</b>: 주소창 왼쪽 아이콘 → 권한 → 마이크 → 허용.</li></ol>
+<h3>6. 알아 두기</h3>
+<ul><li>새 연습은 <b>매일 아침 자동으로</b> 추가됩니다. 위 날짜 칸에서 지난 날짜도 고를 수 있어요.</li>
+<li>녹음과 복습 기록은 <b>그 휴대폰 안에만</b> 저장됩니다. 휴대폰을 바꾸거나 앱 데이터를 지우면 처음부터예요.</li>
+<li>「Claude 초안」 꼬리표가 붙은 뜻·예문·대화는 박셰프 확인 전 내용입니다. 이상하면 Claude에게 알려 주세요.</li></ul>
+<div class="note"><b>복습 간격의 근거</b> — 배운 것은 처음 하루 이틀 사이에 가장 빨리 잊히고(에빙하우스의 망각 곡선), 같은 횟수라도 몰아서 하기보다 간격을 두고 나눠 할 때 오래 남으며(간격 효과), 답을 보기 전에 스스로 떠올려 보는 쪽이 다시 읽는 것보다 오래 남는다(인출 연습)는 연구들을 따랐습니다. 간격 1·3·7·16·35·80일은 그 연구를 바탕으로 Claude가 정한 값이고, 연구에 나온 그대로의 숫자는 아닙니다.</div>
+</div>`;
+}
+
 function render(){
-  stopAll();
+  stopAll(); updateCounts();
+  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));
+  $('#day').closest('label').hidden = (tab==='r'||tab==='h');
+  if(tab==='r') return renderReview();
+  if(tab==='h') return renderHow();
   const D=L[$('#day').selectedIndex]; if(!D){$('#view').innerHTML='<p>연습할 날짜가 없습니다.</p>';return}
   const d=D.date; let h='';
   if(tab==='s'){
@@ -170,9 +298,9 @@ function render(){
     D.sentences.map((s,i)=>{const k=keyOf(d,'s'+i);return `<div class="item" data-k="${k}">
 <div class="en">${esc(s.en)}${src(s.src)}</div><div class="ko">${esc(s.ko)}</div><div class="tip">${s.tip||''}</div>${ctl(k,s.en)}</div>`}).join('');
   }else if(tab==='w'){
-    h=`<h2>리얼터 업무 단어</h2><p class="sub">뜻과 예문 2개. 단어도 예문도 하나씩 녹음해 보세요. 뜻·예문은 Claude 초안입니다.</p>`+
+    h=`<h2>리얼터 업무 단어</h2><p class="sub">뜻과 예문 2개. 단어도 예문도 하나씩 따라 말하고 녹음해 보세요.</p>`+
     D.words.map((w,i)=>{const k=keyOf(d,'w'+i);return `<div class="item" data-k="${k}">
-<div class="word">${esc(w.w)}</div><div class="tip">${w.say}</div><div class="mean">${esc(w.mean)}</div>${ctl(k,w.w)}
+<div class="word">${esc(w.w)}${src(w.src||'Claude 초안')}</div><div class="tip">${w.say}</div><div class="mean">${esc(w.mean)}</div>${ctl(k,w.w)}
 ${w.ex.map((e,j)=>{const kk=keyOf(d,'w'+i+'e'+j);return `<div class="ex item" data-k="${kk}"><div class="en">${j+1}. ${esc(e[0])}</div><div class="ko">${esc(e[1])}</div>${ctl(kk,e[0])}</div>`}).join('')}
 </div>`}).join('');
   }else{
@@ -190,6 +318,7 @@ async function runDialogue(gi,useMine){
   for(let i=0;i<g.lines.length;i++){
     if(my!==runId) return;
     const ln=g.lines[i], k=keyOf(D.date,'d'+gi+'_'+i), other=ln[0]!=='Kay';
+    if(!other) enroll(k);
     show(ln[1],ln[2],k);
     const mine=(!other&&useMine)?await dbGet(k):null;
     if(mine) await playBlob(mine);
@@ -201,9 +330,13 @@ async function runDialogue(gi,useMine){
 }
 document.addEventListener('click',async e=>{
   const t=e.target.closest('[data-tab]');
-  if(t){tab=t.dataset.tab;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b===t));render();return}
+  if(t){tab=t.dataset.tab;revShown=false;render();window.scrollTo(0,0);return}
+  if(e.target.closest('#reveal')){revShown=true;stopAll();renderReview();const it=ITEMS[dueList()[0]];if(it){show(it.en,it.q,'');speak(it.en)}return}
+  const rb=e.target.closest('[data-rate]');
+  if(rb){const k=dueList()[0];if(k){rate(k,+rb.dataset.rate)};revShown=false;render();return}
   const b=e.target.closest('button[data-act]'); if(!b) return;
   const a=b.dataset.act, k=b.dataset.k, en=b.dataset.en;
+  if(tab!=='r'&&k&&(a==='tts'||a==='slow'||a==='rec')) enroll(k);
   if(a==='rec'){ if(recorder&&recKey===k){recorder.stop();return} stopAll(); startRec(k,b); return }
   stopAll(); const my=runId;
   if(a==='tts'||a==='slow'){show(en,'',k);await speak(en,{other:!!b.dataset.other,forceSlow:a==='slow'})}
@@ -215,8 +348,9 @@ document.addEventListener('click',async e=>{
 });
 $('#stop').onclick=()=>{stopAll();show('정지했어요','')};
 $('#spd').onclick=()=>{slow=!slow;$('#spd').setAttribute('aria-pressed',slow)};
-$('#day').innerHTML=L.map(x=>`<option>${esc(x.date)} · ${esc(x.title)}</option>`).join('');
+$('#day').innerHTML=L.map(x=>`<option>${esc(x.date)}${x.date===TODAY?' (오늘)':''} · ${esc(x.title)}</option>`).join('');
 $('#day').onchange=render;
+tab = dueList().length ? 'r' : 's';
 render();
 }
 </script>
