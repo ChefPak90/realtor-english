@@ -3,6 +3,275 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-14",
+  title: "리스팅 상담 — 셀러와 가격·집 단장",
+  sentences: [
+    {src:"Claude 초안", en:"Thanks for having me over. Could you show me around first?", ko:"초대해 주셔서 감사해요. 먼저 집 좀 둘러볼 수 있을까요?", tip:"<b>SHOW</b> me a-<b>ROUND</b> · Thanks의 th는 혀끝을 이 사이에"},
+    {src:"Claude 초안", en:"I've prepared a market analysis based on recent sales nearby.", ko:"근처 최근 거래를 바탕으로 시장 분석을 준비했어요.", tip:"a-<b>NAL</b>-uh-sis · sales는 '세일즈'처럼 끝이 z 소리"},
+    {src:"Claude 초안", en:"If we price it right, we'll get more people through the door.", ko:"가격을 잘 잡으면 보러 오는 사람이 늘어요.", tip:"<b>PRICE</b> it <b>RIGHT</b> · right는 입술을 둥글게 시작하는 R"},
+    {src:"Claude 초안", en:"A little decluttering will make the rooms look much bigger.", ko:"짐을 조금만 정리해도 방이 훨씬 넓어 보여요.", tip:"dee-<b>KLUT</b>-er-ing · rooms를 looms처럼 하지 않기"},
+    {src:"Claude 초안", en:"We'll book the photographer once the staging is done.", ko:"스테이징이 끝나면 사진 촬영을 예약할게요.", tip:"fuh-<b>TOG</b>-ruh-fer · photo와 강세 자리가 다름"}
+  ],
+  words: [
+    {w:"market analysis", say:"<b>MAR</b>-kit uh-<b>NAL</b>-uh-sis", mean:"시장 분석 (CMA) — 비슷한 집 거래를 비교해 가격을 잡는 자료", src:"Claude 초안",
+      ex:[["I'll walk you through the market analysis.","시장 분석 자료를 차근차근 설명해 드릴게요."],["Can I send you an updated market analysis next week?","다음 주에 새로 업데이트한 시장 분석을 보내드릴까요?"]]},
+    {w:"comparables", say:"<b>KOM</b>-pruh-bulz", mean:"비교 매물 — 줄여서 comps", src:"Claude 초안",
+      ex:[["These three comparables sold in the last two months.","이 비교 매물 세 곳은 최근 두 달 안에 팔렸어요."],["The closest comparable has a finished basement.","가장 비슷한 비교 매물은 지하가 마감돼 있어요."]]},
+    {w:"list price", say:"<b>LIST</b> price", mean:"리스팅 가격 — 시장에 내놓는 가격", src:"Claude 초안",
+      ex:[["Let's agree on a list price today.","오늘 리스팅 가격을 정해 봐요."],["The list price is only part of the strategy.","리스팅 가격은 전략의 일부일 뿐이에요."]]},
+    {w:"staging", say:"<b>STAY</b>-jing", mean:"집 꾸미기 — 잘 팔리도록 가구·소품을 배치하는 것", src:"Claude 초안",
+      ex:[["Staging helps buyers picture themselves living here.","스테이징을 하면 바이어가 여기 사는 모습을 그리기 쉬워요."],["I can recommend a staging company.","스테이징 업체를 추천해 드릴 수 있어요."]]},
+    {w:"declutter", say:"dee-<b>KLUT</b>-er", mean:"짐을 치워 깔끔하게 하다", src:"Claude 초안",
+      ex:[["Could you declutter the kitchen counters before the photos?","사진 찍기 전에 주방 조리대 위를 정리해 주실래요?"],["We should declutter the front hall first.","현관부터 먼저 정리하는 게 좋겠어요."]]},
+    {w:"curb appeal", say:"<b>KURB</b> uh-peel", mean:"밖에서 본 첫인상", src:"Claude 초안",
+      ex:[["Fresh mulch would really add curb appeal.","새 멀치를 깔면 첫인상이 확 좋아져요."],["This house has great curb appeal.","이 집은 밖에서 보는 첫인상이 아주 좋아요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 새 리스팅 미리 알리기", src:"Claude 초안", other:"Jason", lines:[
+      ["Kay","Hi Jason, it's Kay. I have a new listing coming up this week.","안녕하세요 제이슨, Kay예요. 이번 주에 새 리스팅이 나와요."],
+      ["Jason","Oh nice. What can you tell me about it?","오, 좋네요. 어떤 집이에요?"],
+      ["Kay","It's a detached home on a cul-de-sac, in a quiet neighbourhood.","막다른 골목에 있는 단독주택이고, 조용한 동네예요."],
+      ["Jason","My buyers might like that. Do you have the list price yet?","제 바이어가 좋아할 수도 있겠네요. 리스팅 가격은 나왔어요?"],
+      ["Kay","Not yet. I'm still going over the comparables with the seller.","아직요. 셀러와 비교 매물을 검토하는 중이에요."],
+      ["Jason","When can we see it?","언제 볼 수 있어요?"],
+      ["Kay","Showings start Friday. The lockbox will be on the side door.","쇼잉은 금요일부터예요. lockbox는 옆문에 둘게요."]]},
+    {name:"셀러 상담 — 집에서 가격과 준비 이야기", src:"Claude 초안", other:"Emily", lines:[
+      ["Emily","So what do you think we should do before listing?","내놓기 전에 뭘 해야 할까요?"],
+      ["Kay","First, let's declutter. Then we can talk about staging.","먼저 짐부터 정리해요. 그다음에 스테이징을 이야기하죠."],
+      ["Emily","Do we really need staging?","스테이징이 꼭 필요해요?"],
+      ["Kay","Not every room. The living room and the front entrance matter most.","모든 방은 아니에요. 거실과 현관이 가장 중요해요."],
+      ["Emily","What about the outside?","바깥은요?"],
+      ["Kay","A little yard work will help your curb appeal.","마당을 조금만 손봐도 첫인상이 좋아져요."],
+      ["Emily","And the price?","가격은요?"],
+      ["Kay","Here's the market analysis. Buyers also pay attention to the ravine behind you.","여기 시장 분석이에요. 바이어들은 뒤쪽 ravine도 눈여겨봐요."],
+      ["Emily","Okay. Let me talk it over with my husband tonight.","알겠어요. 오늘 밤 남편과 상의해 볼게요."]]}
+  ]
+},
+{
+  date: "2026-12-13",
+  title: "콘도 — 관리비·서류·주차와 창고",
+  sentences: [
+    {src:"Claude 초안", en:"What's included in the maintenance fees?", ko:"관리비에 뭐가 포함돼 있나요?", tip:"<b>MAIN</b>-tuh-nunss · fees의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"Does the unit come with a parking spot and a locker?", ko:"이 유닛에 주차 자리와 창고가 딸려 있나요?", tip:"<b>PAR</b>-king · <b>LOK</b>-er · locker를 rocker처럼 하지 않기"},
+    {src:"Claude 초안", en:"We'll have your lawyer review the status certificate.", ko:"status certificate는 변호사가 검토하게 할게요.", tip:"ser-<b>TIF</b>-uh-kit · review의 v는 B가 아님"},
+    {src:"Claude 초안", en:"You'll need to book the elevator before moving day.", ko:"이사 날 전에 엘리베이터를 예약하셔야 해요.", tip:"<b>EL</b>-uh-vay-ter · v는 윗니를 아랫입술에"},
+    {src:"Claude 초안", en:"Let me check with property management and get back to you.", ko:"관리사무소에 확인하고 다시 연락드릴게요.", tip:"<b>PROP</b>-er-tee <b>MAN</b>-ij-ment · get back to you는 이어서"}
+  ],
+  words: [
+    {w:"maintenance fees", say:"<b>MAIN</b>-tuh-nunss feez", mean:"콘도 관리비", src:"Claude 초안",
+      ex:[["Are utilities part of the maintenance fees?","공과금이 관리비에 포함되나요?"],["The maintenance fees cover the common areas.","관리비로 공용 공간을 관리해요."]]},
+    {w:"status certificate", say:"<b>STAT</b>-us ser-<b>TIF</b>-uh-kit", mean:"콘도 현황 증명서 — 건물 재정·규정 등을 담은 서류 묶음", src:"Claude 초안",
+      ex:[["We've ordered the status certificate.","status certificate를 신청했어요."],["The lawyer is reviewing the status certificate now.","변호사가 지금 status certificate를 검토 중이에요."]]},
+    {w:"reserve fund", say:"ri-<b>ZERV</b> fund", mean:"수선 적립금 — 큰 수리에 대비해 건물이 모아 두는 돈", src:"Claude 초안",
+      ex:[["The building has a healthy reserve fund.","이 건물은 수선 적립금이 넉넉해요."],["Your lawyer will look at the reserve fund.","변호사가 수선 적립금을 살펴볼 거예요."]]},
+    {w:"locker", say:"<b>LOK</b>-er", mean:"콘도 개인 창고", src:"Claude 초안",
+      ex:[["The locker is on the same level as your parking spot.","창고는 주차 자리와 같은 층에 있어요."],["Is the locker owned or rented?","창고는 소유인가요, 빌리는 건가요?"]]},
+    {w:"property management", say:"<b>PROP</b>-er-tee <b>MAN</b>-ij-ment", mean:"건물 관리 회사·관리사무소", src:"Claude 초안",
+      ex:[["Property management handles the elevator bookings.","엘리베이터 예약은 관리사무소에서 받아요."],["I'll email property management about the fob.","출입 카드 건은 관리사무소에 메일 보낼게요."]]},
+    {w:"concierge", say:"kon-see-<b>AIRZH</b>", mean:"콘도 로비 안내·보안 직원", src:"Claude 초안",
+      ex:[["Please sign in with the concierge.","concierge에게 방문 등록해 주세요."],["The concierge is available around the clock.","concierge는 24시간 있어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터에게 질문 — 콘도 리스팅", src:"Claude 초안", other:"Priya", lines:[
+      ["Kay","Hi Priya, a quick question about your condo listing.","안녕하세요 프리야, 콘도 리스팅 관련해서 간단히 여쭐게요."],
+      ["Priya","Sure, go ahead.","네, 말씀하세요."],
+      ["Kay","Does it include parking and a locker?","주차와 창고가 포함되나요?"],
+      ["Priya","One parking spot, yes. No locker, unfortunately.","주차 한 자리는 있어요. 아쉽게도 창고는 없어요."],
+      ["Kay","Got it. And are utilities included in the maintenance fees?","알겠어요. 공과금은 관리비에 포함돼요?"],
+      ["Priya","Water and heat are included, but hydro is extra.","수도와 난방은 포함이고 전기는 별도예요."],
+      ["Kay","Thanks. If we make an offer, can the closing date be flexible?","감사해요. 저희가 오퍼를 넣으면 클로징 날짜는 조정 가능할까요?"],
+      ["Priya","The seller can be flexible by a couple of weeks.","셀러가 2주 정도는 맞춰 줄 수 있어요."]]},
+    {name:"쇼잉 — 바이어와 콘도 둘러보기", src:"Claude 초안", other:"Daniel", lines:[
+      ["Kay","Let's sign in with the concierge first.","먼저 concierge에게 방문 등록할게요."],
+      ["Daniel","Sure. This lobby looks really nice.","네. 로비가 정말 좋네요."],
+      ["Kay","The amenities include a gym, a party room, and a rooftop patio.","편의시설로 헬스장, 파티룸, 옥상 테라스가 있어요."],
+      ["Daniel","Are the maintenance fees high here?","여기 관리비가 높은 편인가요?"],
+      ["Kay","They're about average for the area. I'll send you a comparison.","이 지역 평균 정도예요. 비교 자료 보내드릴게요."],
+      ["Daniel","What if the building needs a big repair?","건물에 큰 수리가 필요하면요?"],
+      ["Kay","That's why we check the reserve fund in the status certificate.","그래서 status certificate에서 수선 적립금을 확인해요."],
+      ["Daniel","Good to know. I like the commute from here too.","알아 두면 좋겠네요. 여기서 출퇴근하는 것도 마음에 들어요."]]}
+  ]
+},
+{
+  date: "2026-12-12",
+  title: "렌트 — 세입자 신청서와 집주인 답변",
+  sentences: [
+    {src:"Claude 초안", en:"My clients would like to apply for the rental on Maple Avenue.", ko:"제 고객이 Maple Avenue 렌트에 신청하고 싶어 하세요.", tip:"<b>REN</b>-tul · apply의 p와 rental의 R을 또렷이"},
+    {src:"Claude 초안", en:"Could you send the credit report and an employment letter?", ko:"신용 보고서와 재직 증명서를 보내 주시겠어요?", tip:"em-<b>PLOY</b>-ment · report의 p를 f로 하지 않기"},
+    {src:"Claude 초안", en:"The landlord is reviewing the application this evening.", ko:"집주인이 오늘 저녁에 신청서를 검토해요.", tip:"ap-luh-<b>KAY</b>-shun · landlord의 두 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"We'll need first and last month's rent with the offer.", ko:"오퍼와 함께 첫 달·마지막 달 렌트비가 필요해요.", tip:"<b>FIRST</b> and <b>LAST</b> · first의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"Please arrange tenant insurance before you get the keys.", ko:"열쇠 받기 전에 세입자 보험을 준비해 주세요.", tip:"<b>TEN</b>-unt in-<b>SHOOR</b>-unss · tenant는 '테넌트'"}
+  ],
+  words: [
+    {w:"rental application", say:"<b>REN</b>-tul ap-luh-<b>KAY</b>-shun", mean:"렌트 신청서", src:"Claude 초안",
+      ex:[["Please fill out the rental application completely.","렌트 신청서를 빠짐없이 작성해 주세요."],["I've attached my client's rental application.","제 고객의 렌트 신청서를 첨부했어요."]]},
+    {w:"credit report", say:"<b>KRED</b>-it ri-<b>PORT</b>", mean:"신용 보고서", src:"Claude 초안",
+      ex:[["Do you have a recent credit report?","최근 신용 보고서 있으세요?"],["The landlord will look at the credit report first.","집주인은 신용 보고서를 먼저 볼 거예요."]]},
+    {w:"employment letter", say:"em-<b>PLOY</b>-ment <b>LET</b>-er", mean:"재직 증명서", src:"Claude 초안",
+      ex:[["Could your manager sign an employment letter?","매니저분이 재직 증명서에 서명해 주실 수 있나요?"],["The employment letter should show your position and start date.","재직 증명서에는 직책과 입사일이 나와야 해요."]]},
+    {w:"first and last", say:"<b>FIRST</b> and <b>LAST</b>", mean:"첫 달과 마지막 달 렌트비", src:"Claude 초안",
+      ex:[["You can pay first and last by bank draft.","첫 달·마지막 달 비용은 bank draft로 내시면 돼요."],["The landlord has received first and last.","집주인이 첫 달·마지막 달 비용을 받았어요."]]},
+    {w:"references", say:"<b>REF</b>-run-siz", mean:"추천인 — 이전 집주인이나 직장에서 확인해 줄 사람", src:"Claude 초안",
+      ex:[["Can you provide two references?","추천인 두 분을 알려 주실 수 있나요?"],["I've already called the references.","추천인들에게는 이미 전화했어요."]]},
+    {w:"tenant insurance", say:"<b>TEN</b>-unt in-<b>SHOOR</b>-unss", mean:"세입자 보험", src:"Claude 초안",
+      ex:[["Tenant insurance protects your belongings.","세입자 보험은 본인 물건을 보호해 줘요."],["Could you send me proof of tenant insurance?","세입자 보험 가입 증명을 보내 주실래요?"]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 렌트 신청", src:"Claude 초안", other:"Sarah", lines:[
+      ["Kay","Hi Sarah, is your rental on Maple Avenue still available?","안녕하세요 사라, Maple Avenue 렌트 아직 가능한가요?"],
+      ["Sarah","It is, but we've had a few showings today.","네, 그런데 오늘 쇼잉이 몇 건 있었어요."],
+      ["Kay","My clients want to apply. I'll send the rental application tonight.","제 고객이 신청하려고 해요. 오늘 밤 신청서를 보낼게요."],
+      ["Sarah","Great. Please include a credit report and an employment letter.","좋아요. 신용 보고서와 재직 증명서도 넣어 주세요."],
+      ["Kay","Of course. The deposit will be first and last.","그럼요. 디파짓은 첫 달·마지막 달 비용이에요."],
+      ["Sarah","Perfect. Any references?","좋아요. 추천인은요?"],
+      ["Kay","Two of them. Could you confirm receipt once you get everything?","두 분 있어요. 다 받으시면 확인해 주실래요?"]]},
+    {name:"고객 상담 — 렌트 집 보고 나서", src:"Claude 초안", other:"Jason", lines:[
+      ["Jason","We really liked that unit. What do we do next?","그 집 정말 마음에 들었어요. 다음엔 뭘 하죠?"],
+      ["Kay","Let's fill out the rental application today.","오늘 렌트 신청서를 작성해요."],
+      ["Jason","What documents do you need?","어떤 서류가 필요해요?"],
+      ["Kay","A credit report, an employment letter, and references.","신용 보고서, 재직 증명서, 추천인이요."],
+      ["Jason","Is it close to a grocery store?","마트는 가까워요?"],
+      ["Kay","Yes, there's a plaza nearby, and your commute is short.","네, 근처에 plaza가 있고 출퇴근 거리도 짧아요."],
+      ["Jason","Can we paint the bedroom?","침실 페인트칠해도 돼요?"],
+      ["Kay","I'll ask. The landlord may be flexible if we put it in writing.","물어볼게요. 서면으로 남기면 집주인이 맞춰 줄 수도 있어요."]]}
+  ]
+},
+{
+  date: "2026-12-11",
+  title: "클로징 준비 — 마지막 방문과 열쇠",
+  sentences: [
+    {src:"Claude 초안", en:"Your closing date is coming up, so let's go over a few things.", ko:"클로징 날짜가 다가오니 몇 가지 같이 확인해요.", tip:"<b>KLOH</b>-zing · closing의 s는 z 소리"},
+    {src:"Claude 초안", en:"Can we book a final walkthrough for Thursday afternoon?", ko:"목요일 오후에 마지막 방문을 잡을 수 있을까요?", tip:"<b>WAWK</b>-throo · walk의 l은 소리 안 남"},
+    {src:"Claude 초안", en:"Remember to set up your utilities before you move in.", ko:"이사 들어가기 전에 공과금 계정을 꼭 만들어 두세요.", tip:"yoo-<b>TIL</b>-uh-teez · move의 v는 B가 아님"},
+    {src:"Claude 초안", en:"The lawyers will release the keys once the deal closes.", ko:"거래가 마감되면 변호사들이 열쇠를 넘겨줄 거예요.", tip:"ri-<b>LEESS</b> · release의 r과 l을 구분하기"},
+    {src:"Claude 초안", en:"Congratulations! You're officially the new owners.", ko:"축하드려요! 이제 정식으로 새 주인이세요.", tip:"kun-grach-uh-<b>LAY</b>-shunz · officially의 ff는 입술로"}
+  ],
+  words: [
+    {w:"closing date", say:"<b>KLOH</b>-zing date", mean:"잔금·소유권 이전 날짜", src:"Claude 초안",
+      ex:[["Is the closing date flexible?","클로징 날짜 조정이 가능한가요?"],["Let's put the closing date in your calendar.","클로징 날짜를 캘린더에 적어 두세요."]]},
+    {w:"final walkthrough", say:"<b>FY</b>-nul <b>WAWK</b>-throo", mean:"클로징 전 마지막 집 확인 방문", src:"Claude 초안",
+      ex:[["We'll test the appliances during the final walkthrough.","마지막 방문 때 가전제품을 켜 볼게요."],["The final walkthrough took about half an hour.","마지막 방문은 30분쯤 걸렸어요."]]},
+    {w:"utilities", say:"yoo-<b>TIL</b>-uh-teez", mean:"공과금 — 전기·수도·가스 등", src:"Claude 초안",
+      ex:[["Have you transferred the utilities yet?","공과금 명의 이전 하셨어요?"],["The sellers will cancel their utilities on closing day.","셀러는 클로징 날에 공과금 계정을 해지할 거예요."]]},
+    {w:"vacant possession", say:"<b>VAY</b>-kunt puh-<b>ZESH</b>-un", mean:"빈집 상태로 인도 — 사람과 짐이 모두 나간 상태", src:"Claude 초안",
+      ex:[["The buyers are expecting vacant possession.","바이어는 빈집 상태로 인도받기를 기대해요."],["Will the seller provide vacant possession on closing?","셀러가 클로징 때 집을 비워 주나요?"]]},
+    {w:"adjustments", say:"uh-<b>JUST</b>-ments", mean:"정산 항목 — 미리 낸 비용 등을 클로징 때 나눠 계산하는 것", src:"Claude 초안",
+      ex:[["Your lawyer will explain the adjustments.","변호사가 정산 항목을 설명해 드릴 거예요."],["Property taxes often show up in the adjustments.","재산세는 정산 항목에 자주 들어가요."]]},
+    {w:"key release", say:"<b>KEE</b> ri-leess", mean:"열쇠 인도", src:"Claude 초안",
+      ex:[["I'll call you as soon as I hear about key release.","열쇠 인도 연락을 받는 대로 전화드릴게요."],["Key release usually happens in the afternoon.","열쇠 인도는 보통 오후에 이뤄져요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 마지막 방문 잡기", src:"Claude 초안", other:"Daniel", lines:[
+      ["Kay","Hi Daniel, can we book the final walkthrough for Thursday?","안녕하세요 다니엘, 목요일에 마지막 방문 잡을 수 있을까요?"],
+      ["Daniel","Thursday works. Say around four?","목요일 좋아요. 4시쯤 어때요?"],
+      ["Kay","Perfect. Will the key be in the lockbox?","좋아요. 열쇠는 lockbox에 있나요?"],
+      ["Daniel","Yes, same code as before.","네, 코드는 전과 같아요."],
+      ["Kay","Great. Will the sellers be fully moved out by closing?","좋아요. 셀러분들은 클로징까지 이사를 다 마치시나요?"],
+      ["Daniel","They will. The movers are coming the day before.","네. 이삿짐센터가 전날 와요."],
+      ["Kay","Good. And the washer and dryer are part of the inclusions, right?","좋네요. 세탁기와 건조기는 포함 품목 맞죠?"],
+      ["Daniel","That's right. They're staying.","맞아요. 두고 가요."]]},
+    {name:"고객 통화 — 클로징 전 안내", src:"Claude 초안", other:"Priya", lines:[
+      ["Priya","Hi Kay, is there anything I need to do before closing?","안녕하세요 Kay, 클로징 전에 제가 할 일이 있나요?"],
+      ["Kay","Yes. Please set up your utilities and home insurance.","네. 공과금 계정과 주택 보험을 준비해 주세요."],
+      ["Priya","Okay. When do I see the lawyer?","알겠어요. 변호사는 언제 만나요?"],
+      ["Kay","Their office will contact you. Please confirm receipt of their email.","사무실에서 연락할 거예요. 메일 받으면 받았다고 답해 주세요."],
+      ["Priya","And when do I get the keys?","열쇠는 언제 받아요?"],
+      ["Kay","On closing day, usually in the afternoon.","클로징 당일, 보통 오후예요."],
+      ["Priya","I'm so excited. We love the neighbourhood.","정말 설레요. 동네가 너무 좋아요."],
+      ["Kay","You're going to enjoy it. The deal's firm, so now we just prepare.","즐겁게 지내실 거예요. 거래는 확정됐으니 이제 준비만 하면 돼요."]]}
+  ]
+},
+{
+  date: "2026-12-10",
+  title: "조건 — 인스펙션·파이낸싱·변호사 검토",
+  sentences: [
+    {src:"Claude 초안", en:"The offer is conditional on financing and a home inspection.", ko:"이 오퍼는 파이낸싱과 홈 인스펙션 조건부입니다.", tip:"kun-<b>DISH</b>-uh-nul · financing의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"Could we get access on Friday for the inspector?", ko:"금요일에 인스펙터가 들어갈 수 있을까요?", tip:"<b>AK</b>-sess · Friday의 Fr은 f 뒤에 바로 r"},
+    {src:"Claude 초안", en:"My clients need a little more time to get approval.", ko:"고객이 승인받는 데 시간이 조금 더 필요해요.", tip:"uh-<b>PROO</b>-vul · v는 B가 아님"},
+    {src:"Claude 초안", en:"We've fulfilled the financing condition, and I'll send the notice shortly.", ko:"파이낸싱 조건이 충족됐고, 통지서를 곧 보낼게요.", tip:"ful-<b>FILD</b> · ful과 fild 두 번 다 f"},
+    {src:"Claude 초안", en:"Good news. All conditions are done, so the deal is firm.", ko:"좋은 소식이에요. 조건이 다 끝나서 거래가 확정됐어요.", tip:"<b>FURM</b> · firm을 farm처럼 하지 않기"}
+  ],
+  words: [
+    {w:"home inspection", say:"<b>HOHM</b> in-<b>SPEK</b>-shun", mean:"주택 점검", src:"Claude 초안",
+      ex:[["The home inspection takes about three hours.","홈 인스펙션은 세 시간쯤 걸려요."],["I strongly recommend a home inspection.","홈 인스펙션을 꼭 받아 보시길 권해요."]]},
+    {w:"financing condition", say:"<b>FY</b>-nan-sing kun-<b>DISH</b>-un", mean:"파이낸싱 조건 — 대출이 승인돼야 진행한다는 조건", src:"Claude 초안",
+      ex:[["We'd like to include a financing condition.","파이낸싱 조건을 넣고 싶어요."],["The financing condition expires on Friday.","파이낸싱 조건 기한은 금요일까지예요."]]},
+    {w:"lawyer review", say:"<b>LOY</b>-er ri-<b>VYOO</b>", mean:"변호사 검토 (조건)", src:"Claude 초안",
+      ex:[["The offer includes a condition for lawyer review.","오퍼에 변호사 검토 조건이 들어 있어요."],["The lawyer review is still in progress.","변호사 검토는 아직 진행 중이에요."]]},
+    {w:"waive", say:"<b>WAYV</b>", mean:"조건을 포기하다 — 그 조건 없이 진행하겠다고 하는 것", src:"Claude 초안",
+      ex:[["My clients are ready to waive the inspection condition.","고객이 인스펙션 조건을 포기할 준비가 됐어요."],["Please don't waive anything until you're comfortable.","마음이 놓이기 전에는 어떤 조건도 포기하지 마세요."]]},
+    {w:"fulfil", say:"ful-<b>FIL</b>", mean:"조건을 충족하다 (캐나다 철자는 fulfil)", src:"Claude 초안",
+      ex:[["We need a few more days to fulfil the conditions.","조건을 충족하려면 며칠 더 필요해요."],["Once you fulfil this condition, we can move ahead.","이 조건을 충족하면 다음으로 넘어갈 수 있어요."]]},
+    {w:"firm", say:"<b>FURM</b>", mean:"확정된 — 남은 조건이 없는 상태", src:"Claude 초안",
+      ex:[["Is the deal firm yet?","거래 확정됐나요?"],["The seller prefers a firm offer.","셀러는 조건 없는 확정 오퍼를 더 좋아해요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 인스펙션 예약과 연장 요청", src:"Claude 초안", other:"Emily", lines:[
+      ["Kay","Hi Emily, can our inspector come Friday at ten?","안녕하세요 에밀리, 인스펙터가 금요일 10시에 가도 될까요?"],
+      ["Emily","Let me check with the seller. Ten should be fine.","셀러에게 확인할게요. 10시면 괜찮을 거예요."],
+      ["Kay","Thanks. We may also need an extension on the financing condition.","감사해요. 파이낸싱 조건 연장도 필요할 수 있어요."],
+      ["Emily","How long are you thinking?","얼마나요?"],
+      ["Kay","Two more business days. The lender is still waiting for the appraisal.","영업일 이틀 더요. 대출 기관이 아직 감정을 기다리고 있어요."],
+      ["Emily","Send me the amendment, and I'll present it to the seller.","amendment 보내 주시면 셀러에게 전달할게요."],
+      ["Kay","You'll have it within the hour. The deposit is already in.","한 시간 안에 보낼게요. 디파짓은 이미 들어갔어요."]]},
+    {name:"고객 상담 — 조건 포기 전에", src:"Claude 초안", other:"Mike", lines:[
+      ["Mike","The inspection looked okay. What happens now?","인스펙션은 괜찮아 보였어요. 이제 어떻게 되죠?"],
+      ["Kay","Read the report first. Do you have any concerns?","먼저 보고서를 읽어 보세요. 걱정되는 부분 있으세요?"],
+      ["Mike","Just the roof. The inspector said it's getting old.","지붕만요. 인스펙터가 오래돼 간대요."],
+      ["Kay","Let's get a roofer's opinion before you waive that condition.","그 조건을 포기하기 전에 지붕 업자 의견을 들어 봐요."],
+      ["Mike","Good idea. And the mortgage?","좋은 생각이에요. 모기지는요?"],
+      ["Kay","Your broker says approval is close. We'll wait for it in writing.","브로커 말로는 승인이 거의 됐대요. 서면으로 올 때까지 기다려요."],
+      ["Mike","So we're not firm yet?","그럼 아직 확정은 아닌 거죠?"],
+      ["Kay","Not yet. When the approval letter arrives, I'll confirm receipt and call you.","아직이요. 승인서가 오면 받았다고 확인하고 전화드릴게요."]]}
+  ]
+},
+{
+  date: "2026-12-09",
+  title: "협상 — 카운터 오퍼와 sign back",
+  sentences: [
+    {src:"Claude 초안", en:"The seller signed back a few minutes ago.", ko:"셀러가 몇 분 전에 수정해서 돌려보냈어요.", tip:"signed <b>BACK</b> · sign의 g는 소리 안 남"},
+    {src:"Claude 초안", en:"My clients are firm on price, but flexible on the closing.", ko:"고객은 가격은 못 바꾸지만 클로징은 조정할 수 있어요.", tip:"<b>FLEK</b>-suh-bul · flexible의 fl을 pl로 하지 않기"},
+    {src:"Claude 초안", en:"Is there any room to move on the price?", ko:"가격에서 조정할 여지가 있나요?", tip:"<b>ROOM</b> to <b>MOOV</b> · room을 loom처럼 하지 않기"},
+    {src:"Claude 초안", en:"Can we meet in the middle and wrap this up tonight?", ko:"중간에서 만나서 오늘 밤에 마무리할 수 있을까요?", tip:"<b>MID</b>-ul · wrap의 w는 소리 안 남"},
+    {src:"Claude 초안", en:"Let me take this back to my clients and call you.", ko:"고객에게 가져가 상의하고 전화드릴게요.", tip:"<b>KLY</b>-ents · take this back은 이어서"}
+  ],
+  words: [
+    {w:"sign back", say:"sign <b>BACK</b>", mean:"받은 오퍼를 고쳐 서명해 돌려보내다", src:"Claude 초안",
+      ex:[["The seller is going to sign back tonight.","셀러가 오늘 밤 수정해서 돌려보낼 거예요."],["Do you want to sign back or accept it as is?","수정해서 돌려보낼까요, 그대로 수락할까요?"]]},
+    {w:"counter-offer", say:"<b>KOWN</b>-ter <b>OF</b>-er", mean:"수정 제안 — 상대 오퍼에 다시 내는 제안", src:"Claude 초안",
+      ex:[["We just received a counter-offer.","방금 카운터 오퍼를 받았어요."],["Let's prepare a counter-offer together.","같이 카운터 오퍼를 준비해요."]]},
+    {w:"deposit", say:"dih-<b>POZ</b>-it", mean:"계약금 (디파짓)", src:"Claude 초안",
+      ex:[["The buyers can increase the deposit.","바이어가 디파짓을 올릴 수 있어요."],["Please bring the deposit by bank draft.","디파짓은 bank draft로 가져와 주세요."]]},
+    {w:"inclusions", say:"in-<b>KLOO</b>-zhunz", mean:"포함 품목 — 집과 함께 넘기는 가전·설비 등", src:"Claude 초안",
+      ex:[["Is the fridge listed in the inclusions?","냉장고가 포함 품목에 적혀 있나요?"],["We'd like to add the window coverings to the inclusions.","블라인드·커튼을 포함 품목에 넣고 싶어요."]]},
+    {w:"flexible", say:"<b>FLEK</b>-suh-bul", mean:"조정할 수 있는, 융통성 있는", src:"Claude 초안",
+      ex:[["We're flexible on the dates.","날짜는 맞춰 드릴 수 있어요."],["Is your seller flexible at all?","셀러분이 조금이라도 조정해 주실 수 있나요?"]]},
+    {w:"meet in the middle", say:"meet in the <b>MID</b>-ul", mean:"서로 양보해 중간에서 합의하다", src:"Claude 초안",
+      ex:[["Maybe both sides can meet in the middle.","양쪽이 중간에서 만날 수도 있겠어요."],["We met in the middle and got it done.","중간에서 합의해서 마무리했어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 카운터 오퍼", src:"Claude 초안", other:"Mike", lines:[
+      ["Kay","Hi Mike, did you have a chance to present our offer?","안녕하세요 마이크, 저희 오퍼 전달하셨어요?"],
+      ["Mike","I did. My seller is going to sign it back.","네. 셀러가 수정해서 돌려보낼 거예요."],
+      ["Kay","Okay. What are they looking to change?","알겠어요. 뭘 바꾸고 싶어 하세요?"],
+      ["Mike","The price, and they'd like a bigger deposit.","가격이요, 그리고 디파짓을 더 크게 원해요."],
+      ["Kay","My clients may be flexible on the deposit. The price is harder.","디파짓은 조정할 수 있을 것 같아요. 가격은 더 어려워요."],
+      ["Mike","Could they meet us in the middle?","중간에서 만날 수 있을까요?"],
+      ["Kay","I'll ask. How long is the counter irrevocable?","물어볼게요. 카운터는 언제까지 철회 불가예요?"],
+      ["Mike","Until ten o'clock tonight.","오늘 밤 10시까지요."],
+      ["Kay","Got it. Send it over, and I'll confirm receipt.","알겠어요. 보내 주시면 받았다고 확인할게요."]]},
+    {name:"고객 상담 — 카운터 오퍼 설명", src:"Claude 초안", other:"Sarah", lines:[
+      ["Kay","Sarah, we got a counter-offer from the seller.","사라, 셀러에게서 카운터 오퍼가 왔어요."],
+      ["Sarah","Oh no. Is it much higher?","어머. 많이 올랐나요?"],
+      ["Kay","It's higher, but there's still room to talk.","오르긴 했지만 아직 협상할 여지는 있어요."],
+      ["Sarah","Are the appliances still included?","가전은 그대로 포함인가요?"],
+      ["Kay","Yes, the inclusions haven't changed.","네, 포함 품목은 그대로예요."],
+      ["Sarah","We love that neighbourhood. We don't want to lose it.","그 동네가 정말 좋아요. 놓치고 싶지 않아요."],
+      ["Kay","I understand. Let's decide your top number, and I won't go past it.","이해해요. 최대 금액을 정하면 그 이상은 넘기지 않을게요."],
+      ["Sarah","Okay. Give us twenty minutes to talk.","좋아요. 20분만 상의할게요."]]}
+  ]
+},
+{
   date: "2026-12-08",
   title: "오퍼 등록 전화 · 동네·입지 단어 · 쇼잉",
   // 1) 따라 읽고 녹음하는 문장
