@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kay의 리얼터 영어 연습</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;700;800&family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1b1b1b,#f2f0ec);--mute:light-dark(#5c5c5c,#a9a59f);--red:light-dark(#c8102e,#ff5a6e);--sage:light-dark(#e8efe7,#1f2a22);--line:light-dark(#e4e1dc,#2c2c2c);--card:light-dark(#fafaf8,#1c1c1c);--rec:light-dark(#d62828,#ff6b6b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",system-ui,sans-serif}
+.band{padding:18px max(5vw,16px)}
+.wrap{max-width:860px;margin:0 auto}
+header{background:var(--red);color:#fff;padding-top:calc(env(safe-area-inset-top,0px) + 24px)}
+h1{font:800 clamp(28px,6vw,40px)/1.05 Figtree,"Noto Sans KR",sans-serif;margin:0 0 8px;letter-spacing:-.02em}
+header select{font:600 16px "Noto Sans KR";padding:8px 10px;border-radius:10px;border:0;max-width:100%}
+.player{position:sticky;top:0;z-index:5;background:var(--sage);border-bottom:1px solid var(--line)}
+.player .wrap{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+.now-en{font:700 18px/1.3 Figtree,sans-serif}.now-ko{color:var(--mute);font-size:14px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+button{font:600 15px "Noto Sans KR",sans-serif;border-radius:999px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);min-height:44px;padding:0 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:disabled{opacity:.35;cursor:default}
+.primary{background:var(--red);border-color:var(--red);color:#fff}
+.recbtn{border-color:var(--rec);color:var(--rec)}
+.recbtn.on{background:var(--rec);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.6}}
+h2{font:800 24px/1.15 Figtree,"Noto Sans KR",sans-serif;margin:22px 0 4px}
+.sub{color:var(--mute);margin:0 0 10px;font-size:15px}
+.item{padding:14px 0;border-top:1px solid var(--line)}
+.item.on{background:var(--sage);margin-inline:-12px;padding-inline:12px;border-radius:10px}
+.en{font:700 18px/1.35 Figtree,sans-serif}
+.word{font:800 22px Figtree,sans-serif}
+.ko{margin-top:2px}.tip{color:var(--mute);font-size:14px;margin-top:4px}
+.tip b{color:var(--red);font-family:Figtree}
+.mean{margin-top:4px;font-weight:600}
+.ex{margin-top:8px;padding-left:12px;border-left:3px solid var(--line)}
+.ex .en{font-size:16px}
+.who{font:800 13px Figtree;color:var(--red)}.who.o{color:var(--mute)}
+.src{display:inline-block;font-size:12px;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;vertical-align:middle}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.ctl button{min-height:40px;font-size:14px;padding:0 12px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:24px 0;font-size:15px}
+.warn{color:var(--red);font-weight:600}
+@media(max-width:600px){.player .wrap{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>Kay의 리얼터 영어 연습</h1>
+<label>날짜 <select id="day"></select></label>
+<div class="tabs" role="tablist">
+<button data-tab="s" aria-pressed="true">① 읽고 녹음</button>
+<button data-tab="w" aria-pressed="false">② 업무 단어·예문</button>
+<button data-tab="d" aria-pressed="false">③ 대화 연습</button>
+</div>
+</div></header>
+
+<div class="player band"><div class="wrap">
+<div><div class="now-en" id="nowEn">▶ 원어민 듣기 · ● 내 목소리 녹음 · ⇄ 둘을 이어 듣기</div><div class="now-ko" id="nowKo">휴대폰 무음 모드를 꺼 주세요</div></div>
+<div class="ctl" style="margin:0"><button id="spd" aria-pressed="false">천천히</button><button id="stop">■ 정지</button></div>
+</div></div>
+
+<main class="band"><div class="wrap">
+<p class="warn" id="noMic" hidden></p>
+<div id="view"></div>
+<div class="note">
+<b>녹음은 이 기기 안에만 저장됩니다.</b> 인터넷(GitHub)에는 올라가지 않아요. 같은 줄을 다시 녹음하면 이전 녹음은 지워집니다.<br>
+<b>꼬리표</b> — 「12/8 듣기」: 12월 8일 듣기 페이지에 있던 내용 · 「Claude 초안」: 새로 쓴 뜻·예문·대화(확인 전).
+</div>
+</div></main>
+
+<script src="lessons.js"></script>
+<script>
+{
+const L = window.LESSONS || [];
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const strip = s => String(s).replace(/<[^>]+>/g,'');
+
+/* ---------- 녹음 저장소 (IndexedDB) ---------- */
+let dbp = new Promise((ok,no)=>{const r=indexedDB.open('kay-english',1);r.onupgradeneeded=()=>r.result.createObjectStore('rec');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
+const dbGet = k => dbp.then(db=>new Promise(ok=>{const q=db.transaction('rec').objectStore('rec').get(k);q.onsuccess=()=>ok(q.result);q.onerror=()=>ok(null)}));
+const dbPut = (k,v) => dbp.then(db=>new Promise(ok=>{const t=db.transaction('rec','readwrite');t.objectStore('rec').put(v,k);t.oncomplete=ok}));
+const dbDel = k => dbp.then(db=>new Promise(ok=>{const t=db.transaction('rec','readwrite');t.objectStore('rec').delete(k);t.oncomplete=ok}));
+
+/* ---------- 원어민 음성 ---------- */
+const synth = window.speechSynthesis;
+let voices=[], slow=false;
+const loadV=()=>{try{voices=synth.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){}};
+if(synth){loadV();synth.onvoiceschanged=loadV}
+function pick(other){
+  const ca=voices.filter(v=>/en[-_]CA/i.test(v.lang)), us=voices.filter(v=>/en[-_]US/i.test(v.lang));
+  const pool=ca.length?ca.concat(us):(us.length?us:voices);
+  if(!pool.length) return null;
+  return other ? (pool.find((v,i)=>i>0&&/male|daniel|alex|fred|guy|david|aaron|tom/i.test(v.name))||pool[1]||pool[0]) : pool[0];
+}
+function speak(en,{other=false,forceSlow=false}={}){
+  return new Promise(ok=>{
+    if(!synth) return ok();
+    const u=new SpeechSynthesisUtterance(en), v=pick(other);
+    if(v){u.voice=v;u.lang=v.lang}else u.lang='en-CA';
+    u.rate=(forceSlow||slow)?0.72:0.95;
+    u.onend=ok;u.onerror=ok;synth.speak(u);
+  });
+}
+
+/* ---------- 재생 / 녹음 ---------- */
+let audio=null, recorder=null, recKey=null, runId=0;
+function playBlob(blob){
+  return new Promise(ok=>{
+    audio=new Audio(URL.createObjectURL(blob));
+    audio.onended=ok;audio.onerror=ok;audio.play().catch(ok);
+  });
+}
+function stopAll(){
+  runId++;
+  try{synth&&synth.cancel()}catch(e){}
+  if(audio){audio.pause();audio=null}
+  if(recorder&&recorder.state==='recording') recorder.stop();
+  document.querySelectorAll('.item.on').forEach(e=>e.classList.remove('on'));
+}
+function show(en,ko,id){
+  $('#nowEn').textContent=en; $('#nowKo').textContent=ko||'';
+  document.querySelectorAll('.item').forEach(e=>e.classList.toggle('on',e.dataset.k===id));
+}
+async function startRec(key,btn){
+  const warn=t=>{$('#noMic').hidden=false;$('#noMic').textContent=t;$('#noMic').scrollIntoView({block:'center'});$('#nowEn').textContent='녹음이 안 됐어요 — 빨간 안내를 봐 주세요';$('#nowKo').textContent=''};
+  if(location.protocol==='file:') return warn('파일을 직접 열면 녹음이 막힙니다. http:// 또는 https:// 주소로 열어 주세요.');
+  if(!navigator.mediaDevices||!window.MediaRecorder) return warn('이 브라우저에서는 녹음이 안 됩니다. 휴대폰은 Safari·Chrome 최신판으로 열어 주세요.');
+  let stream;
+  try{stream=await navigator.mediaDevices.getUserMedia({audio:true})}
+  catch(e){return warn(e&&e.name==='NotFoundError'?'마이크를 찾지 못했어요. 마이크가 연결돼 있는지 봐 주세요.':'마이크 사용이 막혀 있어요. Chrome은 주소창 왼쪽 아이콘 → 마이크 「허용」, 아이폰은 설정 → Safari → 마이크 「허용」 후 다시 눌러 주세요. (Claude 앱 안의 미리보기 창은 마이크를 아예 막습니다.)')}
+  const chunks=[]; recorder=new MediaRecorder(stream); recKey=key;
+  recorder.ondataavailable=e=>e.data.size&&chunks.push(e.data);
+  recorder.onstop=async()=>{
+    stream.getTracks().forEach(t=>t.stop());
+    btn.classList.remove('on'); btn.textContent='● 녹음';
+    if(chunks.length){await dbPut(key,new Blob(chunks,{type:recorder.mimeType||'audio/webm'}));}
+    recorder=null; recKey=null; refreshMine();
+  };
+  recorder.start(); btn.classList.add('on'); btn.textContent='■ 녹음 끝';
+  $('#nowEn').textContent='녹음 중… 다 읽으면 「■ 녹음 끝」'; $('#nowKo').textContent='';
+}
+async function refreshMine(){
+  for(const b of document.querySelectorAll('[data-act=mine],[data-act=cmp],[data-act=del]')){
+    b.disabled=!(await dbGet(b.dataset.k));
+  }
+}
+
+/* ---------- 화면 ---------- */
+const keyOf=(day,id)=>day+'|'+id;
+const ctl=(k,en,other)=>`<div class="ctl">
+<button data-act="tts" data-k="${k}" data-en="${esc(en)}" ${other?'data-other="1"':''}>▶ 원어민</button>
+<button data-act="slow" data-k="${k}" data-en="${esc(en)}">🐢</button>
+${other?'':`<button class="recbtn" data-act="rec" data-k="${k}">● 녹음</button>
+<button data-act="mine" data-k="${k}" disabled>▶ 내 목소리</button>
+<button data-act="cmp" data-k="${k}" data-en="${esc(en)}" disabled>⇄ 원어민→나</button>
+<button data-act="del" data-k="${k}" disabled aria-label="녹음 지우기">🗑</button>`}
+</div>`;
+const src=s=>s?`<span class="src">${esc(s)}</span>`:'';
+let tab='s';
+function render(){
+  stopAll();
+  const D=L[$('#day').selectedIndex]; if(!D){$('#view').innerHTML='<p>연습할 날짜가 없습니다.</p>';return}
+  const d=D.date; let h='';
+  if(tab==='s'){
+    h=`<h2>읽고 녹음하기</h2><p class="sub">원어민 듣기 → 녹음 → 「원어민→나」로 이어 들으며 다른 곳을 찾으세요.</p>`+
+    D.sentences.map((s,i)=>{const k=keyOf(d,'s'+i);return `<div class="item" data-k="${k}">
+<div class="en">${esc(s.en)}${src(s.src)}</div><div class="ko">${esc(s.ko)}</div><div class="tip">${s.tip||''}</div>${ctl(k,s.en)}</div>`}).join('');
+  }else if(tab==='w'){
+    h=`<h2>리얼터 업무 단어</h2><p class="sub">뜻과 예문 2개. 단어도 예문도 하나씩 녹음해 보세요. 뜻·예문은 Claude 초안입니다.</p>`+
+    D.words.map((w,i)=>{const k=keyOf(d,'w'+i);return `<div class="item" data-k="${k}">
+<div class="word">${esc(w.w)}</div><div class="tip">${w.say}</div><div class="mean">${esc(w.mean)}</div>${ctl(k,w.w)}
+${w.ex.map((e,j)=>{const kk=keyOf(d,'w'+i+'e'+j);return `<div class="ex item" data-k="${kk}"><div class="en">${j+1}. ${esc(e[0])}</div><div class="ko">${esc(e[1])}</div>${ctl(kk,e[0])}</div>`}).join('')}
+</div>`}).join('');
+  }else{
+    h=D.dialogues.map((g,gi)=>`<h2>${esc(g.name)}${src(g.src)}</h2>
+<p class="sub">Kay 줄을 녹음해 두면 「내 목소리로 대화 듣기」에서 상대 줄은 원어민, Kay 줄은 내 녹음으로 이어집니다.</p>
+<div class="ctl"><button class="primary" data-act="all" data-g="${gi}">▶ 원어민으로 전체</button><button data-act="allme" data-g="${gi}">▶ 내 목소리로 대화 듣기</button></div>`+
+    g.lines.map((ln,i)=>{const k=keyOf(d,'d'+gi+'_'+i), other=ln[0]!=='Kay';return `<div class="item" data-k="${k}">
+<div class="who ${other?'o':''}">${esc(ln[0])}</div><div class="en">${esc(ln[1])}</div><div class="ko">${esc(ln[2])}</div>${ctl(k,ln[1],other)}</div>`}).join('')).join('');
+  }
+  $('#view').innerHTML=h; refreshMine();
+}
+async function runDialogue(gi,useMine){
+  stopAll(); const my=runId;
+  const D=L[$('#day').selectedIndex], g=D.dialogues[gi];
+  for(let i=0;i<g.lines.length;i++){
+    if(my!==runId) return;
+    const ln=g.lines[i], k=keyOf(D.date,'d'+gi+'_'+i), other=ln[0]!=='Kay';
+    show(ln[1],ln[2],k);
+    const mine=(!other&&useMine)?await dbGet(k):null;
+    if(mine) await playBlob(mine);
+    else if(!other&&useMine){ $('#nowKo').textContent='(아직 녹음 없음 — 직접 말해 보세요) '+ln[2]; await new Promise(r=>setTimeout(r,Math.max(2500,ln[1].split(' ').length*520))); }
+    else await speak(ln[1],{other});
+    await new Promise(r=>setTimeout(r,400));
+  }
+  if(my===runId) show('끝','');
+}
+document.addEventListener('click',async e=>{
+  const t=e.target.closest('[data-tab]');
+  if(t){tab=t.dataset.tab;document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',b===t));render();return}
+  const b=e.target.closest('button[data-act]'); if(!b) return;
+  const a=b.dataset.act, k=b.dataset.k, en=b.dataset.en;
+  if(a==='rec'){ if(recorder&&recKey===k){recorder.stop();return} stopAll(); startRec(k,b); return }
+  stopAll(); const my=runId;
+  if(a==='tts'||a==='slow'){show(en,'',k);await speak(en,{other:!!b.dataset.other,forceSlow:a==='slow'})}
+  else if(a==='mine'){const r=await dbGet(k);if(r){show('내 목소리','',k);await playBlob(r)}}
+  else if(a==='cmp'){const r=await dbGet(k);show('원어민',en,k);await speak(en);if(my!==runId||!r)return;show('이제 내 목소리',en,k);await playBlob(r)}
+  else if(a==='del'){if(confirm('이 줄의 녹음을 지울까요?')){await dbDel(k);refreshMine()}return}
+  else if(a==='all'||a==='allme'){runDialogue(+b.dataset.g,a==='allme');return}
+  if(my===runId) document.querySelectorAll('.item.on').forEach(x=>x.classList.remove('on'));
+});
+$('#stop').onclick=()=>{stopAll();show('정지했어요','')};
+$('#spd').onclick=()=>{slow=!slow;$('#spd').setAttribute('aria-pressed',slow)};
+$('#day').innerHTML=L.map(x=>`<option>${esc(x.date)} · ${esc(x.title)}</option>`).join('');
+$('#day').onchange=render;
+render();
+}
+</script>
+</body>
+</html>
