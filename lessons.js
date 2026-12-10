@@ -3,6 +3,51 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-16",
+  title: "동네·입지 설명 — 교통·공원·생활 편의",
+  sentences: [
+    {src:"Claude 초안", en:"You can walk to the grocery store from here.", ko:"여기서 마트까지 걸어갈 수 있어요.", tip:"<b>GROH</b>-suh-ree · walk의 l은 소리 안 남"},
+    {src:"Claude 초안", en:"There's a bus stop just around the corner.", ko:"모퉁이만 돌면 버스 정류장이 있어요.", tip:"a-<b>ROUND</b> the <b>KOR</b>-ner · there's의 th는 혀끝을 이 사이에"},
+    {src:"Claude 초안", en:"It's only a few minutes' drive to the highway.", ko:"고속도로까지 차로 몇 분이면 가요.", tip:"<b>HY</b>-way · drive의 v는 B가 아님"},
+    {src:"Claude 초안", en:"This street is really quiet, especially in the evenings.", ko:"이 길은 정말 조용해요, 특히 저녁에요.", tip:"<b>KWY</b>-ut · quiet을 quite(꽤)처럼 하지 않기"},
+    {src:"Claude 초안", en:"I'd suggest visiting at different times to get a feel for the area.", ko:"시간대를 바꿔 가며 와 보면 동네 분위기를 알 수 있어요.", tip:"get a <b>FEEL</b> · feel의 f를 p로 하지 않기"}
+  ],
+  words: [
+    {w:"transit", say:"<b>TRAN</b>-zit", mean:"대중교통 — 버스·지하철 등", src:"Claude 초안",
+      ex:[["Is transit important to you?","대중교통이 중요하세요?"],["The area has good transit into downtown.","이 지역은 다운타운까지 대중교통이 잘 돼 있어요."]]},
+    {w:"walking distance", say:"<b>WAW</b>-king <b>DIS</b>-tunss", mean:"걸어서 갈 수 있는 거리", src:"Claude 초안",
+      ex:[["The elementary school is within walking distance.","초등학교가 걸어갈 수 있는 거리에 있어요."],["Is the subway within walking distance?","지하철역까지 걸어갈 수 있나요?"]]},
+    {w:"highway access", say:"<b>HY</b>-way <b>AK</b>-sess", mean:"고속도로 접근성 — 고속도로를 타기 쉬운 정도", src:"Claude 초안",
+      ex:[["You get easy highway access from this street.","이 길에서는 고속도로를 타기 쉬워요."],["Highway access is a big plus if you drive to work.","차로 출근하시면 고속도로 접근성이 큰 장점이에요."]]},
+    {w:"rec centre", say:"<b>REK</b> <b>SEN</b>-ter", mean:"주민 체육·문화 센터 (recreation centre의 줄임말)", src:"Claude 초안",
+      ex:[["The rec centre has a pool and a skating rink.","rec centre에 수영장과 스케이트장이 있어요."],["Your kids can take swimming lessons at the rec centre.","아이들이 rec centre에서 수영 강습을 받을 수 있어요."]]},
+    {w:"trail", say:"<b>TRAYL</b>", mean:"산책로", src:"Claude 초안",
+      ex:[["There's a walking trail right behind the park.","공원 바로 뒤에 산책로가 있어요."],["The trail is popular with joggers and dog owners.","그 산책로는 조깅하는 사람과 개 키우는 분들에게 인기예요."]]},
+    {w:"rush hour", say:"<b>RUSH</b> ow-er", mean:"출퇴근 혼잡 시간 (hour의 h는 소리 안 남)", src:"Claude 초안",
+      ex:[["Traffic gets heavy here during rush hour.","출퇴근 시간에는 여기 차가 많이 막혀요."],["Let's drive the route during rush hour.","출퇴근 시간에 그 길을 한번 달려 봐요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 리스팅 주변 환경 묻기", src:"Claude 초안", other:"Priya", lines:[
+      ["Kay","Hi Priya, my buyers have a few questions about the area around your listing.","안녕하세요 프리야, 저희 바이어가 리스팅 주변에 대해 궁금한 게 있어요."],
+      ["Priya","Sure. What would they like to know?","네. 뭐가 궁금하대요?"],
+      ["Kay","They don't drive. How's the transit?","그분들은 운전을 안 해요. 대중교통은 어때요?"],
+      ["Priya","Very good. The bus stop is a two-minute walk.","아주 좋아요. 버스 정류장이 걸어서 2분이에요."],
+      ["Kay","Great. Do you know which school catchment it's in?","좋네요. 어느 학교 학군인지 아세요?"],
+      ["Priya","I'd double-check with the school board, just to be safe.","확실하게 교육청에 다시 확인해 보시는 게 좋아요."],
+      ["Kay","Will do. Could we book a showing for Saturday? I'll check the lockbox instructions.","그럴게요. 토요일에 쇼잉 잡을 수 있을까요? lockbox 안내는 제가 확인할게요."],
+      ["Priya","Saturday works. I'll send you the details.","토요일 괜찮아요. 자세한 내용 보내드릴게요."]]},
+    {name:"쇼잉 — 바이어에게 동네 설명하기", src:"Claude 초안", other:"Daniel", lines:[
+      ["Daniel","The house is nice, but we don't know this area at all.","집은 좋은데 저희가 이 동네를 전혀 몰라요."],
+      ["Kay","No problem. The main amenities are all within walking distance.","괜찮아요. 주요 편의시설이 다 걸어갈 거리에 있어요."],
+      ["Daniel","What is there for the kids to do?","아이들이 할 만한 건 뭐가 있어요?"],
+      ["Kay","There's a rec centre down the street and a trail along the ravine.","길 아래쪽에 rec centre가 있고 ravine을 따라 산책로가 있어요."],
+      ["Daniel","Nice. I drive to work. Is it hard to get out of here?","좋네요. 저는 차로 출근해요. 여기서 빠져나가기 힘든가요?"],
+      ["Kay","Highway access is easy, but your commute will be longer during rush hour.","고속도로 타기는 쉬운데, 출퇴근 시간엔 시간이 더 걸려요."],
+      ["Daniel","Could we come back and see it in the morning?","아침에 다시 와서 볼 수 있을까요?"],
+      ["Kay","Of course. Let's drive around the area after the showing too.","그럼요. 쇼잉 끝나고 동네도 차로 한 바퀴 돌아봐요."]]}
+  ]
+},
+{
   date: "2026-12-15",
   title: "모기지·금융 — 사전승인과 다운페이먼트",
   sentences: [
