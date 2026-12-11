@@ -3,6 +3,53 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-17",
+  title: "문제 상황 — 늦음·일정 변경·사과",
+  sentences: [
+    {src:"Claude 초안", en:"I'm running about ten minutes late. Sorry about that.", ko:"10분쯤 늦을 것 같아요. 죄송해요.", tip:"<b>RUN</b>-ing <b>LAYT</b> · late의 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"Would it be possible to reschedule for tomorrow morning?", ko:"내일 아침으로 일정을 다시 잡을 수 있을까요?", tip:"ree-<b>SKED</b>-jool · possible의 p를 f로 하지 않기"},
+    {src:"Claude 초안", en:"Just a heads-up, the seller has asked to push back the showing.", ko:"미리 알려 드려요, 셀러가 쇼잉을 미뤄 달라고 했어요.", tip:"<b>HEDZ</b>-up · heads의 ea는 '헤'로 짧게"},
+    {src:"Claude 초안", en:"I apologize for the inconvenience, and thank you for your patience.", ko:"불편을 드려 죄송하고, 기다려 주셔서 감사해요.", tip:"in-kun-<b>VEEN</b>-yunss · patience의 ti는 sh 소리"},
+    {src:"Claude 초안", en:"I'll text you my ETA once I'm on the road.", ko:"출발하면 도착 예정 시간을 문자로 보낼게요.", tip:"<b>EE</b>-tee-<b>AY</b> · road의 r을 l로 하지 않기"}
+  ],
+  words: [
+    {w:"running late", say:"<b>RUN</b>-ing <b>LAYT</b>", mean:"(약속 시간에) 늦어지고 있다", src:"Claude 초안",
+      ex:[["Sorry, I'm running late because of traffic.","죄송해요, 차가 막혀서 늦어지고 있어요."],["Please let me know if you're running late.","늦어지시면 알려 주세요."]]},
+    {w:"reschedule", say:"ree-<b>SKED</b>-jool", mean:"일정을 다시 잡다", src:"Claude 초안",
+      ex:[["Can we reschedule the showing to Sunday?","쇼잉을 일요일로 다시 잡을 수 있을까요?"],["The inspector had to reschedule.","인스펙터가 일정을 바꿔야 했어요."]]},
+    {w:"heads-up", say:"<b>HEDZ</b>-up", mean:"미리 알림, 귀띔", src:"Claude 초안",
+      ex:[["Thanks for the heads-up.","미리 알려 주셔서 고마워요."],["Just a heads-up, the driveway is icy.","미리 말씀드리면, 진입로가 얼어 있어요."]]},
+    {w:"push back", say:"push <b>BACK</b>", mean:"(일정을) 뒤로 미루다", src:"Claude 초안",
+      ex:[["Can we push back the showing by half an hour?","쇼잉을 30분 미룰 수 있을까요?"],["The movers had to push back their arrival.","이삿짐센터가 도착 시간을 미뤄야 했어요."]]},
+    {w:"inconvenience", say:"in-kun-<b>VEEN</b>-yunss", mean:"불편, 번거로움", src:"Claude 초안",
+      ex:[["Sorry for the inconvenience.","불편을 드려 죄송해요."],["We'll keep the inconvenience to a minimum.","불편이 최소한이 되도록 할게요."]]},
+    {w:"ETA", say:"<b>EE</b>-tee-<b>AY</b>", mean:"도착 예정 시간 (estimated time of arrival)", src:"Claude 초안",
+      ex:[["What's your ETA?","언제쯤 도착하세요?"],["My ETA is about a quarter past two.","2시 15분쯤 도착해요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터에게 전화 — 쇼잉에 늦을 때", src:"Claude 초안", other:"Jason", lines:[
+      ["Kay","Hi Jason, just a heads-up. I'm running about fifteen minutes late.","안녕하세요 제이슨, 미리 알려 드려요. 15분쯤 늦을 것 같아요."],
+      ["Jason","No worries. Is it traffic?","괜찮아요. 차가 막혀요?"],
+      ["Kay","Yes, there's an accident on the highway. My ETA is 3:45.","네, 고속도로에 사고가 났어요. 3시 45분쯤 도착해요."],
+      ["Jason","The problem is, there's another showing at four.","문제는 4시에 다른 쇼잉이 있다는 거예요."],
+      ["Kay","I understand. Could we reschedule for later today? My buyers are flexible.","이해해요. 오늘 늦게로 다시 잡을 수 있을까요? 바이어분들은 시간을 맞출 수 있어요."],
+      ["Jason","Let me check with the seller and get back to you.","셀러에게 확인하고 다시 연락드릴게요."],
+      ["Kay","Thanks, and sorry for the inconvenience.","감사해요, 번거롭게 해서 죄송해요."],
+      ["Jason","The seller says 5:30 works. The lockbox code is the same.","셀러가 5시 반 괜찮대요. lockbox 코드는 그대로예요."],
+      ["Kay","Perfect. Please email me the new time, and I'll confirm receipt.","좋아요. 새 시간을 메일로 보내 주시면 받았다고 확인할게요."]]},
+    {name:"고객에게 전화 — 쇼잉이 미뤄졌을 때", src:"Claude 초안", other:"Emily", lines:[
+      ["Kay","Hi Emily, I'm sorry, but I have some bad news about today's showing.","안녕하세요 에밀리, 죄송한데 오늘 쇼잉 관련해서 안 좋은 소식이 있어요."],
+      ["Emily","Oh no. What happened?","어머. 무슨 일이에요?"],
+      ["Kay","Something came up for the seller, and they need to push back today's showings.","셀러에게 갑자기 일이 생겨서 오늘 쇼잉을 미뤄야 한대요."],
+      ["Emily","That's too bad. We took the afternoon off.","아쉽네요. 오후에 휴가까지 냈는데요."],
+      ["Kay","I know, and I apologize for the inconvenience. Can we reschedule for Saturday?","그러셨죠, 불편 드려 죄송해요. 토요일로 다시 잡을 수 있을까요?"],
+      ["Emily","Saturday morning works. Is the house still available?","토요일 오전 괜찮아요. 집은 아직 나와 있죠?"],
+      ["Kay","Yes, and no offers are registered so far. I'll send you the comparables in the meantime.","네, 지금까지 등록된 오퍼도 없어요. 그동안 비교 매물 자료를 보내드릴게요."],
+      ["Emily","Thank you. That helps.","고마워요. 도움 돼요."],
+      ["Kay","I'll text you the night before to confirm the time.","전날 밤에 문자로 시간 확인해 드릴게요."]]}
+  ]
+},
+{
   date: "2026-12-16",
   title: "동네·입지 설명 — 교통·공원·생활 편의",
   sentences: [
