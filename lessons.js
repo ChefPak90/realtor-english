@@ -3,6 +3,52 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-18",
+  title: "쇼잉 예약 — 요청·시간대·쇼잉 안내",
+  sentences: [
+    {src:"Claude 초안", en:"I just sent a showing request for Saturday at two.", ko:"방금 토요일 2시로 쇼잉 요청을 보냈어요.", tip:"<b>SHOH</b>-ing ri-<b>KWEST</b> · Saturday의 t는 가볍게 굴려서"},
+    {src:"Claude 초안", en:"Is that time slot still open, or should I pick another one?", ko:"그 시간대 아직 비어 있나요, 아니면 다른 시간을 고를까요?", tip:"<b>TYM</b> slot · slot의 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"Are there any special showing instructions I should know about?", ko:"제가 알아야 할 특별한 쇼잉 안내가 있나요?", tip:"in-<b>STRUK</b>-shunz · special의 sh를 s로 하지 않기"},
+    {src:"Claude 초안", en:"The property is tenant-occupied, so please knock before going in.", ko:"세입자가 살고 있는 집이라 들어가기 전에 노크해 주세요.", tip:"<b>OK</b>-yuh-pyde · knock의 k는 소리 안 남"},
+    {src:"Claude 초안", en:"We'd really appreciate any feedback after the showing.", ko:"쇼잉 후에 의견을 주시면 정말 감사하겠어요.", tip:"<b>FEED</b>-bak · appreciate의 ci는 sh 소리"}
+  ],
+  words: [
+    {w:"showing request", say:"<b>SHOH</b>-ing ri-<b>KWEST</b>", mean:"쇼잉 요청 — 집을 보여 달라고 리스팅 쪽에 보내는 예약 신청", src:"Claude 초안",
+      ex:[["Your showing request has been approved.","쇼잉 요청이 승인됐어요."],["I'll put in a showing request for Sunday morning.","일요일 오전으로 쇼잉 요청을 넣을게요."]]},
+    {w:"time slot", say:"<b>TYM</b> slot", mean:"(예약) 시간대", src:"Claude 초안",
+      ex:[["The four o'clock time slot is already taken.","4시 시간대는 이미 찼어요."],["Which time slot works best for your clients?","고객분들께 어느 시간대가 제일 좋으세요?"]]},
+    {w:"showing instructions", say:"<b>SHOH</b>-ing in-<b>STRUK</b>-shunz", mean:"쇼잉 안내 — 출입 방법·주의 사항 등 리스팅 쪽 지시", src:"Claude 초안",
+      ex:[["Please read the showing instructions before you go.","가시기 전에 쇼잉 안내를 읽어 주세요."],["The showing instructions say to keep the cat inside.","쇼잉 안내에 고양이가 밖에 나가지 않게 하라고 돼 있어요."]]},
+    {w:"tenant-occupied", say:"<b>TEN</b>-unt <b>OK</b>-yuh-pyde", mean:"세입자가 살고 있는 (집)", src:"Claude 초안",
+      ex:[["The unit is tenant-occupied until the end of the month.","이 유닛은 월말까지 세입자가 살고 있어요."],["Tenant-occupied homes need more notice for showings.","세입자가 사는 집은 쇼잉 전에 더 미리 알려야 해요."]]},
+    {w:"back-to-back", say:"<b>BAK</b>-tuh-<b>BAK</b>", mean:"연달아, 쉬지 않고 이어서", src:"Claude 초안",
+      ex:[["I have three showings back-to-back this afternoon.","오늘 오후에 쇼잉이 세 건 연달아 있어요."],["Please don't book showings back-to-back at this house.","이 집은 쇼잉을 연달아 잡지 말아 주세요."]]},
+    {w:"feedback", say:"<b>FEED</b>-bak", mean:"(쇼잉 후) 의견, 반응", src:"Claude 초안",
+      ex:[["Do you have any feedback from your buyers?","바이어분들 의견이 있으세요?"],["The feedback so far has been very positive.","지금까지 반응이 아주 좋아요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터에게 전화 — 쇼잉 예약 잡기", src:"Claude 초안", other:"Sarah", lines:[
+      ["Kay","Hi Sarah, it's Kay. I just sent a showing request for your listing.","안녕하세요 사라, Kay예요. 방금 리스팅에 쇼잉 요청을 보냈어요."],
+      ["Sarah","Thanks, Kay. Which time slot did you ask for?","고마워요 Kay. 어느 시간대로 요청하셨어요?"],
+      ["Kay","Saturday at two, but my buyers are flexible.","토요일 2시인데, 바이어분들은 시간을 맞출 수 있어요."],
+      ["Sarah","Two is fine. Just a note, it's tenant-occupied.","2시 괜찮아요. 참고로 세입자가 살고 있어요."],
+      ["Kay","Got it. Are there any special showing instructions?","알겠어요. 특별한 쇼잉 안내가 있나요?"],
+      ["Sarah","Please knock first. The key is in the lockbox on the side door.","먼저 노크해 주세요. 열쇠는 옆문 lockbox에 있어요."],
+      ["Kay","Perfect. If anything changes, I'll give you a heads-up.","좋아요. 뭐가 바뀌면 미리 알려 드릴게요."],
+      ["Sarah","Thanks. Could you send me feedback after?","고마워요. 끝나고 의견 보내 주실래요?"],
+      ["Kay","Of course. Please confirm receipt of my request when you get a chance.","그럼요. 시간 되실 때 요청 받으셨는지 확인 부탁드려요."]]},
+    {name:"고객과 문자·통화 — 쇼잉 일정 맞추기", src:"Claude 초안", other:"Mike", lines:[
+      ["Mike","Hi Kay, can we see a few houses this weekend?","안녕하세요 Kay, 이번 주말에 집 몇 군데 볼 수 있을까요?"],
+      ["Kay","Sure. I've booked three showings back-to-back on Saturday.","그럼요. 토요일에 쇼잉 세 건을 연달아 잡았어요."],
+      ["Mike","Great. What time do we start?","좋아요. 몇 시에 시작해요?"],
+      ["Kay","At one. The first house is tenant-occupied, so we'll be quick.","1시요. 첫 집은 세입자가 살고 있어서 빨리 볼 거예요."],
+      ["Mike","Okay. Can my wife join us at the second house?","알겠어요. 아내가 두 번째 집에서 합류해도 될까요?"],
+      ["Kay","Of course. Have her text me her ETA, and I'll wait at the door.","그럼요. 도착 시간을 문자로 보내 달라고 해 주세요. 문 앞에서 기다릴게요."],
+      ["Mike","Thanks. Should we bring anything?","고마워요. 뭘 가져가야 하나요?"],
+      ["Kay","Just your questions. I'll also show you the amenities nearby, and I'd love your honest feedback.","궁금한 것만 가져오세요. 근처 편의시설도 보여 드릴게요. 솔직한 의견 꼭 들려주세요."]]}
+  ]
+},
+{
   date: "2026-12-17",
   title: "문제 상황 — 늦음·일정 변경·사과",
   sentences: [
