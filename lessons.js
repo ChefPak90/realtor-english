@@ -3,6 +3,53 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-19",
+  title: "쇼잉 현장 — 구조·업그레이드·지하 설명",
+  sentences: [
+    {src:"Claude 초안", en:"It's an open-concept layout, so the kitchen flows into the living room.", ko:"오픈형 구조라 주방이 거실로 자연스럽게 이어져요.", tip:"<b>LAY</b>-owt · flows의 fl을 pl로 하지 않기"},
+    {src:"Claude 초안", en:"The sellers upgraded the kitchen two years ago.", ko:"셀러가 2년 전에 주방을 업그레이드했어요.", tip:"up-<b>GRAYD</b>-id · 동사는 뒤에 강세, 명사 upgrades는 앞에 강세"},
+    {src:"Claude 초안", en:"The primary bedroom has its own ensuite bathroom.", ko:"안방에 전용 욕실이 딸려 있어요.", tip:"<b>ON</b>-sweet · ensuite을 '엔수이트'로 읽지 않기"},
+    {src:"Claude 초안", en:"The basement is finished and has a separate entrance.", ko:"지하는 마감돼 있고 별도 출입구가 있어요.", tip:"<b>SEP</b>-ruht · separate의 가운데 a는 거의 안 들림"},
+    {src:"Claude 초안", en:"Take your time, and feel free to open the closets.", ko:"천천히 보시고 옷장도 편하게 열어 보세요.", tip:"<b>KLOZ</b>-its · closet의 s는 z 소리"}
+  ],
+  words: [
+    {w:"layout", say:"<b>LAY</b>-owt", mean:"집 구조, 방 배치", src:"Claude 초안",
+      ex:[["The layout works well for a growing family.","이 구조는 식구가 늘어나는 가족에게 잘 맞아요."],["Do you prefer this layout or the last one?","이 집 구조가 좋으세요, 아까 집 구조가 좋으세요?"]]},
+    {w:"open concept", say:"<b>OH</b>-pun <b>KON</b>-sept", mean:"오픈형 구조 — 벽 없이 주방·거실·식당이 트인 구조", src:"Claude 초안",
+      ex:[["Open concept is great for entertaining.","오픈형 구조는 손님 초대하기에 좋아요."],["The sellers removed a wall to make it open concept.","셀러가 벽을 하나 터서 오픈형으로 만들었어요."]]},
+    {w:"upgrades", say:"<b>UP</b>-graydz", mean:"업그레이드 항목 — 집을 고치거나 새로 바꾼 부분", src:"Claude 초안",
+      ex:[["Could you send me a list of the upgrades?","업그레이드 목록을 보내 주실 수 있나요?"],["The upgrades include a new furnace and new windows.","업그레이드 항목에 새 난방기(furnace)와 새 창문이 있어요."]]},
+    {w:"ensuite", say:"<b>ON</b>-sweet", mean:"방에 딸린 전용 욕실", src:"Claude 초안",
+      ex:[["Every bedroom upstairs has an ensuite.","위층 침실마다 전용 욕실이 있어요."],["The ensuite has a glass shower and double sinks.","전용 욕실에 유리 샤워부스와 세면대 두 개가 있어요."]]},
+    {w:"finished basement", say:"<b>FIN</b>-isht <b>BAYS</b>-ment", mean:"마감된 지하 — 바닥·벽·천장 공사가 끝나 생활 공간으로 쓰는 지하", src:"Claude 초안",
+      ex:[["The finished basement would make a great playroom.","마감된 지하는 놀이방으로 쓰기 좋겠어요."],["The finished basement has a bedroom and a full bathroom.","마감된 지하에 침실과 샤워까지 되는 욕실이 있어요."]]},
+    {w:"separate entrance", say:"<b>SEP</b>-ruht <b>EN</b>-trunss", mean:"별도 출입구", src:"Claude 초안",
+      ex:[["The basement has a separate entrance at the side.","지하는 옆쪽에 별도 출입구가 있어요."],["A separate entrance gives your parents more privacy.","별도 출입구가 있으면 부모님이 사생활을 더 지키실 수 있어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 쇼잉 전 집 정보 묻기", src:"Claude 초안", other:"Jason", lines:[
+      ["Kay","Hi Jason, it's Kay. I'm showing your listing at three today.","안녕하세요 제이슨, Kay예요. 오늘 3시에 리스팅 쇼잉해요."],
+      ["Jason","Great. Do you need anything from me?","좋아요. 제가 드릴 게 있나요?"],
+      ["Kay","Could you tell me about the upgrades? My buyers will ask.","업그레이드 내역 알려 주실래요? 바이어가 물어볼 거예요."],
+      ["Jason","New kitchen last year, and the roof was done in the spring.","작년에 주방을 새로 했고, 지붕은 봄에 했어요."],
+      ["Kay","Nice. Is the basement finished?","좋네요. 지하는 마감돼 있어요?"],
+      ["Jason","Yes, with a separate entrance and a full bathroom.","네, 별도 출입구와 샤워까지 되는 욕실이 있어요."],
+      ["Kay","Perfect. Is there anything in the showing instructions I should know?","좋아요. 쇼잉 안내에서 제가 알아야 할 게 있나요?"],
+      ["Jason","Just turn off the lights when you leave.","나가실 때 불만 꺼 주세요."],
+      ["Kay","Will do. I'll send you feedback tonight.","그럴게요. 오늘 밤 의견 보내드릴게요."]]},
+    {name:"쇼잉 — 바이어에게 집 안내하기", src:"Claude 초안", other:"Emily", lines:[
+      ["Kay","Welcome in. This house has a great layout, so let's start on the main floor.","어서 오세요. 이 집은 구조가 좋아요. 1층부터 볼게요."],
+      ["Emily","Oh, it's so bright and open.","와, 정말 밝고 탁 트였네요."],
+      ["Kay","It's open concept. The sellers took out a wall to open up the kitchen.","오픈형 구조예요. 셀러가 벽을 하나 터서 주방을 넓게 열었어요."],
+      ["Emily","I love it. What's upstairs?","좋아요. 위층엔 뭐가 있어요?"],
+      ["Kay","Three bedrooms. The primary bedroom has its own ensuite.","침실 셋이에요. 안방에는 전용 욕실이 있어요."],
+      ["Emily","And the basement? My parents might live with us.","지하는요? 부모님이 같이 사실 수도 있어요."],
+      ["Kay","It's finished, with a separate entrance. Let's go down and take a look.","마감돼 있고 별도 출입구가 있어요. 내려가서 봐요."],
+      ["Emily","This could really work. What about the outside?","이거 정말 괜찮겠네요. 바깥은요?"],
+      ["Kay","The curb appeal is great. Before you decide, I'd also recommend a home inspection.","밖에서 보는 첫인상도 좋아요. 결정하시기 전에 홈 인스펙션도 받아 보시길 권해요."]]}
+  ]
+},
+{
   date: "2026-12-18",
   title: "쇼잉 예약 — 요청·시간대·쇼잉 안내",
   sentences: [
