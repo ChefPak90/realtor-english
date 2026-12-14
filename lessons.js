@@ -3,6 +3,53 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-20",
+  title: "오퍼 제출 — 복수 오퍼·불리 오퍼·결과 통보",
+  sentences: [
+    {src:"Claude 초안", en:"Are you holding offers, or will you review them as they come in?", ko:"오퍼를 모아 두셨다가 보시나요, 아니면 들어오는 대로 보시나요?", tip:"<b>HOHL</b>-ding · offers의 f는 윗니를 아랫입술에"},
+    {src:"Claude 초안", en:"When is the offer date, and what time are you reviewing offers?", ko:"오퍼 날짜는 언제고, 몇 시에 오퍼를 검토하세요?", tip:"ri-<b>VYOO</b>-ing · reviewing의 v는 B가 아님"},
+    {src:"Claude 초안", en:"We're expecting multiple offers, so please send your best price.", ko:"오퍼가 여러 개 들어올 것 같으니 최선의 가격으로 보내 주세요.", tip:"<b>MUL</b>-tuh-pul · multiple의 끝 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"My buyers would like to send a bully offer before the offer date.", ko:"제 바이어가 오퍼 날짜 전에 불리 오퍼를 넣고 싶어 해요.", tip:"<b>BUL</b>-ee · bully의 u는 put의 u처럼 짧게 ('버리' 아님)"},
+    {src:"Claude 초안", en:"I'm sorry to say your offer was unsuccessful this time.", ko:"아쉽지만 이번에는 오퍼가 채택되지 않았어요.", tip:"un-suk-<b>SESS</b>-ful · 첫 c는 k, 둘째 c는 s 소리"}
+  ],
+  words: [
+    {w:"holding offers", say:"<b>HOHL</b>-ding <b>OF</b>-erz", mean:"오퍼 보류 — 정한 날까지 오퍼를 검토하지 않고 모아 두는 것", src:"Claude 초안",
+      ex:[["The seller is holding offers until Monday evening.","셀러는 월요일 저녁까지 오퍼를 모아 두고 있어요."],["Are you still holding offers, or can we send one now?","아직 오퍼를 모아 두고 계세요, 아니면 지금 보내도 될까요?"]]},
+    {w:"offer date", say:"<b>OF</b>-er <b>DAYT</b>", mean:"오퍼 날짜 — 셀러가 오퍼를 한꺼번에 받아 검토하기로 정한 날", src:"Claude 초안",
+      ex:[["The offer date is next Tuesday at seven.","오퍼 날짜는 다음 주 화요일 7시예요."],["Can we see the house again before the offer date?","오퍼 날짜 전에 집을 한 번 더 볼 수 있을까요?"]]},
+    {w:"multiple offers", say:"<b>MUL</b>-tuh-pul <b>OF</b>-erz", mean:"복수 오퍼 — 한 집에 오퍼가 여러 개 들어온 상황", src:"Claude 초안",
+      ex:[["The seller received multiple offers last night.","셀러가 어젯밤 오퍼를 여러 개 받았어요."],["In multiple offers, a clean offer really stands out.","오퍼가 여러 개일 때는 조건이 깔끔한 오퍼가 확 눈에 띄어요."]]},
+    {w:"bully offer", say:"<b>BUL</b>-ee <b>OF</b>-er", mean:"불리 오퍼 — 오퍼 날짜 전에 먼저 넣는 강한 오퍼 (받을지는 셀러가 정함)", src:"Claude 초안",
+      ex:[["Is the seller open to a bully offer?","셀러가 불리 오퍼를 받아 볼 생각이 있나요?"],["The seller turned down the bully offer and waited for the offer date.","셀러는 불리 오퍼를 거절하고 오퍼 날짜를 기다렸어요."]]},
+    {w:"offer package", say:"<b>OF</b>-er <b>PAK</b>-ij", mean:"오퍼 서류 묶음 — 오퍼 서류와 사전승인서 등 함께 보내는 서류", src:"Claude 초안",
+      ex:[["I'll email the offer package by six.","6시까지 오퍼 서류를 메일로 보낼게요."],["Let's add the pre-approval letter to the offer package.","사전승인서도 오퍼 서류에 넣어요."]]},
+    {w:"unsuccessful", say:"un-suk-<b>SESS</b>-ful", mean:"(오퍼가) 채택되지 않은", src:"Claude 초안",
+      ex:[["Unfortunately, your offer was unsuccessful.","아쉽게도 오퍼가 채택되지 않았어요."],["I'll call the unsuccessful agents after the seller signs.","셀러가 서명하면 채택 안 된 에이전트들에게 전화할게요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 오퍼 날짜 전에 불리 오퍼 묻기", src:"Claude 초안", other:"Daniel", lines:[
+      ["Kay","Hi Daniel, it's Kay. Are you still holding offers on your listing?","안녕하세요 다니엘, Kay예요. 리스팅 오퍼 아직 모아 두고 계세요?"],
+      ["Daniel","We are. The offer date is Tuesday at seven.","네. 오퍼 날짜는 화요일 7시예요."],
+      ["Kay","My buyers love the house. Would the seller consider a bully offer?","제 바이어가 집을 정말 좋아해요. 셀러가 불리 오퍼를 검토해 줄까요?"],
+      ["Daniel","Possibly, but it would have to be strong.","그럴 수도 있는데, 강한 오퍼여야 해요."],
+      ["Kay","Understood. They have a pre-approval, and the deposit is ready.","알겠어요. 사전승인도 있고 디파짓도 준비돼 있어요."],
+      ["Daniel","Okay. Send it over, and I'll present it to the seller tonight.","좋아요. 보내 주시면 오늘 밤 셀러에게 전달할게요."],
+      ["Kay","Great. Please call me as soon as the seller decides.","좋아요. 셀러가 결정하면 바로 전화 주세요."],
+      ["Daniel","Will do. It might be late tonight.","그럴게요. 밤늦게일 수도 있어요."],
+      ["Kay","That's fine. I'll email the offer package now. Could you confirm receipt?","괜찮아요. 지금 오퍼 서류를 메일로 보낼게요. 받으시면 확인해 주실래요?"]]},
+    {name:"고객에게 전화 — 오퍼 결과 알리기", src:"Claude 초안", other:"Kevin", lines:[
+      ["Kay","Hi Kevin, I just heard back from the listing agent.","안녕하세요 케빈, 방금 리스팅 에이전트에게서 연락 받았어요."],
+      ["Kevin","And? Did we get it?","그래서요? 된 거예요?"],
+      ["Kay","I'm sorry. There were multiple offers, and ours was unsuccessful.","죄송해요. 오퍼가 여러 개 들어왔는데 저희 오퍼는 채택되지 않았어요."],
+      ["Kevin","Oh no. Was ours close?","아이고. 저희 것도 근접했나요?"],
+      ["Kay","I asked for feedback. The winning offer had no conditions.","의견을 물어봤어요. 채택된 오퍼는 조건이 없었대요."],
+      ["Kevin","We weren't ready to waive the inspection.","저희는 인스펙션 조건을 포기할 준비가 안 됐었죠."],
+      ["Kay","That was the right call for you. Next time, we can book a home inspection before the offer date.","그건 맞는 결정이었어요. 다음엔 오퍼 날짜 전에 홈 인스펙션을 미리 받아 볼 수 있어요."],
+      ["Kevin","Okay. Are there other houses like that one?","알겠어요. 그런 집이 또 있어요?"],
+      ["Kay","Two new listings came out today. I'll send you the comparables and book showings for the weekend.","오늘 새 리스팅이 두 개 나왔어요. 비교 매물 자료를 보내드리고 주말 쇼잉을 잡을게요."]]}
+  ]
+},
+{
   date: "2026-12-19",
   title: "쇼잉 현장 — 구조·업그레이드·지하 설명",
   sentences: [
