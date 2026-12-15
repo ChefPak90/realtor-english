@@ -3,6 +3,52 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-21",
+  title: "협상 — 가격 조정·최종 제안·물러나기",
+  sentences: [
+    {src:"Claude 초안", en:"Your buyers' offer is well below the asking price.", ko:"바이어분들 오퍼가 요청 가격보다 한참 낮아요.", tip:"<b>ASK</b>-ing · asking의 sk를 '스크'로 끊지 않기"},
+    {src:"Claude 초안", en:"Is the seller willing to come down a little on the price?", ko:"셀러가 가격을 조금 내려 줄 의향이 있나요?", tip:"<b>WIL</b>-ing · willing의 w는 입술을 둥글게 내밀고 시작"},
+    {src:"Claude 초안", en:"This is our best and final, so please present it to the seller.", ko:"이게 저희 최종 제안이니 셀러에게 전달해 주세요.", tip:"<b>FY</b>-nul · final의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"My buyers would like to add the patio furniture to the chattels.", ko:"제 바이어가 파티오 가구를 포함 물건에 넣고 싶어 해요.", tip:"<b>CHAT</b>-ulz · chattels의 tt는 가볍게 굴려서"},
+    {src:"Claude 초안", en:"If they won't move on price, my clients are ready to walk away.", ko:"가격을 전혀 안 움직이면 고객은 물러날 생각이에요.", tip:"<b>WOHNT</b> · won't를 want처럼 하지 않기 ('오'로 길게)"}
+  ],
+  words: [
+    {w:"asking price", say:"<b>ASK</b>-ing price", mean:"요청 가격 — 셀러가 내놓은 희망 가격 (list price와 거의 같은 뜻)", src:"Claude 초안",
+      ex:[["They paid over the asking price.","그분들은 요청 가격보다 더 주고 샀어요."],["Is the seller firm on the asking price?","셀러가 요청 가격에서 안 물러서나요?"]]},
+    {w:"lowball offer", say:"<b>LOH</b>-bawl <b>OF</b>-er", mean:"터무니없이 낮은 오퍼", src:"Claude 초안",
+      ex:[["A lowball offer might upset the seller.","너무 낮은 오퍼는 셀러 기분을 상하게 할 수 있어요."],["The seller didn't respond to the lowball offer.","셀러가 너무 낮은 오퍼에는 답하지 않았어요."]]},
+    {w:"come down", say:"come <b>DOWN</b>", mean:"(가격을) 내리다", src:"Claude 초안",
+      ex:[["The seller came down a little overnight.","셀러가 밤사이 가격을 조금 내렸어요."],["If we come down, will your buyers come up?","저희가 내리면 바이어분들도 올려 주실까요?"]]},
+    {w:"best and final", say:"<b>BEST</b> and <b>FY</b>-nul", mean:"최종 제안 — 더는 조정하지 않는 마지막 오퍼", src:"Claude 초안",
+      ex:[["The listing agent asked everyone for their best and final.","리스팅 에이전트가 모두에게 최종 제안을 달라고 했어요."],["Is this your best and final?","이게 최종 제안이에요?"]]},
+    {w:"chattels", say:"<b>CHAT</b>-ulz", mean:"포함 물건 — 냉장고·세탁기처럼 옮길 수 있는데 집과 함께 넘기는 것 (온타리오 계약서 용어)", src:"Claude 초안",
+      ex:[["Please list all the chattels in the offer.","오퍼에 포함 물건을 빠짐없이 적어 주세요."],["The washer and dryer are included in the chattels.","세탁기와 건조기는 포함 물건이에요."]]},
+    {w:"walk away", say:"walk uh-<b>WAY</b>", mean:"(거래를) 포기하고 물러나다", src:"Claude 초안",
+      ex:[["My buyers are prepared to walk away.","제 바이어는 물러날 각오가 돼 있어요."],["Don't be afraid to walk away from a bad deal.","안 좋은 거래라면 물러나는 걸 두려워하지 마세요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 셀러의 수정 제안 받기", src:"Claude 초안", other:"Laura", lines:[
+      ["Laura","Hi Kay, I presented your offer. The seller is signing it back.","안녕하세요 Kay, 오퍼 전달했어요. 셀러가 수정해서 돌려보낼 거예요."],
+      ["Kay","Thanks, Laura. We were below the asking price. How far did they come down?","고마워요 로라. 저희가 요청 가격보다 낮았죠. 얼마나 내려 줬어요?"],
+      ["Laura","Only a little. They felt it was a lowball offer.","조금만요. 너무 낮은 오퍼라고 느끼셨대요."],
+      ["Kay","I understand. My buyers based it on the comparables, but they can increase the deposit.","이해해요. 바이어는 비교 매물을 근거로 했지만 디파짓은 올릴 수 있어요."],
+      ["Laura","That helps. The seller also wants to take the dining room light fixture.","도움이 돼요. 셀러는 식당 조명도 가져가고 싶어 해요."],
+      ["Kay","That's fine. Please make sure the fridge and stove stay in the chattels.","괜찮아요. 냉장고와 레인지는 포함 물건에 꼭 남겨 주세요."],
+      ["Laura","Of course. The sign back is irrevocable until nine tonight.","물론이죠. 수정본은 오늘 밤 9시까지 철회 불가예요."],
+      ["Kay","Got it. Please send it over, and I'll confirm receipt.","알겠어요. 보내 주시면 받았다고 확인할게요."]]},
+    {name:"고객에게 전화 — 최종 제안 정하기", src:"Claude 초안", other:"Andrew", lines:[
+      ["Kay","Andrew, the seller signed back. They came down, but not by much.","앤드루, 셀러가 수정해서 보냈어요. 내리긴 했는데 많이는 아니에요."],
+      ["Andrew","Hmm. Should we go up again?","음. 저희가 또 올려야 할까요?"],
+      ["Kay","We could meet in the middle. Your pre-approval still gives us some room.","중간에서 만날 수도 있어요. 사전승인으로 보면 아직 여유가 조금 있어요."],
+      ["Andrew","Okay, but I don't want to keep going back and forth.","알겠어요, 그런데 계속 주고받고 싶지는 않아요."],
+      ["Kay","Then let's make this our best and final, and say so clearly.","그럼 이걸 최종 제안으로 하고 분명히 말해요."],
+      ["Andrew","And if they say no?","거절하면요?"],
+      ["Kay","Then we walk away. There are other homes, and the market analysis supports our price.","그럼 물러나요. 다른 집도 있고, 시장 분석도 저희 가격을 뒷받침해요."],
+      ["Andrew","You're right. Let's send it tonight.","맞아요. 오늘 밤 보내요."],
+      ["Kay","I'll update the offer and send it to you to sign within the hour.","오퍼를 고쳐서 한 시간 안에 서명하시게 보내드릴게요."]]}
+  ]
+},
+{
   date: "2026-12-20",
   title: "오퍼 제출 — 복수 오퍼·불리 오퍼·결과 통보",
   sentences: [
