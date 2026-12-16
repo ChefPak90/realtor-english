@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-22",
+  title: "조건 — 인스펙션 보고서·기한 연장·수정서",
+  sentences: [
+    {src:"Claude 초안", en:"Our offer is conditional, but we're happy to keep the conditions short.", ko:"저희 오퍼는 조건부지만 조건 기간은 짧게 잡을 수 있어요.", tip:"<b>SHORT</b> · conditions의 ti는 sh 소리"},
+    {src:"Claude 초안", en:"The inspection report came back, and there are a few concerns.", ko:"인스펙션 보고서가 나왔는데 걱정되는 부분이 몇 가지 있어요.", tip:"kun-<b>SURNZ</b> · concerns의 끝 s는 z 소리"},
+    {src:"Claude 초안", en:"We'd like to ask for a short extension on the inspection condition.", ko:"인스펙션 조건 기한을 조금 연장해 달라고 요청하고 싶어요.", tip:"ek-<b>STEN</b>-shun · extension의 x는 '엑스'로 끊지 말고 ks로 붙여서"},
+    {src:"Claude 초안", en:"I'll send over an amendment for the seller to sign.", ko:"셀러가 서명할 수 있게 수정서(amendment)를 보내드릴게요.", tip:"uh-<b>MEND</b>-munt · 첫 a는 약하게 '어'"},
+    {src:"Claude 초안", en:"The deadline is tomorrow at six, so we need to decide tonight.", ko:"기한이 내일 6시라서 오늘 밤에 결정해야 해요.", tip:"<b>DED</b>-lyne · deadline의 ea는 '데'로 짧게 ('디드라인' 아님)"}
+  ],
+  words: [
+    {w:"conditional offer", say:"kun-<b>DISH</b>-uh-nul <b>OF</b>-er", mean:"조건부 오퍼 — 인스펙션·파이낸싱 같은 조건이 붙은 오퍼", src:"Claude 초안",
+      ex:[["The seller accepted our conditional offer.","셀러가 저희 조건부 오퍼를 받아들였어요."],["In multiple offers, a conditional offer can be harder to win.","오퍼가 여러 개일 때는 조건부 오퍼로 이기기가 더 어려울 수 있어요."]]},
+    {w:"inspection report", say:"in-<b>SPEK</b>-shun ri-<b>PORT</b>", mean:"인스펙션 보고서 — 인스펙터가 집 상태를 정리한 보고서", src:"Claude 초안",
+      ex:[["I'll email you the inspection report tonight.","오늘 밤 인스펙션 보고서를 메일로 보내드릴게요."],["The inspection report mentions some moisture in the basement.","인스펙션 보고서에 지하 습기 이야기가 있어요."]]},
+    {w:"extension", say:"ek-<b>STEN</b>-shun", mean:"(기한) 연장", src:"Claude 초안",
+      ex:[["Would the seller agree to a two-day extension?","셀러가 이틀 연장에 동의해 줄까요?"],["We got the extension until Friday evening.","금요일 저녁까지 연장을 받았어요."]]},
+    {w:"amendment", say:"uh-<b>MEND</b>-munt", mean:"계약 수정서 — 날짜·조건 등을 바꿀 때 양쪽이 서명하는 서류", src:"Claude 초안",
+      ex:[["Both sides need to sign the amendment.","양쪽 모두 수정서에 서명해야 해요."],["I've sent the amendment to extend the financing condition.","파이낸싱 조건을 연장하는 수정서를 보냈어요."]]},
+    {w:"deadline", say:"<b>DED</b>-lyne", mean:"기한, 마감 시각", src:"Claude 초안",
+      ex:[["What's the deadline for the inspection condition?","인스펙션 조건 기한이 언제예요?"],["Let's not wait until the deadline to decide.","기한까지 기다리지 말고 미리 결정해요."]]},
+    {w:"due diligence", say:"<b>DOO</b> <b>DIL</b>-uh-junss", mean:"사전 확인 — 사기 전에 집과 서류를 꼼꼼히 알아보는 일", src:"Claude 초안",
+      ex:[["The conditions give you time to do your due diligence.","조건 기간 동안 꼼꼼히 확인할 시간이 생겨요."],["Checking the permits for the basement is part of your due diligence.","지하 공사 허가를 확인하는 것도 사전 확인의 일부예요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 인스펙션 조건 연장 요청", src:"Claude 초안", other:"Ryan", lines:[
+      ["Kay","Hi Ryan, it's Kay. Just a heads-up about the inspection condition.","안녕하세요 라이언, Kay예요. 인스펙션 조건 관련해서 미리 알려 드리려고요."],
+      ["Ryan","Sure. Is everything okay?","네. 별일 없죠?"],
+      ["Kay","The inspection report says the furnace is quite old. My buyers want a contractor to look at it.","인스펙션 보고서에 난방기(furnace)가 꽤 오래됐다고 나와요. 바이어가 업자에게 한번 보이고 싶어 해요."],
+      ["Ryan","The deadline is tomorrow at six, though.","그런데 기한이 내일 6시잖아요."],
+      ["Kay","I know. Would the seller agree to a two-day extension?","알아요. 셀러가 이틀 연장에 동의해 줄까요?"],
+      ["Ryan","Possibly. When can the contractor come?","그럴 수도 있어요. 업자는 언제 올 수 있어요?"],
+      ["Kay","Thursday morning. I'll read the showing instructions and pick a time slot.","목요일 오전이요. 쇼잉 안내를 읽어 보고 시간대를 고를게요."],
+      ["Ryan","Okay. Send me the amendment, and I'll get it signed.","좋아요. 수정서 보내 주시면 서명 받을게요."],
+      ["Kay","Thanks, Ryan. I'll email it within the hour. Please confirm receipt.","고마워요 라이언. 한 시간 안에 메일로 보낼게요. 받으시면 확인 부탁드려요."]]},
+    {name:"고객과 통화 — 인스펙션 보고서 보고 결정하기", src:"Claude 초안", other:"Grace", lines:[
+      ["Grace","Kay, I read the inspection report. It's long and a bit scary.","Kay, 인스펙션 보고서 읽었어요. 길고 좀 겁나네요."],
+      ["Kay","That's normal. Most of it is small maintenance items.","흔한 일이에요. 대부분은 소소한 관리 항목이에요."],
+      ["Grace","What about the furnace?","난방기는요?"],
+      ["Kay","That's the big one. I asked for an extension, so a contractor can check it on Thursday.","그게 제일 큰 문제예요. 연장을 요청해 뒀으니 목요일에 업자가 볼 수 있어요."],
+      ["Grace","And if it needs to be replaced?","교체해야 하면요?"],
+      ["Kay","Then we can ask for a price reduction, or you can walk away.","그럼 가격을 깎아 달라고 하거나, 물러나실 수도 있어요."],
+      ["Grace","Should I tell my mortgage broker?","모기지 브로커에게도 말해야 할까요?"],
+      ["Kay","Yes. The lender may ask about it, so give your broker a heads-up.","네. 대출 기관이 물어볼 수 있으니 브로커에게 미리 알려 두세요."],
+      ["Grace","Okay. This is a lot of due diligence.","알겠어요. 확인할 게 정말 많네요."],
+      ["Kay","It is, but that's what the conditions are for. We'll only waive it once you're comfortable.","맞아요, 그래서 조건이 있는 거예요. 마음이 놓이실 때만 조건을 포기할 거예요."]]}
+  ]
+},
+{
   date: "2026-12-21",
   title: "협상 — 가격 조정·최종 제안·물러나기",
   sentences: [
