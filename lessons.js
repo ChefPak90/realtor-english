@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-23",
+  title: "클로징 준비 — 보험·서류·열쇠 받는 날",
+  sentences: [
+    {src:"Claude 초안", en:"Please set up your home insurance before the closing day.", ko:"클로징 날 전에 주택 보험을 준비해 주세요.", tip:"in-<b>SHOOR</b>-unss · home은 '홈'으로 끊지 말고 '호옴'처럼 길게"},
+    {src:"Claude 초안", en:"Your lawyer will ask you to sign the closing documents next week.", ko:"다음 주에 변호사가 클로징 서류에 서명하라고 연락할 거예요.", tip:"<b>DOK</b>-yuh-ments · documents의 u는 '유' 소리"},
+    {src:"Claude 초안", en:"Take a photo of the meter readings when you get the keys.", ko:"열쇠를 받으면 계량기 숫자를 사진으로 찍어 두세요.", tip:"<b>MEE</b>-ter · meter의 t는 가볍게 굴려서"},
+    {src:"Claude 초안", en:"I'd recommend changing the locks on your first day.", ko:"입주 첫날 자물쇠를 바꾸시길 권해요.", tip:"<b>LOKS</b> · locks를 rocks처럼 하지 않기 (l은 혀끝을 윗잇몸에)"},
+    {src:"Claude 초안", en:"The sellers left the manuals and warranties in the kitchen drawer.", ko:"셀러가 설명서와 보증서를 주방 서랍에 두고 갔어요.", tip:"<b>WOR</b>-un-teez · warranties의 w는 입술을 둥글게 내밀고 시작"}
+  ],
+  words: [
+    {w:"home insurance", say:"<b>HOHM</b> in-<b>SHOOR</b>-unss", mean:"주택 보험 — 클로징 전에 들어 두는 집 보험", src:"Claude 초안",
+      ex:[["Your lawyer will ask for proof of home insurance.","변호사가 주택 보험 가입 증명을 달라고 할 거예요."],["Have you got a quote for home insurance yet?","주택 보험 견적은 받아 보셨어요?"]]},
+    {w:"closing documents", say:"<b>KLOH</b>-zing <b>DOK</b>-yuh-ments", mean:"클로징 서류 — 클로징 전에 변호사 사무실에서 서명하는 서류", src:"Claude 초안",
+      ex:[["When can you sign the closing documents?","클로징 서류에 언제 서명하실 수 있어요?"],["The lawyer's office will email you about the closing documents.","변호사 사무실에서 클로징 서류 관련 메일이 갈 거예요."]]},
+    {w:"meter reading", say:"<b>MEE</b>-ter <b>REE</b>-ding", mean:"계량기 숫자 — 전기·가스·수도 계량기에 찍힌 사용량", src:"Claude 초안",
+      ex:[["Please take the meter readings on closing day.","클로징 날 계량기 숫자를 찍어 두세요."],["The utility company asked for a meter reading.","공과금 회사에서 계량기 숫자를 알려 달래요."]]},
+    {w:"change the locks", say:"<b>CHAYNJ</b> the <b>LOKS</b>", mean:"자물쇠를 바꾸다", src:"Claude 초안",
+      ex:[["Many buyers change the locks right after closing.","많은 바이어가 클로징 직후에 자물쇠를 바꿔요."],["I can recommend a locksmith to change the locks.","자물쇠 바꿀 열쇠공을 추천해 드릴 수 있어요."]]},
+    {w:"warranty", say:"<b>WOR</b>-un-tee", mean:"보증(서) — 가전·공사 등에 대한 품질 보증", src:"Claude 초안",
+      ex:[["Is the furnace still under warranty?","난방기(furnace)가 아직 보증 기간인가요?"],["Could the sellers leave the warranties for the new windows?","셀러가 새 창문 보증서를 두고 가 주실 수 있을까요?"]]},
+    {w:"moving company", say:"<b>MOO</b>-ving <b>KUM</b>-puh-nee", mean:"이삿짐센터", src:"Claude 초안",
+      ex:[["Have you booked a moving company yet?","이삿짐센터는 예약하셨어요?"],["Book the moving company early, because weekends fill up fast.","주말은 금방 차니까 이삿짐센터를 일찍 예약하세요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 클로징 전 확인", src:"Claude 초안", other:"Chris", lines:[
+      ["Kay","Hi Chris, it's Kay. Just a heads-up, my buyers are booking movers for closing day.","안녕하세요 크리스, Kay예요. 미리 알려 드리면, 바이어가 클로징 날로 이사를 잡고 있어요."],
+      ["Chris","Great. Is everything on track with the lawyers?","좋아요. 변호사 쪽은 다 순조롭죠?"],
+      ["Kay","Yes. My buyers sign the closing documents on Tuesday.","네. 바이어가 화요일에 클로징 서류에 서명해요."],
+      ["Chris","Perfect. The sellers are moving out the day before closing.","좋아요. 셀러는 클로징 전날 이사 나가요."],
+      ["Kay","Could they leave the manuals and warranties for the appliances?","가전 설명서와 보증서를 두고 가 주실 수 있을까요?"],
+      ["Chris","Sure. They'll put them in a kitchen drawer, with the two garage remotes.","그럼요. 차고 리모컨 두 개와 같이 주방 서랍에 넣어 둘 거예요."],
+      ["Kay","Thanks. And all the chattels are staying, right? The fridge, stove, and washer?","고마워요. 포함 물건은 다 남는 거죠? 냉장고, 레인지, 세탁기요?"],
+      ["Chris","Yes, nothing has changed.","네, 바뀐 건 없어요."],
+      ["Kay","Perfect. Please put that in an email, and I'll confirm receipt.","좋아요. 그 내용을 메일로 보내 주시면 받았다고 확인할게요."]]},
+    {name:"클로징 날 — 고객에게 열쇠 전하기", src:"Claude 초안", other:"Olivia", lines:[
+      ["Kay","Congratulations, Olivia! The lawyers just released the keys.","축하드려요 올리비아! 방금 변호사들이 열쇠를 넘겨줬어요."],
+      ["Olivia","Finally! Can we go to the house now?","드디어요! 지금 집에 가도 돼요?"],
+      ["Kay","Yes. I'm on my way with the keys. My ETA is about twenty minutes.","네. 열쇠 갖고 가는 중이에요. 20분쯤 뒤에 도착해요."],
+      ["Olivia","See you there. What should we do first?","거기서 봬요. 뭐부터 해야 해요?"],
+      ["Kay","First, take photos of the meter readings. Then call your utility companies.","먼저 계량기 숫자를 사진으로 찍으세요. 그다음 공과금 회사들에 전화하세요."],
+      ["Olivia","Okay. Should we change the locks too?","알겠어요. 자물쇠도 바꿔야 할까요?"],
+      ["Kay","I'd recommend it. You don't know how many copies of the keys are out there.","권해 드려요. 열쇠 복사본이 몇 개나 있는지 모르니까요."],
+      ["Olivia","Good point. The moving company comes tomorrow morning.","맞네요. 이삿짐센터는 내일 아침에 와요."],
+      ["Kay","Great. The warranties are in the kitchen drawer. If the movers push back their time, just text me.","좋아요. 보증서는 주방 서랍에 있어요. 이삿짐센터가 시간을 미루면 문자 주세요."],
+      ["Olivia","Thank you, Kay. We couldn't have done it without you.","고마워요 Kay. 덕분에 여기까지 왔어요."]]}
+  ]
+},
+{
   date: "2026-12-22",
   title: "조건 — 인스펙션 보고서·기한 연장·수정서",
   sentences: [
