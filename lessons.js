@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-24",
+  title: "렌트 — 집주인 쪽 리스 계약·보증인·입주 점검",
+  sentences: [
+    {src:"Claude 초안", en:"The landlord would like to meet your client before signing the lease.", ko:"집주인이 리스 계약 전에 고객분을 만나 보고 싶어 해요.", tip:"<b>LEESS</b> · lease의 끝은 s 소리 (z로 흐리지 않기)"},
+    {src:"Claude 초안", en:"Since she's a student, the landlord is asking for a guarantor.", ko:"학생이라서 집주인이 보증인을 요청하고 있어요.", tip:"gair-un-<b>TOR</b> · guarantor의 gu는 '구'로 읽지 않고 g 소리만"},
+    {src:"Claude 초안", en:"Is the unit furnished, or will they need to bring their own bed?", ko:"가구가 딸린 집인가요, 아니면 침대를 직접 가져와야 하나요?", tip:"<b>FUR</b>-nisht · furnished의 f를 p로 하지 않기, 끝 ed는 t 소리"},
+    {src:"Claude 초안", en:"Can the move-in date be the first of the month?", ko:"입주일을 그달 1일로 할 수 있을까요?", tip:"<b>FURST</b> of the <b>MUNTH</b> · month의 th는 혀끝을 이 사이에"},
+    {src:"Claude 초안", en:"Let's do a move-in inspection and take photos of every room.", ko:"입주 점검을 하면서 방마다 사진을 찍어 둬요.", tip:"in-<b>SPEK</b>-shun · photos의 ph는 f 소리"}
+  ],
+  words: [
+    {w:"lease", say:"<b>LEESS</b>", mean:"임대 계약(서) — 집주인과 세입자가 서명하는 계약", src:"Claude 초안",
+      ex:[["The lease starts on the first of February.","리스는 2월 1일에 시작해요."],["Please read the whole lease before you sign.","서명하기 전에 리스 계약서를 끝까지 읽어 보세요."]]},
+    {w:"landlord", say:"<b>LAND</b>-lord", mean:"집주인 — 세를 주는 사람", src:"Claude 초안",
+      ex:[["The landlord lives in the same neighbourhood.","집주인이 같은 동네에 살아요."],["The landlord would prefer a one-year lease.","집주인은 1년 계약을 더 원해요."]]},
+    {w:"guarantor", say:"gair-un-<b>TOR</b>", mean:"보증인 — 세입자가 렌트비를 못 내면 대신 책임지는 사람", src:"Claude 초안",
+      ex:[["Her father agreed to be the guarantor.","아버지가 보증인이 되어 주시기로 했어요."],["The guarantor will need to sign the lease too.","보증인도 리스 계약서에 서명해야 해요."]]},
+    {w:"move-in date", say:"<b>MOOV</b>-in <b>DAYT</b>", mean:"입주일", src:"Claude 초안",
+      ex:[["Is the move-in date flexible?","입주일 조정이 가능한가요?"],["My client would like a move-in date of March first.","제 고객은 입주일이 3월 1일이면 좋겠대요."]]},
+    {w:"furnished", say:"<b>FUR</b>-nisht", mean:"가구가 딸린 (반대말 unfurnished)", src:"Claude 초안",
+      ex:[["The unit comes fully furnished.","이 집은 가구가 다 갖춰져 있어요."],["Are you looking for something furnished or unfurnished?","가구 딸린 집을 찾으세요, 아니면 가구 없는 집을 찾으세요?"]]},
+    {w:"move-in inspection", say:"<b>MOOV</b>-in in-<b>SPEK</b>-shun", mean:"입주 점검 — 입주할 때 집 상태를 함께 확인하고 기록하는 것", src:"Claude 초안",
+      ex:[["We'll do the move-in inspection with the landlord on Saturday.","토요일에 집주인과 입주 점검을 해요."],["Write down every scratch during the move-in inspection.","입주 점검 때 긁힌 자국 하나까지 적어 두세요."]]}
+  ],
+  dialogues: [
+    {name:"세입자 쪽 리얼터와 통화 — 신청서와 보증인", src:"Claude 초안", other:"Nadia", lines:[
+      ["Nadia","Hi Kay, it's Nadia. I sent you a rental application for your listing on Birch Street.","안녕하세요 Kay, 나디아예요. Birch Street 리스팅에 렌트 신청서를 보냈어요."],
+      ["Kay","Thanks, Nadia. I got it, and I'll confirm receipt by email too.","고마워요 나디아. 받았어요. 메일로도 받았다고 확인해 드릴게요."],
+      ["Nadia","Great. My client is a student, so her credit history is a bit short.","좋아요. 제 고객이 학생이라 신용 기록이 좀 짧아요."],
+      ["Kay","I see. The landlord will likely ask for a guarantor.","그렇군요. 집주인이 보증인을 요청할 것 같아요."],
+      ["Nadia","Her father can be the guarantor. He has a stable job.","아버지가 보증인이 될 수 있어요. 직장이 안정적이세요."],
+      ["Kay","Perfect. Is the move-in date still the first of the month?","좋아요. 입주일은 여전히 그달 1일이죠?"],
+      ["Nadia","Yes, but she can move a few days either way.","네, 그런데 앞뒤로 며칠은 맞출 수 있어요."],
+      ["Kay","Good. Just a heads-up, the landlord's deadline to sign the lease is Friday.","좋아요. 미리 알려 드리면, 집주인이 정한 리스 서명 기한은 금요일이에요."],
+      ["Nadia","That works. I'll send her father's documents tonight.","괜찮아요. 오늘 밤 아버지 서류를 보낼게요."]]},
+    {name:"집주인 고객과 통화 — 세입자 입주 준비", src:"Claude 초안", other:"Paul", lines:[
+      ["Paul","Kay, the tenant moves in on Saturday. What do I need to do?","Kay, 세입자가 토요일에 입주해요. 제가 뭘 해야 하죠?"],
+      ["Kay","Let's do a move-in inspection together with the tenant.","세입자와 함께 입주 점검을 해요."],
+      ["Paul","Is that really necessary?","꼭 필요한가요?"],
+      ["Kay","It protects you both. We'll take photos of every room and note any damage.","두 분 모두를 보호해 줘요. 방마다 사진을 찍고 손상된 곳을 적어 둘 거예요."],
+      ["Paul","Okay. The unit is furnished, so should we list the furniture too?","알겠어요. 가구 딸린 집인데 가구 목록도 적어야 할까요?"],
+      ["Kay","Yes. A simple list with photos is enough. Leave the appliance warranties in a drawer too.","네. 사진과 함께 간단한 목록이면 충분해요. 가전 보증서도 서랍에 넣어 두세요."],
+      ["Paul","What about the keys?","열쇠는요?"],
+      ["Kay","Have two sets ready. I'd also recommend you change the locks before Saturday.","두 벌 준비해 두세요. 토요일 전에 자물쇠를 바꾸시는 것도 권해요."],
+      ["Paul","Good idea. Should the tenant set up the hydro?","좋은 생각이에요. 전기는 세입자가 신청해야 하나요?"],
+      ["Kay","That depends on the lease. Let me check who pays the utilities and get back to you.","리스 계약 내용에 따라 달라요. 공과금을 누가 내는지 확인하고 다시 연락드릴게요."]]}
+  ]
+},
+{
   date: "2026-12-23",
   title: "클로징 준비 — 보험·서류·열쇠 받는 날",
   sentences: [
