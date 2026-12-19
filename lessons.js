@@ -3,6 +3,53 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-25",
+  title: "콘도 — 특별 부과금·출입 카드·전망 확인",
+  sentences: [
+    {src:"Claude 초안", en:"Has the building had any special assessments recently?", ko:"최근에 건물에 특별 부과금이 있었나요?", tip:"uh-<b>SESS</b>-ment · assessment의 ss는 s 소리 (sh로 하지 않기)"},
+    {src:"Claude 초안", en:"The condo board is planning to replace the windows next year.", ko:"콘도 이사회가 내년에 창문을 교체할 계획이에요.", tip:"<b>BORD</b> · board의 oa는 '보어'처럼 길게, 끝 d는 살짝"},
+    {src:"Claude 초안", en:"You'll get two fobs and one parking spot with the unit.", ko:"이 유닛에는 출입 카드(fob) 두 개와 주차 자리 하나가 딸려 와요.", tip:"<b>FOB</b> · fob의 f를 p로 하지 않기 ('폽' 아님)"},
+    {src:"Claude 초안", en:"Is there visitor parking for my family on weekends?", ko:"주말에 가족이 쓸 방문자 주차가 있나요?", tip:"<b>VIZ</b>-it-er · visitor의 v는 B가 아님, s는 z 소리"},
+    {src:"Claude 초안", en:"This unit faces south and has an unobstructed view of the lake.", ko:"이 유닛은 남향이고 호수 쪽 전망이 막힘 없이 트여 있어요.", tip:"un-ub-<b>STRUK</b>-tid · view의 v는 윗니를 아랫입술에"}
+  ],
+  words: [
+    {w:"special assessment", say:"<b>SPESH</b>-ul uh-<b>SESS</b>-ment", mean:"특별 부과금 — 수선 적립금이 모자랄 때 소유주들에게 따로 걷는 돈", src:"Claude 초안",
+      ex:[["Are there any special assessments coming up?","앞으로 예정된 특별 부과금이 있나요?"],["The status certificate will show any special assessment.","특별 부과금이 있으면 status certificate에 나와요."]]},
+    {w:"condo board", say:"<b>KON</b>-doh <b>BORD</b>", mean:"콘도 이사회 — 소유주들이 뽑아 건물 운영을 정하는 모임", src:"Claude 초안",
+      ex:[["The condo board decides on major repairs.","큰 수리는 콘도 이사회가 정해요."],["The condo board recently approved a new gym.","콘도 이사회가 얼마 전에 새 헬스장을 승인했어요."]]},
+    {w:"fob", say:"<b>FOB</b>", mean:"출입 카드·키 태그 — 건물 문과 엘리베이터를 여는 작은 전자 열쇠", src:"Claude 초안",
+      ex:[["You'll need a fob to use the elevator.","엘리베이터를 쓰려면 fob이 있어야 해요."],["The seller will leave two fobs with the concierge.","셀러가 fob 두 개를 concierge에게 맡겨 둘 거예요."]]},
+    {w:"visitor parking", say:"<b>VIZ</b>-it-er <b>PAR</b>-king", mean:"방문자 주차 (자리)", src:"Claude 초안",
+      ex:[["Visitor parking is on the first level underground.","방문자 주차는 지하 1층에 있어요."],["Please register your car for visitor parking at the front desk.","방문자 주차는 프런트에서 차를 등록해 주세요."]]},
+    {w:"unobstructed view", say:"un-ub-<b>STRUK</b>-tid <b>VYOO</b>", mean:"막힘 없는 전망 — 앞을 가리는 건물이 없는 전망", src:"Claude 초안",
+      ex:[["This unit has an unobstructed view of the city.","이 유닛은 도시 전망이 막힘 없이 트여 있어요."],["Will the new tower next door block the unobstructed view?","옆에 새로 짓는 건물이 이 트인 전망을 가릴까요?"]]},
+    {w:"floor plan", say:"<b>FLOR</b> plan", mean:"평면도 — 방 배치와 크기를 그린 도면", src:"Claude 초안",
+      ex:[["Could you send me the floor plan for this unit?","이 유닛 평면도를 보내 주실 수 있나요?"],["The floor plan shows two bedrooms and a den.","평면도를 보면 침실 둘에 작은 방(den)이 하나 있어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 콘도 쇼잉 전 서류 확인", src:"Claude 초안", other:"Lisa", lines:[
+      ["Kay","Hi Lisa, it's Kay. I just sent a showing request for your condo listing.","안녕하세요 리사, Kay예요. 방금 콘도 리스팅에 쇼잉 요청을 보냈어요."],
+      ["Lisa","Thanks, Kay. Saturday morning should be fine.","고마워요 Kay. 토요일 오전이면 괜찮을 거예요."],
+      ["Kay","Great. Could you also send me the floor plan? My buyers want to check the bedroom sizes.","좋아요. 평면도도 보내 주실 수 있어요? 바이어가 침실 크기를 확인하고 싶어 해요."],
+      ["Lisa","Sure. It's attached to the listing, but I'll email it to you too.","그럼요. 리스팅에 첨부돼 있는데 메일로도 보내드릴게요."],
+      ["Kay","Thanks. Have there been any special assessments lately?","고마워요. 최근에 특별 부과금이 있었나요?"],
+      ["Lisa","Not that I know of. The seller already has the status certificate.","제가 알기로는 없어요. 셀러가 status certificate를 이미 받아 뒀어요."],
+      ["Kay","Perfect. My buyers' lawyer will want to review it. And how many fobs come with the unit?","좋아요. 바이어 쪽 변호사가 검토하고 싶어 할 거예요. 그리고 유닛에 fob은 몇 개 딸려 오나요?"],
+      ["Lisa","Two fobs and one parking spot. I'll send the status certificate tonight.","fob 두 개와 주차 자리 하나요. status certificate는 오늘 밤 보내드릴게요."],
+      ["Kay","Got it. Please send everything in one email, and I'll confirm receipt.","알겠어요. 한 메일로 다 보내 주시면 받았다고 확인할게요."]]},
+    {name:"쇼잉 — 바이어와 콘도 유닛 둘러보기", src:"Claude 초안", other:"Tom", lines:[
+      ["Kay","Here's your visitor parking pass. Just leave it on the dashboard.","방문자 주차권이에요. 대시보드 위에 올려 두세요."],
+      ["Tom","Thanks. I wasn't sure where to park.","고마워요. 어디에 세워야 할지 몰랐어요."],
+      ["Kay","The concierge gave me a fob for the elevator. The unit is on the twentieth floor.","concierge가 엘리베이터용 fob을 줬어요. 유닛은 20층이에요."],
+      ["Tom","Wow, look at that view!","와, 전망 좀 보세요!"],
+      ["Kay","It's an unobstructed view of the lake. And the layout has no wasted space.","호수 쪽 전망이 막힘 없이 트여 있어요. 구조도 버리는 공간이 없어요."],
+      ["Tom","Could anything be built in front of it?","앞에 뭐가 지어질 수도 있나요?"],
+      ["Kay","Good question. I'll check with the city and get back to you.","좋은 질문이에요. 시청에 확인해서 다시 알려 드릴게요."],
+      ["Tom","What about the condo board? Are they planning any big repairs?","콘도 이사회는요? 큰 수리 계획이 있나요?"],
+      ["Kay","We'll see that in the status certificate. Just a heads-up, the maintenance fees went up a little this year.","status certificate에서 확인할 수 있어요. 미리 말씀드리면 올해 관리비가 조금 올랐어요."]]}
+  ]
+},
+{
   date: "2026-12-24",
   title: "렌트 — 집주인 쪽 리스 계약·보증인·입주 점검",
   sentences: [
