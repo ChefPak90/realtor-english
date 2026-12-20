@@ -3,6 +3,55 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-26",
+  title: "리스팅 상담 — 리스팅 계약·오픈 하우스·온라인 투어",
+  sentences: [
+    {src:"Claude 초안", en:"Once you sign the listing agreement, I'll book the photographer.", ko:"리스팅 계약서에 서명하시면 사진 촬영을 예약할게요.", tip:"uh-<b>GREE</b>-ment · agreement의 첫 a는 약하게 '어'"},
+    {src:"Claude 초안", en:"We'll hold an open house on Saturday and Sunday afternoon.", ko:"토요일과 일요일 오후에 오픈 하우스를 열 거예요.", tip:"<b>OH</b>-pun <b>HOWSS</b> · 명사 house의 끝 s는 s 소리 (z로 하지 않기)"},
+    {src:"Claude 초안", en:"The virtual tour lets buyers walk through the home online.", ko:"온라인 투어로 바이어가 집 안을 걸어 보듯 볼 수 있어요.", tip:"<b>VUR</b>-choo-ul · virtual의 v는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"I'll put all the upgrades on the feature sheet.", ko:"업그레이드한 내용을 집 소개지(feature sheet)에 다 넣을게요.", tip:"<b>FEE</b>-cher <b>SHEET</b> · sheet의 ee는 길게 늘이기 (짧게 하면 다른 단어)"},
+    {src:"Claude 초안", en:"Homes that are priced right usually spend fewer days on market.", ko:"가격을 잘 잡은 집은 보통 시장에 나와 있는 기간이 짧아요.", tip:"<b>DAYZ</b> on <b>MAR</b>-kit · days의 끝 s는 z 소리"}
+  ],
+  words: [
+    {w:"listing agreement", say:"<b>LIS</b>-ting uh-<b>GREE</b>-ment", mean:"리스팅 계약 — 셀러가 리얼터에게 집 판매를 맡기며 서명하는 계약", src:"Claude 초안",
+      ex:[["Let's go over the listing agreement together before you sign.","서명하시기 전에 리스팅 계약서를 같이 살펴봐요."],["The listing agreement shows the start and end dates.","리스팅 계약서에 시작일과 종료일이 나와 있어요."]]},
+    {w:"open house", say:"<b>OH</b>-pun <b>HOWSS</b>", mean:"오픈 하우스 — 정해진 시간에 누구나 와서 집을 볼 수 있게 여는 것", src:"Claude 초안",
+      ex:[["We had a busy open house on Sunday.","일요일 오픈 하우스에 사람이 많이 왔어요."],["Would you like to come to the open house this weekend?","이번 주말 오픈 하우스에 오시겠어요?"]]},
+    {w:"virtual tour", say:"<b>VUR</b>-choo-ul <b>TOOR</b>", mean:"온라인 투어 — 사진·영상으로 집 안을 걸어 보듯 보는 것", src:"Claude 초안",
+      ex:[["The virtual tour will go live with the listing.","온라인 투어는 리스팅과 함께 올라가요."],["Buyers from out of town love a virtual tour.","다른 지역에 사는 바이어들이 온라인 투어를 아주 좋아해요."]]},
+    {w:"feature sheet", say:"<b>FEE</b>-cher <b>SHEET</b>", mean:"집 소개지 — 집의 장점과 업그레이드를 한 장에 정리한 안내지", src:"Claude 초안",
+      ex:[["Please take a feature sheet on your way out.","나가실 때 집 소개지 한 장 가져가세요."],["I'll add the new roof to the feature sheet.","새 지붕도 집 소개지에 넣을게요."]]},
+    {w:"days on market", say:"<b>DAYZ</b> on <b>MAR</b>-kit", mean:"매물이 시장에 나와 있던 기간 (줄여서 DOM)", src:"Claude 초안",
+      ex:[["How many days on market does that listing have?","그 리스팅은 시장에 나온 지 며칠 됐어요?"],["More days on market can make buyers ask questions.","시장에 오래 나와 있으면 바이어가 이유를 궁금해할 수 있어요."]]},
+    {w:"pre-listing inspection", say:"<b>PREE</b>-lis-ting in-<b>SPEK</b>-shun", mean:"리스팅 전 인스펙션 — 셀러가 집을 내놓기 전에 미리 받는 주택 점검", src:"Claude 초안",
+      ex:[["A pre-listing inspection can help us avoid surprises.","리스팅 전 인스펙션을 받아 두면 뜻밖의 문제를 피할 수 있어요."],["We can share the pre-listing inspection with buyers.","리스팅 전 인스펙션 보고서를 바이어에게 보여 줄 수 있어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 새 리스팅 쇼잉과 오픈 하우스", src:"Claude 초안", other:"Rachel", lines:[
+      ["Rachel","Hi Kay, it's Rachel. I saw your new listing on Oak Crescent.","안녕하세요 Kay, 레이철이에요. Oak Crescent 새 리스팅 봤어요."],
+      ["Kay","Hi Rachel. Thanks for calling. It just went live this morning.","안녕하세요 레이철. 전화 고마워요. 오늘 아침에 막 올라갔어요."],
+      ["Rachel","My buyers love the photos. Is there an open house?","제 바이어가 사진을 아주 좋아해요. 오픈 하우스 해요?"],
+      ["Kay","Yes, Saturday and Sunday from two to four. The virtual tour is up too.","네, 토요일과 일요일 2시부터 4시까지요. 온라인 투어도 올라가 있어요."],
+      ["Rachel","Great. Are you holding offers?","좋아요. 오퍼는 모아 두시나요?"],
+      ["Kay","We are. The offer date is next Wednesday at seven.","네. 오퍼 날짜는 다음 주 수요일 7시예요."],
+      ["Rachel","Can we book a private showing before that?","그 전에 따로 쇼잉을 잡을 수 있을까요?"],
+      ["Kay","Of course. Please read the showing instructions. The lockbox is on the side door.","그럼요. 쇼잉 안내를 읽어 주세요. lockbox는 옆문에 있어요."],
+      ["Rachel","Will do. Did the seller do a pre-listing inspection?","그럴게요. 셀러가 리스팅 전 인스펙션을 받았나요?"],
+      ["Kay","Yes, it's attached to the listing. I'll email the feature sheet too. Please send me feedback after.","네, 리스팅에 첨부돼 있어요. 집 소개지도 메일로 보낼게요. 보시고 의견 보내 주세요."]]},
+    {name:"셀러 상담 — 리스팅 계약과 내놓기 전 준비", src:"Claude 초안", other:"Helen", lines:[
+      ["Helen","Kay, we're ready to sign the listing agreement.","Kay, 리스팅 계약서에 서명할 준비가 됐어요."],
+      ["Kay","Great. Before we list, I'd recommend a pre-listing inspection.","좋아요. 내놓기 전에 리스팅 전 인스펙션을 받아 보시길 권해요."],
+      ["Helen","Why do we need that?","그게 왜 필요해요?"],
+      ["Kay","If we get multiple offers, buyers can offer with more confidence.","오퍼가 여러 개 들어올 때 바이어가 더 안심하고 오퍼를 넣을 수 있어요."],
+      ["Helen","Makes sense. When will the photos be taken?","그렇네요. 사진은 언제 찍어요?"],
+      ["Kay","Next Tuesday, once you declutter and the staging is done.","다음 주 화요일이요. 짐 정리와 스테이징이 끝나면요."],
+      ["Helen","And the open house?","오픈 하우스는요?"],
+      ["Kay","The first weekend. The virtual tour will help buyers from out of town too.","첫 주말에 해요. 온라인 투어는 다른 지역 바이어에게도 도움이 될 거예요."],
+      ["Helen","What if it sits on the market for a long time?","시장에 오래 남아 있으면 어떡해요?"],
+      ["Kay","If the days on market go up, we'll review the comparables together and adjust.","나와 있는 기간이 길어지면 비교 매물을 같이 다시 보고 조정할게요."]]}
+  ]
+},
+{
   date: "2026-12-25",
   title: "콘도 — 특별 부과금·출입 카드·전망 확인",
   sentences: [
