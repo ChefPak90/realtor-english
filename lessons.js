@@ -3,6 +3,55 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-27",
+  title: "모기지·금융 — 고정·변동 금리·월 납입금·브리지론",
+  sentences: [
+    {src:"Claude 초안", en:"Are you leaning toward a fixed rate or a variable rate?", ko:"고정 금리와 변동 금리 중 어느 쪽으로 마음이 기우세요?", tip:"<b>VAIR</b>-ee-uh-bul · variable의 v는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"What monthly payment would you be comfortable with?", ko:"매달 얼마 정도 내시면 부담이 없으시겠어요?", tip:"<b>MUNTH</b>-lee · monthly의 th는 혀끝을 이 사이에"},
+    {src:"Claude 초안", en:"Don't forget to set aside some money for closing costs.", ko:"클로징 비용으로 쓸 돈도 잊지 말고 따로 챙겨 두세요.", tip:"<b>KLOH</b>-zing <b>KOSTS</b> · costs의 o를 coast처럼 '오우'로 하지 않기"},
+    {src:"Claude 초안", en:"A longer amortization usually means a lower monthly payment.", ko:"상환 기간이 길면 보통 월 납입금이 줄어요.", tip:"am-er-tih-<b>ZAY</b>-shun · 강세는 뒤쪽 '제이'에, z 소리를 또렷이"},
+    {src:"Claude 초안", en:"If your closing dates don't line up, ask about a bridge loan.", ko:"두 집 클로징 날짜가 안 맞으면 브리지론을 문의해 보세요.", tip:"<b>BRIJ</b> <b>LOHN</b> · loan의 l은 혀끝을 윗잇몸에 (r로 하지 않기)"}
+  ],
+  words: [
+    {w:"fixed rate", say:"<b>FIKST</b> <b>RAYT</b>", mean:"고정 금리 — 약정 기간 동안 바뀌지 않는 금리", src:"Claude 초안",
+      ex:[["With a fixed rate, your payment stays the same during the term.","고정 금리는 약정 기간 동안 납입금이 그대로예요."],["My clients feel safer with a fixed rate.","제 고객은 고정 금리가 더 마음이 놓인대요."]]},
+    {w:"variable rate", say:"<b>VAIR</b>-ee-uh-bul <b>RAYT</b>", mean:"변동 금리 — 시장 상황에 따라 오르내리는 금리", src:"Claude 초안",
+      ex:[["A variable rate can go up or down over time.","변동 금리는 시간이 지나면서 오르거나 내릴 수 있어요."],["Ask your broker how a variable rate would affect your budget.","변동 금리면 예산이 어떻게 달라지는지 브로커에게 물어보세요."]]},
+    {w:"monthly payment", say:"<b>MUNTH</b>-lee <b>PAY</b>-ment", mean:"월 납입금 — 매달 갚는 모기지 금액", src:"Claude 초안",
+      ex:[["Your broker can estimate the monthly payment for this house.","브로커가 이 집의 월 납입금을 어림해 줄 수 있어요."],["Remember to add the maintenance fees to your monthly payment.","월 납입금에 관리비도 더해서 생각하세요."]]},
+    {w:"amortization", say:"am-er-tih-<b>ZAY</b>-shun", mean:"(모기지) 상환 기간 — 대출을 다 갚는 데 걸리는 전체 기간", src:"Claude 초안",
+      ex:[["What amortization did your lender offer you?","대출 기관이 상환 기간을 얼마로 제안했어요?"],["A shorter amortization means you pay less interest overall.","상환 기간이 짧으면 내는 이자가 전체로는 줄어요."]]},
+    {w:"closing costs", say:"<b>KLOH</b>-zing <b>KOSTS</b>", mean:"클로징 비용 — 변호사비·세금처럼 집값 말고 클로징 때 드는 돈", src:"Claude 초안",
+      ex:[["Your lawyer can give you an estimate of the closing costs.","변호사가 클로징 비용을 어림잡아 알려 줄 수 있어요."],["Closing costs are separate from your down payment.","클로징 비용은 다운페이먼트와 별개예요."]]},
+    {w:"bridge loan", say:"<b>BRIJ</b> <b>LOHN</b>", mean:"브리지론 — 살던 집 매매 대금이 들어오기 전에 새 집을 클로징할 때 잠깐 쓰는 대출", src:"Claude 초안",
+      ex:[["They need a bridge loan for about two weeks.","그분들은 2주 정도 브리지론이 필요해요."],["Does your lender offer bridge loans?","거래하시는 대출 기관에서 브리지론을 해 주나요?"]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 클로징 날짜와 브리지론", src:"Claude 초안", other:"Karen", lines:[
+      ["Karen","Hi Kay, my sellers like your offer, but they need an earlier closing.","안녕하세요 Kay, 셀러가 오퍼는 마음에 들어 하는데 클로징을 더 앞당겨야 한대요."],
+      ["Kay","Thanks, Karen. How much earlier are they thinking?","고마워요 캐런. 얼마나 앞당기고 싶어 하세요?"],
+      ["Karen","About two weeks. Is that possible?","2주쯤이요. 가능할까요?"],
+      ["Kay","Maybe. My buyers' current home closes at the end of the month.","될 수도 있어요. 바이어가 지금 사는 집이 월말에 클로징이거든요."],
+      ["Karen","So they'd own both homes for a short time?","그럼 잠깐 집 두 채를 갖게 되는 거네요?"],
+      ["Kay","Right. They would need a bridge loan, so I'll check with their mortgage broker.","맞아요. 브리지론이 필요할 테니 모기지 브로커에게 확인해 볼게요."],
+      ["Karen","Okay. Is their sale firm?","알겠어요. 그쪽 집 매매는 확정됐나요?"],
+      ["Kay","Yes, it went firm last week. Their lender will want to see the paperwork.","네, 지난주에 확정됐어요. 대출 기관에서 서류를 보자고 할 거예요."],
+      ["Karen","Great. Can you let me know by tomorrow?","좋아요. 내일까지 알려 주실 수 있어요?"],
+      ["Kay","Will do. If it works, please send the sign back with the new date.","그럴게요. 가능하면 새 날짜로 수정한 오퍼를 보내 주세요."]]},
+    {name:"고객 상담 — 월 납입금과 금리 고르기", src:"Claude 초안", other:"Brian", lines:[
+      ["Brian","Kay, we got our pre-approval, but now I'm confused about the rates.","Kay, 사전승인은 받았는데 이제 금리가 헷갈려요."],
+      ["Kay","That's normal. Did your broker explain fixed and variable rates?","다들 그러세요. 브로커가 고정 금리와 변동 금리를 설명해 줬어요?"],
+      ["Brian","A little. Which one should we choose?","조금요. 어느 쪽을 골라야 할까요?"],
+      ["Kay","That's a question for your broker. I can't give mortgage advice.","그건 브로커에게 물어보셔야 해요. 저는 모기지 조언을 드릴 수 없어요."],
+      ["Brian","Fair enough. What should I ask?","그렇겠네요. 뭘 물어보면 될까요?"],
+      ["Kay","Ask for the monthly payment with each one, and if there's a rate hold.","각각 월 납입금이 얼마인지, 금리 보장이 있는지 물어보세요."],
+      ["Brian","Good idea. Is the down payment all we need to save?","좋은 생각이에요. 다운페이먼트만 모아 두면 되나요?"],
+      ["Kay","No, you'll also need money for closing costs. Your lawyer can give you an estimate.","아니요, 클로징 비용도 필요해요. 변호사가 어림잡아 알려 줄 수 있어요."],
+      ["Brian","Okay. I'll call them both on Monday.","알겠어요. 월요일에 두 분 모두에게 전화할게요."],
+      ["Kay","Perfect. Once you know your budget, I'll book some showings.","좋아요. 예산이 정해지면 쇼잉을 잡을게요."]]}
+  ]
+},
+{
   date: "2026-12-26",
   title: "리스팅 상담 — 리스팅 계약·오픈 하우스·온라인 투어",
   sentences: [
