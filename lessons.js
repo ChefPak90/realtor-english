@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-28",
+  title: "동네·입지 설명 — 걷기 좋은 동네·길가 주차·집 뒤쪽 환경",
+  sentences: [
+    {src:"Claude 초안", en:"This area is very walkable, so you may not need a second car.", ko:"이 동네는 걸어 다니기 좋아서 차가 두 대까지는 필요 없을 수도 있어요.", tip:"<b>WAW</b>-kuh-bul · walk의 l은 소리 안 남, 끝의 -able은 약하게"},
+    {src:"Claude 초안", en:"The backyard backs onto a park, so there are no houses behind you.", ko:"뒷마당이 공원과 맞닿아 있어서 뒤에 집이 없어요.", tip:"<b>BAKS</b> on-too · park의 p를 f로 하지 않기"},
+    {src:"Claude 초안", en:"I love the mature trees on this street.", ko:"이 길은 크게 자란 나무들이 있어서 정말 좋아요.", tip:"muh-<b>CHOOR</b> <b>TREEZ</b> · trees의 끝 s는 z 소리"},
+    {src:"Claude 초안", en:"Let's check the street parking rules with the city.", ko:"길가 주차 규정은 시청에 확인해 봐요.", tip:"<b>STREET</b> <b>PAR</b>-king · street을 '스트리트' 네 박자로 늘리지 않기 (한 박자)"},
+    {src:"Claude 초안", en:"It's an up-and-coming area with a lot of new shops.", ko:"새 가게가 많이 생기며 떠오르는 동네예요.", tip:"up-and-<b>KUM</b>-ing · and는 약하게 '언'처럼 붙여서"}
+  ],
+  words: [
+    {w:"walkable", say:"<b>WAW</b>-kuh-bul", mean:"걸어 다니기 좋은 — 가게·학교·정류장 등을 걸어서 갈 수 있는", src:"Claude 초안",
+      ex:[["My buyers are looking for a walkable area.","제 바이어는 걸어 다니기 좋은 동네를 찾고 있어요."],["It's one of the most walkable parts of the city.","이 도시에서 걸어 다니기 가장 좋은 곳 중 하나예요."]]},
+    {w:"backs onto", say:"<b>BAKS</b> on-too", mean:"(집 뒤쪽이) ~와 맞닿아 있다", src:"Claude 초안",
+      ex:[["The house backs onto a school field.","이 집은 뒤쪽이 학교 운동장과 맞닿아 있어요."],["Does the property back onto a busy road?","그 집 뒤쪽이 차가 많은 큰길과 맞닿아 있나요?"]]},
+    {w:"mature trees", say:"muh-<b>CHOOR</b> <b>TREEZ</b>", mean:"크게 자란 나무 — 오래된 동네의 장점으로 자주 말함", src:"Claude 초안",
+      ex:[["The mature trees give the backyard a lot of shade.","큰 나무들 덕분에 뒷마당에 그늘이 많아요."],["Older streets often have mature trees and bigger lots.","오래된 길에는 큰 나무가 많고 대지도 더 넓은 편이에요."]]},
+    {w:"street parking", say:"<b>STREET</b> <b>PAR</b>-king", mean:"길가 주차 — 집 앞 도로에 차를 세우는 것", src:"Claude 초안",
+      ex:[["Is overnight street parking allowed here?","여기는 밤새 길가 주차가 되나요?"],["You may need a permit for street parking.","길가 주차에는 허가증이 필요할 수 있어요."]]},
+    {w:"up-and-coming", say:"up-and-<b>KUM</b>-ing", mean:"떠오르는, 앞으로 좋아질 것 같은 (동네)", src:"Claude 초안",
+      ex:[["Many first-time buyers are looking at up-and-coming areas.","첫 집을 사는 많은 분들이 떠오르는 동네를 보고 있어요."],["A few years ago, people called this area up-and-coming.","몇 년 전에는 이곳을 떠오르는 동네라고들 했어요."]]},
+    {w:"daycare", say:"<b>DAY</b>-kair", mean:"어린이집", src:"Claude 초안",
+      ex:[["Is there a daycare close to this house?","이 집 가까이에 어린이집이 있나요?"],["Call the daycare early, because there may be a waiting list.","대기자가 있을 수 있으니 어린이집에 일찍 전화해 보세요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 집 뒤쪽과 주차 묻기", src:"Claude 초안", other:"Steve", lines:[
+      ["Kay","Hi Steve, it's Kay. I have a few questions about your listing on Willow Lane.","안녕하세요 스티브, Kay예요. Willow Lane 리스팅에 대해 몇 가지 여쭤볼게요."],
+      ["Steve","Sure, go ahead.","네, 말씀하세요."],
+      ["Kay","What does the property back onto?","그 집 뒤쪽은 뭐와 맞닿아 있나요?"],
+      ["Steve","It backs onto a park. There's a trail back there too.","공원과 맞닿아 있어요. 그쪽에 산책로도 있어요."],
+      ["Kay","Nice. My buyers have two cars. How's the street parking?","좋네요. 바이어가 차가 두 대예요. 길가 주차는 어때요?"],
+      ["Steve","It's usually easy, but check the overnight rules with the city.","보통은 쉬운데, 밤샘 주차 규정은 시청에 확인해 보세요."],
+      ["Kay","Will do. Does it get noisy during rush hour?","그럴게요. 출퇴근 시간에는 시끄러운가요?"],
+      ["Steve","Not really. The main road is a few blocks away.","별로요. 큰길은 몇 블록 떨어져 있어요."],
+      ["Kay","Great. I'll send a showing request for Saturday and give you feedback after.","좋아요. 토요일로 쇼잉 요청을 보내고, 끝나면 의견 드릴게요."]]},
+    {name:"쇼잉 — 바이어와 동네 걸어 보기", src:"Claude 초안", other:"Megan", lines:[
+      ["Megan","This street is beautiful. Look at those trees!","이 길 정말 예쁘네요. 저 나무들 좀 보세요!"],
+      ["Kay","I love the mature trees here. They really add to the curb appeal.","여기 큰 나무들이 참 좋아요. 집의 첫인상도 훨씬 좋아 보이고요."],
+      ["Megan","Can we walk to any shops?","걸어갈 만한 가게가 있어요?"],
+      ["Kay","Yes, it's very walkable. The plaza is just around the corner.","네, 걸어 다니기 아주 좋아요. 모퉁이만 돌면 plaza예요."],
+      ["Megan","Great. We'll also need a daycare for our daughter.","좋네요. 딸이 다닐 어린이집도 필요해요."],
+      ["Kay","There's one near the rec centre. I'd call and ask about the waiting list.","rec centre 근처에 하나 있어요. 전화해서 대기자가 있는지 물어보시는 게 좋아요."],
+      ["Megan","My friend says this area is up-and-coming. Is that true?","친구가 이 동네가 떠오르는 곳이래요. 정말이에요?"],
+      ["Kay","There are a lot of new shops, but nobody can promise future prices.","새 가게는 많이 생겼지만, 앞으로의 가격은 아무도 장담할 수 없어요."],
+      ["Megan","That's fair. Could we come back in the evening?","맞는 말씀이에요. 저녁에 다시 와 볼 수 있을까요?"],
+      ["Kay","Good idea. We can check the noise and the street parking then.","좋은 생각이에요. 그때 소음과 길가 주차를 확인해 보면 돼요."]]}
+  ]
+},
+{
   date: "2026-12-27",
   title: "모기지·금융 — 고정·변동 금리·월 납입금·브리지론",
   sentences: [
