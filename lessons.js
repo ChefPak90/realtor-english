@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-29",
+  title: "문제 상황 — 겹친 예약·갑작스러운 취소·착오 바로잡기",
+  sentences: [
+    {src:"Claude 초안", en:"I'm so sorry, I double-booked myself this afternoon.", ko:"정말 죄송해요, 제가 오늘 오후 약속을 겹치게 잡았어요.", tip:"<b>DUB</b>-ul-<b>BUUKT</b> · booked의 끝 ed는 t 소리"},
+    {src:"Claude 초안", en:"There was a mix-up with the lockbox code.", ko:"lockbox 코드에 착오가 있었어요.", tip:"<b>MIKS</b>-up · 이어서 '믹섭'처럼, x 뒤에 '으'를 넣지 않기"},
+    {src:"Claude 초안", en:"The seller had to cancel at the last minute.", ko:"셀러가 직전에 취소할 수밖에 없었어요.", tip:"<b>KAN</b>-sul · last의 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"Give me a few minutes, and I'll sort it out.", ko:"몇 분만 주시면 제가 해결할게요.", tip:"sort it <b>OWT</b> · 세 단어를 이어서, sort의 t는 가볍게 굴려서"},
+    {src:"Claude 초안", en:"That was my mistake, and I'll make it up to you.", ko:"제 실수였어요. 꼭 만회할게요.", tip:"mih-<b>STAYK</b> · make it up은 '메이키럽'처럼 이어서"}
+  ],
+  words: [
+    {w:"double-booked", say:"<b>DUB</b>-ul-<b>BUUKT</b>", mean:"예약이 겹친 — 같은 시간에 약속이 두 개 잡힌", src:"Claude 초안",
+      ex:[["The two o'clock showing was double-booked.","2시 쇼잉 예약이 겹쳤어요."],["I think we're double-booked. Can you come at three instead?","예약이 겹친 것 같아요. 대신 3시에 오실 수 있어요?"]]},
+    {w:"mix-up", say:"<b>MIKS</b>-up", mean:"착오, 혼선 — 시간·주소·서류 등이 뒤바뀐 일", src:"Claude 초안",
+      ex:[["Sorry about the mix-up with the address.","주소에 착오가 있어서 죄송해요."],["There was a mix-up, and we got the wrong form.","착오가 있어서 다른 양식을 받았어요."]]},
+    {w:"last-minute", say:"<b>LAST</b>-<b>MIN</b>-it", mean:"직전의, 막판의", src:"Claude 초안",
+      ex:[["Thanks for fitting in a last-minute showing.","직전에 부탁드렸는데 쇼잉을 넣어 주셔서 고마워요."],["The seller made a last-minute change to the offer.","셀러가 막판에 오퍼 내용을 바꿨어요."]]},
+    {w:"sort out", say:"sort <b>OWT</b>", mean:"(문제를) 해결하다, 정리하다", src:"Claude 초안",
+      ex:[["Let's sort out the paperwork before Friday.","금요일 전에 서류를 정리해요."],["The lawyers are sorting out a small problem.","변호사들이 작은 문제를 해결하고 있어요."]]},
+    {w:"fall through", say:"fawl <b>THROO</b>", mean:"(거래·계획이) 무산되다", src:"Claude 초안",
+      ex:[["Their first deal fell through because of financing.","그분들의 첫 거래는 파이낸싱 때문에 무산됐어요."],["If this one falls through, we'll keep looking.","이번 건이 무산되면 계속 찾아볼게요."]]},
+    {w:"make it up to you", say:"make it <b>UP</b> to yoo", mean:"(실수나 불편을) 만회하다, 보상하다", src:"Claude 초안",
+      ex:[["I'm sorry about today. Let me make it up to you.","오늘 일은 죄송해요. 제가 만회할게요."],["We missed your call, but we'll make it up to you.","전화를 못 받았지만 꼭 만회할게요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터에게 전화 — 문 앞에서 lockbox가 안 열릴 때", src:"Claude 초안", other:"Tony", lines:[
+      ["Kay","Hi Tony, it's Kay. I'm at your listing, but the lockbox won't open.","안녕하세요 토니, Kay예요. 리스팅 집 앞인데 lockbox가 안 열려요."],
+      ["Tony","Oh no. Which code are you using?","이런. 어떤 코드를 쓰고 계세요?"],
+      ["Kay","The one in the showing instructions. Could there be a mix-up?","쇼잉 안내에 있는 코드요. 혹시 착오가 있었을까요?"],
+      ["Tony","Yes, sorry. We changed it this morning. I'll text you the new one.","네, 죄송해요. 오늘 아침에 바꿨어요. 새 코드를 문자로 보낼게요."],
+      ["Kay","Thanks. There's another agent here too. Are we double-booked?","고마워요. 다른 에이전트도 와 있어요. 예약이 겹쳤나요?"],
+      ["Tony","It looks like it. Let me sort it out with my office.","그런 것 같네요. 사무실과 얘기해서 해결할게요."],
+      ["Kay","No problem. They can go first if we can keep our time slot after them.","괜찮아요. 그다음 시간대를 저희가 쓸 수 있으면 그분들이 먼저 보셔도 돼요."],
+      ["Tony","That's very kind. Take all the time you need.","정말 친절하시네요. 필요한 만큼 천천히 보세요."],
+      ["Kay","Thanks, Tony. I'll send you feedback tonight.","고마워요 토니. 오늘 밤 의견 보내드릴게요."]]},
+    {name:"고객에게 전화 — 쇼잉이 직전에 취소됐을 때", src:"Claude 초안", other:"Linda", lines:[
+      ["Kay","Hi Linda, I'm sorry, but the seller just cancelled our showing.","안녕하세요 린다, 죄송한데 셀러가 방금 쇼잉을 취소했어요."],
+      ["Linda","Really? We're already in the car.","정말요? 저희 벌써 차에 탔는데요."],
+      ["Kay","I know, and I'm sorry it's so last-minute. They accepted a conditional offer today.","그러시죠, 이렇게 직전에 알려 드려 죄송해요. 오늘 조건부 오퍼를 수락했대요."],
+      ["Linda","Oh. So the house is gone?","아. 그럼 그 집은 끝난 거예요?"],
+      ["Kay","Not completely. It isn't firm yet, so the deal could still fall through.","완전히는 아니에요. 아직 확정이 아니라서 거래가 무산될 수도 있어요."],
+      ["Linda","Will you let us know if that happens?","그렇게 되면 알려 주실 거죠?"],
+      ["Kay","Of course. I've asked the listing agent to call me right away.","그럼요. 리스팅 에이전트에게 바로 전화해 달라고 했어요."],
+      ["Linda","Okay. We were really looking forward to today.","알겠어요. 오늘을 정말 기대했는데요."],
+      ["Kay","Let me make it up to you. There's an open house nearby with a similar layout.","제가 만회할게요. 근처에 구조가 비슷한 집이 오픈 하우스를 하고 있어요."],
+      ["Linda","That sounds good. Send me the address, and we'll meet you there.","좋아요. 주소 보내 주시면 거기서 봬요."]]}
+  ]
+},
+{
   date: "2026-12-28",
   title: "동네·입지 설명 — 걷기 좋은 동네·길가 주차·집 뒤쪽 환경",
   sentences: [
