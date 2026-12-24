@@ -3,6 +3,53 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2026-12-30",
+  title: "쇼잉 예약 — 두 번째 쇼잉·급한 요청·출입 방법 확인",
+  sentences: [
+    {src:"Claude 초안", en:"My buyers loved the house and would like a second showing.", ko:"제 바이어가 집을 정말 마음에 들어 해서 한 번 더 보고 싶어 해요.", tip:"<b>SEK</b>-und <b>SHOH</b>-ing · loved의 v는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"I know it's short notice, but could we come by at five?", ko:"급하게 말씀드리는 건 아는데, 5시에 들러도 될까요?", tip:"<b>SHORT</b> <b>NOH</b>-tiss · notice의 끝은 s 소리 ('노티즈' 아님)"},
+    {src:"Claude 초안", en:"Can you squeeze us in between the other showings?", ko:"다른 쇼잉 사이에 저희를 끼워 넣어 주실 수 있어요?", tip:"<b>SKWEEZ</b> us <b>IN</b> · squeeze의 끝은 z 소리, 앞에 '스'를 길게 넣지 않기"},
+    {src:"Claude 초안", en:"Is there an alarm code, or will the system be off?", ko:"경보 해제 코드가 있나요, 아니면 경보를 꺼 두시나요?", tip:"uh-<b>LARM</b> <b>KOHD</b> · alarm의 l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"Please buzz me when you arrive, and I'll let you in.", ko:"도착하시면 인터폰을 눌러 주세요. 문 열어 드릴게요.", tip:"<b>BUZ</b> me · buzz의 끝은 z 소리 (s로 하면 bus처럼 들림)"}
+  ],
+  words: [
+    {w:"second showing", say:"<b>SEK</b>-und <b>SHOH</b>-ing", mean:"두 번째 쇼잉 — 마음에 든 집을 다시 보러 가는 것", src:"Claude 초안",
+      ex:[["We'd like to book a second showing for Thursday evening.","목요일 저녁으로 두 번째 쇼잉을 잡고 싶어요."],["A second showing is a good time to measure the rooms.","두 번째 쇼잉은 방 크기를 재 보기 좋은 때예요."]]},
+    {w:"short notice", say:"<b>SHORT</b> <b>NOH</b>-tiss", mean:"급한 통보 — 미리 알리지 못하고 촉박하게 알리는 것", src:"Claude 초안",
+      ex:[["Sorry for the short notice.","급하게 말씀드려 죄송해요."],["Thanks for fitting us in on such short notice.","이렇게 급하게 부탁드렸는데 시간을 내주셔서 고마워요."]]},
+    {w:"squeeze in", say:"<b>SKWEEZ</b> <b>IN</b>", mean:"(바쁜 일정 사이에) 끼워 넣다", src:"Claude 초안",
+      ex:[["I can squeeze in one more showing before dinner.","저녁 식사 전에 쇼잉을 하나 더 끼워 넣을 수 있어요."],["Could you squeeze us in tomorrow morning?","내일 아침에 저희를 끼워 넣어 주실 수 있어요?"]]},
+    {w:"alarm code", say:"uh-<b>LARM</b> <b>KOHD</b>", mean:"경보 해제 코드 — 집 보안 경보를 끄는 번호", src:"Claude 초안",
+      ex:[["The alarm code is in the showing confirmation.","경보 해제 코드는 쇼잉 확인서에 있어요."],["Please use the same alarm code to set the alarm when you leave.","나가실 때 같은 코드로 경보를 다시 켜 주세요."]]},
+    {w:"buzz", say:"<b>BUZ</b>", mean:"(건물 입구에서) 인터폰을 누르다, buzz in은 문을 열어 들여보내다", src:"Claude 초안",
+      ex:[["Buzz unit 805, and the tenant will let you in.","805호 인터폰을 누르시면 세입자가 문을 열어 줄 거예요."],["The concierge can buzz you in.","concierge가 문을 열어 드릴 수 있어요."]]},
+    {w:"no-show", say:"<b>NOH</b>-shoh", mean:"노쇼 — 연락 없이 약속에 나타나지 않는 것 (또는 그런 사람)", src:"Claude 초안",
+      ex:[["The two o'clock showing was a no-show.","2시 쇼잉은 연락도 없이 안 왔어요."],["Please cancel in the app so you're not marked as a no-show.","노쇼로 처리되지 않게 앱에서 취소해 주세요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터에게 전화 — 급하게 두 번째 쇼잉 잡기", src:"Claude 초안", other:"Mark", lines:[
+      ["Kay","Hi Mark, it's Kay. My buyers saw your listing on Cedar Court yesterday.","안녕하세요 마크, Kay예요. 제 바이어가 어제 Cedar Court 리스팅을 봤어요."],
+      ["Mark","Hi Kay. What did they think?","안녕하세요 Kay. 어떻대요?"],
+      ["Kay","They loved the layout. They'd like a second showing today, if possible.","구조를 정말 좋아했어요. 가능하면 오늘 한 번 더 보고 싶어 해요."],
+      ["Mark","Today is pretty busy. We're almost fully booked.","오늘은 꽤 바빠요. 예약이 거의 다 찼어요."],
+      ["Kay","I know it's short notice. Could you squeeze us in for twenty minutes?","급한 부탁인 건 알아요. 20분만 끼워 넣어 주실 수 있을까요?"],
+      ["Mark","Let me look. Someone just cancelled their six o'clock. Does that work?","한번 볼게요. 방금 6시 팀이 취소했네요. 그때 괜찮으세요?"],
+      ["Kay","Six is perfect. Is the alarm code the same as yesterday?","6시 딱 좋아요. 경보 해제 코드는 어제와 같나요?"],
+      ["Mark","Yes, and the key is still in the lockbox.","네, 열쇠도 그대로 lockbox에 있어요."],
+      ["Kay","Thanks, Mark. If we're running late, I'll text you right away.","고마워요 마크. 늦어지면 바로 문자 드릴게요."]]},
+    {name:"고객과 통화 — 콘도 쇼잉 만날 곳과 들어가는 방법", src:"Claude 초안", other:"Julia", lines:[
+      ["Kay","Hi Julia, your second showing is confirmed for tomorrow at eleven.","안녕하세요 줄리아, 두 번째 쇼잉이 내일 11시로 확정됐어요."],
+      ["Julia","Great! Can I bring my parents this time?","좋아요! 이번에는 부모님을 모시고 가도 될까요?"],
+      ["Kay","Of course. They can use visitor parking behind the building.","그럼요. 건물 뒤 방문자 주차를 쓰시면 돼요."],
+      ["Julia","Where should we meet you?","어디서 만날까요?"],
+      ["Kay","I'll go up first to turn on the lights. Just buzz unit 1204.","제가 먼저 올라가서 불을 켜 둘게요. 1204호 인터폰을 눌러 주세요."],
+      ["Julia","Okay. Can we stay a bit longer than last time?","알겠어요. 지난번보다 조금 더 오래 봐도 돼요?"],
+      ["Kay","Yes, I booked a longer time slot, so you can measure everything.","네, 시간대를 더 길게 잡아서 다 재 보실 수 있어요."],
+      ["Julia","Perfect. I'll bring a tape measure.","좋아요. 줄자 가져갈게요."],
+      ["Kay","Good idea. I'll print the floor plan, so we can write the sizes on it.","좋은 생각이에요. 크기를 적을 수 있게 평면도를 뽑아 갈게요."]]}
+  ]
+},
+{
   date: "2026-12-29",
   title: "문제 상황 — 겹친 예약·갑작스러운 취소·착오 바로잡기",
   sentences: [
