@@ -3,6 +3,100 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-01",
+  title: "오퍼 제출 — 서명 빠진 곳·오퍼 올리기·백업 오퍼",
+  sentences: [
+    {src:"Claude 초안", en:"We're sending you a clean offer with no conditions.", ko:"조건 없는 깔끔한 오퍼를 보내드릴게요.", tip:"<b>KLEEN</b> <b>OF</b>-er · clean의 ee는 길게, l은 혀끝을 윗잇몸에"},
+    {src:"Claude 초안", en:"Our offer expires at nine tonight, so please call me before then.", ko:"저희 오퍼는 오늘 밤 9시에 만료되니 그 전에 전화 주세요.", tip:"ek-<b>SPY</b>-erz · expires의 p를 f로 하지 않기"},
+    {src:"Claude 초안", en:"Your buyers missed one spot. Could they initial page three?", ko:"바이어분들이 한 군데를 빠뜨리셨어요. 3페이지에 이니셜을 해 주실 수 있을까요?", tip:"ih-<b>NISH</b>-ul · 가운데 ti는 sh 소리 ('이니셜'의 '니'에 강세)"},
+    {src:"Claude 초안", en:"The seller is giving everyone a chance to improve their offers.", ko:"셀러가 모두에게 오퍼를 올릴 기회를 주고 있어요.", tip:"im-<b>PROOV</b> · improve의 v는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"Would the seller consider a backup offer from my clients?", ko:"셀러가 제 고객의 백업 오퍼를 고려해 주실까요?", tip:"<b>BAK</b>-up · 이어서 '배컵'처럼, k 뒤에 '으'를 넣지 않기"}
+  ],
+  words: [
+    {w:"clean offer", say:"<b>KLEEN</b> <b>OF</b>-er", mean:"깔끔한 오퍼 — 조건이 없거나 아주 적은 오퍼", src:"Claude 초안",
+      ex:[["The seller chose the clean offer over the higher one.","셀러가 가격이 더 높은 오퍼 대신 조건 없는 오퍼를 골랐어요."],["A clean offer is strong, but it carries more risk for you.","조건 없는 오퍼는 강하지만 고객님께는 위험이 더 커요."]]},
+    {w:"expire", say:"ek-<b>SPY</b>-er", mean:"만료되다 — 정한 시각이 지나 효력이 끝나다", src:"Claude 초안",
+      ex:[["The offer will expire at midnight.","오퍼는 자정에 만료돼요."],["We didn't hear back in time, so our offer expired.","제때 답을 못 받아서 저희 오퍼가 만료됐어요."]]},
+    {w:"initial", say:"ih-<b>NISH</b>-ul", mean:"이니셜로 서명하다 — 페이지나 고친 곳 옆에 이름 첫 글자를 적다", src:"Claude 초안",
+      ex:[["Please initial the bottom of each page.","페이지마다 맨 아래에 이니셜을 해 주세요."],["Both buyers need to initial the change.","바이어 두 분 모두 고친 곳에 이니셜을 하셔야 해요."]]},
+    {w:"clause", say:"<b>KLAWZ</b>", mean:"조항 — 계약서에 넣는 조건이나 약속 한 항목", src:"Claude 초안",
+      ex:[["Let me explain this clause before you sign.","서명하시기 전에 이 조항을 설명해 드릴게요."],["We added a clause about two visits before closing.","클로징 전에 두 번 방문한다는 조항을 넣었어요."]]},
+    {w:"improve an offer", say:"im-<b>PROOV</b> an <b>OF</b>-er", mean:"오퍼를 더 좋게 고치다 — 가격을 올리거나 조건을 줄이는 것", src:"Claude 초안",
+      ex:[["You have until eight to improve your offer.","8시까지 오퍼를 더 좋게 고치실 수 있어요."],["My buyers would like to improve their offer.","제 바이어가 오퍼를 더 좋게 고치고 싶어 해요."]]},
+    {w:"backup offer", say:"<b>BAK</b>-up <b>OF</b>-er", mean:"백업 오퍼 — 먼저 받아들인 오퍼가 무산될 때를 대비해 넣어 두는 오퍼", src:"Claude 초안",
+      ex:[["The first deal fell through, so they went with the backup offer.","첫 거래가 무산돼서 백업 오퍼로 진행했어요."],["Are you open to a backup offer?","백업 오퍼도 받으실 생각이 있나요?"]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 보낸 오퍼 확인과 다시 올리기", src:"Claude 초안", other:"Victor", lines:[
+      ["Kay","Hi Victor, it's Kay. I just emailed you our offer package.","안녕하세요 빅터, Kay예요. 방금 오퍼 서류를 메일로 보냈어요."],
+      ["Victor","Got it, thanks. It looks good, but one initial is missing on page three.","받았어요, 고마워요. 좋아 보이는데 3페이지에 이니셜 하나가 빠졌어요."],
+      ["Kay","Thanks for catching that. My buyers will initial it right now.","알려 주셔서 고마워요. 바이어가 지금 바로 이니셜을 할 거예요."],
+      ["Victor","Great. We have multiple offers, so the seller will review them at seven.","좋아요. 오퍼가 여러 개라서 셀러가 7시에 검토해요."],
+      ["Kay","Okay. Will we get a chance to improve our offer?","알겠어요. 저희가 오퍼를 더 좋게 고칠 기회가 있을까요?"],
+      ["Victor","Maybe, but I can't promise. I'd send your best now.","그럴 수도 있지만 장담은 못 해요. 지금 가장 좋은 오퍼를 보내시는 게 좋아요."],
+      ["Kay","Understood. Ours is a clean offer, and it's irrevocable until eleven tonight.","알겠어요. 저희는 조건 없는 오퍼이고, 오늘 밤 11시까지 철회 불가예요."],
+      ["Victor","Perfect. I'll call you once the seller decides.","좋아요. 셀러가 결정하면 전화드릴게요."],
+      ["Kay","Thanks. I'll send the corrected page soon. Please confirm receipt.","고마워요. 고친 페이지를 곧 보낼게요. 받으시면 확인 부탁드려요."]]},
+    {name:"고객 상담 — 서명 전에 오퍼 같이 읽기", src:"Claude 초안", other:"Natalie", lines:[
+      ["Kay","Natalie, let's go over the offer before you sign anything.","나탈리, 서명하시기 전에 오퍼를 같이 살펴봐요."],
+      ["Natalie","Good. What does this clause mean?","좋아요. 이 조항은 무슨 뜻이에요?"],
+      ["Kay","It makes the offer conditional on a home inspection.","홈 인스펙션을 조건으로 건다는 뜻이에요."],
+      ["Natalie","Would we have a better chance without it?","그걸 빼면 가능성이 더 커질까요?"],
+      ["Kay","A clean offer is stronger, but the condition gives you time for due diligence.","조건 없는 오퍼가 더 강하지만, 조건이 있으면 꼼꼼히 확인할 시간이 생겨요."],
+      ["Natalie","I'd rather keep it. What if they choose someone else?","그냥 두는 게 좋겠어요. 다른 사람을 고르면 어떡하죠?"],
+      ["Kay","Then we can ask about a backup offer, in case the first deal falls through.","그러면 첫 거래가 무산될 때를 대비해 백업 오퍼를 물어볼 수 있어요."],
+      ["Natalie","Okay. Where do I sign?","알겠어요. 어디에 서명해요?"],
+      ["Kay","Sign here, and initial each page. I'll call you before the offer expires.","여기 서명하시고 페이지마다 이니셜을 해 주세요. 오퍼가 만료되기 전에 전화드릴게요."]]}
+  ]
+},
+{
+  date: "2026-12-31",
+  title: "쇼잉 현장 — 채광·바닥재·수납·바로 입주할 수 있는 집",
+  sentences: [
+    {src:"Claude 초안", en:"This room gets a lot of natural light in the morning.", ko:"이 방은 아침에 햇빛이 아주 잘 들어요.", tip:"<b>NACH</b>-er-ul <b>LYT</b> · light의 l은 혀끝을 윗잇몸에 (right처럼 하지 않기)"},
+    {src:"Claude 초안", en:"There's hardwood flooring throughout the main floor.", ko:"1층 전체에 원목 마루가 깔려 있어요.", tip:"<b>HARD</b>-wuud <b>FLOR</b>-ing · flooring의 fl을 pl로 하지 않기"},
+    {src:"Claude 초안", en:"There's a powder room by the front entrance for guests.", ko:"현관 옆에 손님이 쓰기 좋은 간이 화장실이 있어요.", tip:"<b>POW</b>-der room · powder의 p를 f로 하지 않기"},
+    {src:"Claude 초안", en:"You'll have plenty of storage space under the stairs.", ko:"계단 밑에 수납공간이 넉넉해요.", tip:"<b>STOR</b>-ij · storage를 '스토리지' 네 박자로 늘리지 않기 (두 박자)"},
+    {src:"Claude 초안", en:"The house is move-in ready, so you won't need to renovate.", ko:"바로 들어가 살 수 있는 집이라 따로 고치실 필요가 없어요.", tip:"<b>MOOV</b>-in <b>RED</b>-ee · renovate의 v는 B가 아님"}
+  ],
+  words: [
+    {w:"natural light", say:"<b>NACH</b>-er-ul <b>LYT</b>", mean:"자연광, 채광 — 창으로 들어오는 햇빛", src:"Claude 초안",
+      ex:[["The big windows bring in lots of natural light.","큰 창문으로 햇빛이 많이 들어와요."],["My buyers are looking for a home with good natural light.","제 바이어는 채광이 좋은 집을 찾고 있어요."]]},
+    {w:"hardwood flooring", say:"<b>HARD</b>-wuud <b>FLOR</b>-ing", mean:"원목 마루 (바닥재)", src:"Claude 초안",
+      ex:[["Is that hardwood flooring or laminate?","저건 원목 마루예요, 아니면 라미네이트예요?"],["The sellers put in new hardwood flooring last year.","셀러가 작년에 원목 마루를 새로 깔았어요."]]},
+    {w:"high ceilings", say:"<b>HY</b> <b>SEE</b>-lingz", mean:"높은 천장", src:"Claude 초안",
+      ex:[["The high ceilings make the living room feel bigger.","천장이 높아서 거실이 더 넓게 느껴져요."],["Does the basement have high ceilings too?","지하도 천장이 높은가요?"]]},
+    {w:"powder room", say:"<b>POW</b>-der room", mean:"간이 화장실 — 샤워나 욕조 없이 변기와 세면대만 있는 화장실", src:"Claude 초안",
+      ex:[["The powder room is just off the hallway.","간이 화장실은 복도 바로 옆에 있어요."],["There's no powder room on the main floor.","1층에는 간이 화장실이 없어요."]]},
+    {w:"storage space", say:"<b>STOR</b>-ij spayss", mean:"수납공간", src:"Claude 초안",
+      ex:[["The garage has extra storage space on the back wall.","차고 뒷벽 쪽에 수납공간이 더 있어요."],["Is there enough storage space for your family?","가족이 쓰시기에 수납공간이 충분한가요?"]]},
+    {w:"move-in ready", say:"<b>MOOV</b>-in <b>RED</b>-ee", mean:"바로 입주할 수 있는 — 따로 고치지 않아도 되는 상태", src:"Claude 초안",
+      ex:[["They want something move-in ready, not a project.","그분들은 손볼 집 말고 바로 들어가 살 집을 원해요."],["The home was freshly painted and is move-in ready.","페인트를 새로 칠해서 바로 입주할 수 있는 집이에요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 쇼잉 끝나고 집 상태 묻기", src:"Claude 초안", other:"Peter", lines:[
+      ["Kay","Hi Peter, it's Kay. We just finished our showing at your listing on Elm Street.","안녕하세요 피터, Kay예요. 방금 Elm Street 리스팅 쇼잉을 마쳤어요."],
+      ["Peter","Hi Kay. Do you have any feedback for me?","안녕하세요 Kay. 의견 좀 들려주실래요?"],
+      ["Kay","My buyers loved the natural light and the high ceilings.","바이어가 채광과 높은 천장을 정말 좋아했어요."],
+      ["Peter","That's great to hear. Any concerns?","반가운 말씀이네요. 걱정되는 점은요?"],
+      ["Kay","Just one. Is that hardwood flooring under the bedroom carpet?","하나만요. 침실 카펫 밑도 원목 마루인가요?"],
+      ["Peter","I believe so, but let me check with the sellers.","그런 걸로 아는데, 셀러에게 확인해 볼게요."],
+      ["Kay","Thanks. Also, are the new windows still under warranty?","고마워요. 그리고 새 창문은 아직 보증 기간인가요?"],
+      ["Peter","Yes, they are. I'll send you the paperwork tonight.","네, 맞아요. 오늘 밤 서류를 보내드릴게요."],
+      ["Kay","Perfect. If it all looks good, we'd like to book a second showing.","좋아요. 다 괜찮으면 두 번째 쇼잉을 잡고 싶어요."]]},
+    {name:"쇼잉 — 바이어와 방마다 둘러보기", src:"Claude 초안", other:"Hannah", lines:[
+      ["Kay","Come on in, Hannah. Here's the feature sheet for the house.","들어오세요 해나. 이 집 소개지예요."],
+      ["Hannah","Thanks. It feels so bright in here!","고마워요. 집 안이 정말 환하네요!"],
+      ["Kay","The living room faces south, so it gets natural light most of the day.","거실이 남향이라 거의 하루 종일 햇빛이 들어요."],
+      ["Hannah","I love that. Is there a bathroom on this floor?","정말 좋네요. 이 층에 화장실이 있어요?"],
+      ["Kay","Yes, there's a powder room down the hall. The full bathrooms are upstairs.","네, 복도 끝에 간이 화장실이 있어요. 샤워까지 되는 욕실은 위층에 있어요."],
+      ["Hannah","We have a lot of stuff. Where would it all go?","저희가 짐이 많거든요. 그게 다 어디로 들어갈까요?"],
+      ["Kay","The finished basement has plenty of storage space. Let me show you.","마감된 지하에 수납공간이 넉넉해요. 보여 드릴게요."],
+      ["Hannah","Great. Would we have to fix anything before moving in?","좋네요. 이사 들어오기 전에 고쳐야 할 게 있을까요?"],
+      ["Kay","It looks move-in ready to me, but a home inspection will tell us more.","제가 보기엔 바로 입주할 수 있을 것 같은데, 홈 인스펙션을 해 보면 더 정확히 알 수 있어요."]]}
+  ]
+},
+{
   date: "2026-12-30",
   title: "쇼잉 예약 — 두 번째 쇼잉·급한 요청·출입 방법 확인",
   sentences: [
