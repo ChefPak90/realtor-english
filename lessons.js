@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-02",
+  title: "협상 — 양보할 것과 못 할 것·망설이는 상대·조건 더 얹기",
+  sentences: [
+    {src:"Claude 초안", en:"The closing date is a deal breaker for my clients.", ko:"클로징 날짜가 안 맞으면 제 고객은 이 거래를 할 수 없어요.", tip:"<b>DEEL</b> <b>BRAY</b>-ker · breaker의 ea는 '에이' 소리 ('브리커' 아님)"},
+    {src:"Claude 초안", en:"Would your seller be open to a compromise?", ko:"셀러분이 서로 조금씩 양보하실 생각이 있을까요?", tip:"<b>KOM</b>-pruh-myze · 강세는 맨 앞, 끝은 z 소리 ('프로미스' 아님)"},
+    {src:"Claude 초안", en:"We can sweeten the deal with a larger deposit.", ko:"디파짓을 더 올려서 조건을 더 좋게 해 드릴 수 있어요.", tip:"<b>SWEE</b>-tun · larger의 l은 혀끝을 윗잇몸에, r은 혀를 대지 않기"},
+    {src:"Claude 초안", en:"My buyers are still on the fence about the price.", ko:"제 바이어가 가격 때문에 아직 망설이고 있어요.", tip:"on the <b>FENSS</b> · fence의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"Is that offer still on the table?", ko:"그 제안은 아직 유효한가요?", tip:"on the <b>TAY</b>-bul · still의 끝 l은 혀끝을 윗잇몸에"}
+  ],
+  words: [
+    {w:"deal breaker", say:"<b>DEEL</b> <b>BRAY</b>-ker", mean:"거래를 깨는 요소 — 이게 안 맞으면 거래를 안 하겠다는 점", src:"Claude 초안",
+      ex:[["Is the small backyard a deal breaker for you?","뒷마당이 작으면 이 집은 안 되시겠어요?"],["The old roof isn't a deal breaker, but it affects our price.","지붕이 오래됐다고 거래를 접지는 않겠지만, 저희 가격에는 영향이 있어요."]]},
+    {w:"compromise", say:"<b>KOM</b>-pruh-myze", mean:"타협(하다) — 서로 조금씩 양보해 합의하는 것", src:"Claude 초안",
+      ex:[["We found a compromise on the closing date.","클로징 날짜는 서로 양보해서 합의했어요."],["My sellers will compromise on the dates, but not on the price.","제 셀러는 날짜는 양보해도 가격은 양보하지 않을 거예요."]]},
+    {w:"sweeten the deal", say:"<b>SWEE</b>-tun the <b>DEEL</b>", mean:"조건을 더 얹어 제안을 매력 있게 만들다", src:"Claude 초안",
+      ex:[["The seller added the patio set to sweeten the deal.","셀러가 조건을 더 좋게 하려고 파티오 세트를 얹어 줬어요."],["What could we do to sweeten the deal?","어떻게 하면 조건을 더 매력 있게 만들 수 있을까요?"]]},
+    {w:"on the fence", say:"on the <b>FENSS</b>", mean:"(결정을 못 하고) 망설이는", src:"Claude 초안",
+      ex:[["If you're on the fence, let's see the house one more time.","망설여지시면 집을 한 번 더 봐요."],["The seller is on the fence about your offer.","셀러가 보내 주신 오퍼를 두고 망설이고 있어요."]]},
+    {w:"bottom line", say:"<b>BOT</b>-um <b>LYNE</b>", mean:"마지노선 — 더는 양보할 수 없는 가격이나 조건", src:"Claude 초안",
+      ex:[["Let's agree on your bottom line before I call them.","제가 전화하기 전에 고객님의 마지노선을 정해 둬요."],["I can't share my client's bottom line.","제 고객의 마지노선은 말씀드릴 수 없어요."]]},
+    {w:"on the table", say:"on the <b>TAY</b>-bul", mean:"(제안이) 아직 유효한, 논의 중인", src:"Claude 초안",
+      ex:[["Our offer is on the table until eight tonight.","저희 오퍼는 오늘 밤 8시까지 유효해요."],["Is a later closing still on the table?","클로징을 늦추는 것도 아직 논의할 수 있나요?"]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 클로징 날짜를 두고 양보안 찾기", src:"Claude 초안", other:"Monica", lines:[
+      ["Kay","Hi Monica, it's Kay. My buyers read the sign back, and they like the price.","안녕하세요 모니카, Kay예요. 바이어가 수정해서 보내 주신 오퍼를 봤는데 가격은 마음에 든대요."],
+      ["Monica","Great. So do we have a deal?","좋네요. 그럼 합의된 건가요?"],
+      ["Kay","Almost. The closing date is a deal breaker. It's too early for them.","거의요. 그런데 클로징 날짜가 걸려요. 그분들께는 너무 일러서 그대로는 어려워요."],
+      ["Monica","I see. My sellers don't want to wait too long.","그렇군요. 제 셀러는 너무 오래 기다리고 싶어 하지 않으세요."],
+      ["Kay","Would they be open to a compromise? Maybe two weeks later?","서로 조금씩 양보하면 어떨까요? 2주쯤 뒤로요?"],
+      ["Monica","Maybe. What can you offer in return?","될 수도 있죠. 대신 뭘 해 주실 수 있어요?"],
+      ["Kay","We can sweeten the deal with a larger deposit.","디파짓을 더 올려서 조건을 더 좋게 해 드릴 수 있어요."],
+      ["Monica","That could work. I'll talk to them tonight.","그러면 될 것 같아요. 오늘 밤 셀러와 얘기해 볼게요."],
+      ["Kay","Thanks. If they're flexible on the date, we can sign before the deadline.","고마워요. 날짜만 맞춰 주시면 기한 전에 서명할 수 있어요."]]},
+    {name:"고객 상담 — 망설이는 바이어와 기준 정하기", src:"Claude 초안", other:"Eric", lines:[
+      ["Eric","Kay, I'm still on the fence. I like the house, but the price worries me.","Kay, 아직 망설여져요. 집은 좋은데 가격이 걱정돼요."],
+      ["Kay","That's okay. What do you like most about it?","괜찮아요. 어떤 점이 제일 마음에 드세요?"],
+      ["Eric","It's bright, and there's lots of room for our things.","집이 환하고 짐 넣을 자리도 많아요."],
+      ["Kay","Right. It has great storage space, and it's move-in ready.","맞아요. 수납공간이 아주 좋고 바로 입주할 수 있는 집이에요."],
+      ["Eric","Is their last offer still on the table?","그쪽이 마지막으로 낸 제안은 아직 유효해요?"],
+      ["Kay","Yes, until nine tonight. Let's decide your bottom line first.","네, 오늘 밤 9시까지요. 먼저 고객님의 마지노선을 정해요."],
+      ["Eric","Okay. And if they won't accept it?","알겠어요. 그쪽에서 안 받아들이면요?"],
+      ["Kay","Then we can walk away. There's no pressure to buy this one.","그럼 물러나면 돼요. 꼭 이 집을 사셔야 하는 건 아니에요."],
+      ["Eric","That makes me feel better. Let me talk to my wife.","그 말을 들으니 마음이 놓이네요. 아내와 얘기해 볼게요."],
+      ["Kay","Take your time. Just call me by eight, so I can prepare the paperwork.","천천히 얘기하세요. 서류를 준비할 수 있게 8시까지만 전화 주세요."]]}
+  ]
+},
+{
   date: "2027-01-01",
   title: "오퍼 제출 — 서명 빠진 곳·오퍼 올리기·백업 오퍼",
   sentences: [
