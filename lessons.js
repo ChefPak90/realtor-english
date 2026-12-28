@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-03",
+  title: "조건 — 살던 집 매매 조건·업자 견적·조건 충족 통지서",
+  sentences: [
+    {src:"Claude 초안", en:"Our offer is conditional on the sale of my buyers' home.", ko:"저희 오퍼는 바이어가 살던 집이 팔리는 것을 조건으로 해요.", tip:"<b>SAYL</b> · sale의 끝 l은 혀끝을 윗잇몸에 (sell처럼 짧게 하지 않기)"},
+    {src:"Claude 초안", en:"The seller will accept that condition with an escape clause.", ko:"셀러가 escape clause를 넣으면 그 조건을 받아들이겠대요.", tip:"ih-<b>SKAYP</b> <b>KLAWZ</b> · clause의 끝은 z 소리"},
+    {src:"Claude 초안", en:"The inspector found some old wiring in the basement.", ko:"인스펙터가 지하에서 오래된 전기 배선을 발견했어요.", tip:"<b>WYR</b>-ing · wiring의 w는 입술을 둥글게 내밀고 시작"},
+    {src:"Claude 초안", en:"Let's get a quote before we decide on the condition.", ko:"조건을 어떻게 할지 정하기 전에 견적을 받아 봐요.", tip:"<b>KWOHT</b> · quote의 qu는 '쿠오'로 나누지 말고 kw로 붙여서"},
+    {src:"Claude 초안", en:"My buyers just signed the notice of fulfilment.", ko:"바이어가 방금 조건 충족 통지서에 서명했어요.", tip:"ful-<b>FIL</b>-ment · f 두 번 모두 윗니를 아랫입술에"}
+  ],
+  words: [
+    {w:"escape clause", say:"ih-<b>SKAYP</b> <b>KLAWZ</b>", mean:"조건부 계약 중에도 셀러가 다른 오퍼를 받을 수 있게 하는 조항 — 그때 첫 바이어는 정해진 시간 안에 조건을 풀지 결정", src:"Claude 초안",
+      ex:[["With an escape clause, the seller can keep showing the house.","escape clause가 있으면 셀러가 집을 계속 보여 줄 수 있어요."],["Let me explain how the escape clause works.","escape clause가 어떻게 작동하는지 설명해 드릴게요."]]},
+    {w:"notice of fulfilment", say:"<b>NOH</b>-tiss of ful-<b>FIL</b>-ment", mean:"조건 충족 통지서 — 조건이 충족됐다고 상대 쪽에 알리는 서류", src:"Claude 초안",
+      ex:[["Please send the notice of fulfilment before the deadline.","기한 전에 조건 충족 통지서를 보내 주세요."],["We received your notice of fulfilment, so the deal is firm.","조건 충족 통지서를 받았으니 거래가 확정됐어요."]]},
+    {w:"quote", say:"<b>KWOHT</b>", mean:"견적(서) — 공사나 수리에 드는 비용을 미리 받아 보는 것", src:"Claude 초안",
+      ex:[["The roofer will send us a quote tomorrow.","지붕 업자가 내일 견적을 보내 줄 거예요."],["I'd get at least two quotes for the repair.","수리 견적은 적어도 두 군데서 받아 보시는 게 좋아요."]]},
+    {w:"red flag", say:"<b>RED</b> <b>FLAG</b>", mean:"위험 신호 — 더 확인해 봐야 할 문제의 조짐", src:"Claude 초안",
+      ex:[["Fresh paint on one basement wall can be a red flag.","지하 벽 한 곳만 새로 칠한 건 위험 신호일 수 있어요."],["The inspector didn't see any major red flags.","인스펙터가 보기에 큰 위험 신호는 없었어요."]]},
+    {w:"foundation", say:"fown-<b>DAY</b>-shun", mean:"(집의) 기초 — 건물을 받치는 맨 아래 구조", src:"Claude 초안",
+      ex:[["There's a small crack in the foundation.","기초에 작은 금이 하나 있어요."],["Has the seller done any work on the foundation?","셀러가 기초 공사를 한 적이 있나요?"]]},
+    {w:"wiring", say:"<b>WYR</b>-ing", mean:"전기 배선", src:"Claude 초안",
+      ex:[["The sellers updated the wiring when they renovated.","셀러가 집을 고칠 때 배선도 새로 했어요."],["Your insurance company may ask about the wiring.","보험사에서 배선에 대해 물어볼 수 있어요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 살던 집 매매 조건과 escape clause", src:"Claude 초안", other:"Diane", lines:[
+      ["Kay","Hi Diane, it's Kay. Did the seller have a chance to look at our offer?","안녕하세요 다이앤, Kay예요. 셀러가 저희 오퍼를 보셨나요?"],
+      ["Diane","Yes. They like the price, but the condition on your buyers' sale worries them.","네. 가격은 마음에 들어 하는데, 바이어분들 집이 팔려야 한다는 조건을 걱정하세요."],
+      ["Kay","I understand. Their home is already listed, and the feedback has been good.","이해해요. 바이어 집은 이미 리스팅돼 있고, 보고 간 분들 반응도 좋아요."],
+      ["Diane","The seller would accept it with an escape clause.","escape clause를 넣으면 셀러가 받아들이겠대요."],
+      ["Kay","So you'd keep showing the house, and we'd get notice of another offer?","그럼 집은 계속 보여 주시고, 다른 오퍼가 들어오면 저희에게 통지해 주시는 거죠?"],
+      ["Diane","Exactly. Then your buyers would have two days to decide.","맞아요. 그러면 바이어분들이 이틀 안에 결정하셔야 해요."],
+      ["Kay","That sounds like a fair compromise. Let me go over it with them tonight.","서로 양보한 좋은 안 같아요. 오늘 밤 바이어와 살펴볼게요."],
+      ["Diane","Great. I'll send you the wording this afternoon.","좋아요. 오늘 오후에 문구를 보내드릴게요."],
+      ["Kay","Thanks. I'll confirm receipt and call you before the deadline.","고마워요. 받으면 확인해 드리고 기한 전에 전화드릴게요."]]},
+    {name:"고객과 통화 — 인스펙션 뒤 견적 받고 조건 정하기", src:"Claude 초안", other:"Sophie", lines:[
+      ["Sophie","Kay, the inspector mentioned a crack in the foundation. Is that a red flag?","Kay, 인스펙터가 기초에 금이 있다고 했어요. 위험 신호인가요?"],
+      ["Kay","It could be minor, but I'm not an expert. Let's ask a foundation specialist.","별것 아닐 수도 있지만 저는 전문가가 아니에요. 기초 전문가에게 물어봐요."],
+      ["Sophie","Okay. What about the old wiring?","알겠어요. 오래된 배선은요?"],
+      ["Kay","I'd have an electrician look at it and give us a quote.","전기 기사에게 보이고 견적을 받는 게 좋겠어요."],
+      ["Sophie","Do we have enough time for all that?","그걸 다 할 시간이 있을까요?"],
+      ["Kay","It's tight, so I'll ask for a short extension today.","빠듯해서 오늘 짧게 연장을 요청할게요."],
+      ["Sophie","And if everything looks fine?","다 괜찮으면요?"],
+      ["Kay","Then you sign the notice of fulfilment, and that condition is done.","그럼 조건 충족 통지서에 서명하시면 그 조건은 끝나요."],
+      ["Sophie","What if the repairs cost too much?","수리비가 너무 많이 나오면요?"],
+      ["Kay","Then we can try to negotiate, or you can walk away. Don't waive anything yet.","그럼 협상해 보거나 물러나실 수 있어요. 아직 어떤 조건도 포기하지 마세요."]]}
+  ]
+},
+{
   date: "2027-01-02",
   title: "협상 — 양보할 것과 못 할 것·망설이는 상대·조건 더 얹기",
   sentences: [
