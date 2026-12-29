@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-04",
+  title: "클로징 준비 — 잔금 준비·우편물 주소 변경·집 비우기",
+  sentences: [
+    {src:"Claude 초안", en:"Please get the bank draft ready a day before closing.", ko:"클로징 하루 전에 bank draft를 준비해 주세요.", tip:"<b>BANK</b> <b>DRAFT</b> · draft의 f를 p로 하지 않기, 끝 t는 살짝"},
+    {src:"Claude 초안", en:"Your lawyer will explain how title insurance works.", ko:"title insurance가 어떤 보험인지는 변호사가 설명해 줄 거예요.", tip:"<b>TY</b>-tul in-<b>SHOOR</b>-unss · title의 가운데 t는 가볍게 굴려서"},
+    {src:"Claude 초안", en:"Don't forget to forward your mail to the new address.", ko:"우편물이 새 주소로 가게 신청하는 것 잊지 마세요.", tip:"<b>FOR</b>-werd · forward의 f는 윗니를 아랫입술에, w는 입술을 둥글게"},
+    {src:"Claude 초안", en:"The sellers will leave the house in broom-swept condition.", ko:"셀러가 짐을 빼고 바닥까지 쓸어 둔 상태로 집을 비워 줄 거예요.", tip:"<b>BROOM</b>-swept · broom의 r을 l로 하지 않기 (bloom처럼 들림)"},
+    {src:"Claude 초안", en:"We just have a few loose ends to tie up this week.", ko:"이번 주에 마무리할 자잘한 일이 몇 가지 남았어요.", tip:"<b>LOOSS</b> <b>ENDZ</b> · loose의 끝은 s 소리 (z로 하면 lose처럼 들림)"}
+  ],
+  words: [
+    {w:"bank draft", say:"<b>BANK</b> <b>DRAFT</b>", mean:"은행 보증 수표 — 은행이 지급을 보증하는 수표 (디파짓·잔금에 자주 씀)", src:"Claude 초안",
+      ex:[["Who should the bank draft be payable to?","bank draft 받는 사람은 누구로 할까요?"],["You can pick up a bank draft at your branch.","거래하시는 은행 지점에서 bank draft를 받으실 수 있어요."]]},
+    {w:"title insurance", say:"<b>TY</b>-tul in-<b>SHOOR</b>-unss", mean:"소유권 보험 — 집 소유권에 관련된 문제에 대비하는 보험", src:"Claude 초안",
+      ex:[["Ask your lawyer what the title insurance covers.","title insurance로 무엇이 보장되는지 변호사에게 물어보세요."],["Title insurance is different from home insurance.","소유권 보험은 주택 보험과 달라요."]]},
+    {w:"forward your mail", say:"<b>FOR</b>-werd yor <b>MAYL</b>", mean:"우편물이 새 주소로 가게 신청하다", src:"Claude 초안",
+      ex:[["You can ask the post office to forward your mail.","우체국에 우편물을 새 주소로 보내 달라고 신청할 수 있어요."],["Did the sellers forward their mail yet?","셀러가 우편물 주소 이전을 신청하셨나요?"]]},
+    {w:"broom-swept", say:"<b>BROOM</b>-swept", mean:"짐을 다 빼고 바닥을 쓸어 둔 (상태)", src:"Claude 초안",
+      ex:[["Please leave the garage broom-swept too.","차고도 비우고 바닥을 쓸어 놔 주세요."],["Broom-swept doesn't mean professionally cleaned.","바닥을 쓸어 둔다는 게 전문 청소를 했다는 뜻은 아니에요."]]},
+    {w:"loose ends", say:"<b>LOOSS</b> <b>ENDZ</b>", mean:"아직 마무리 안 된 자잘한 일들", src:"Claude 초안",
+      ex:[["Are there any loose ends on your side?","그쪽에 아직 마무리 안 된 일이 있나요?"],["Let's tie up the loose ends before the long weekend.","연휴 전에 남은 일들을 마무리해요."]]},
+    {w:"garage remote", say:"guh-<b>RAZH</b> ri-<b>MOHT</b>", mean:"차고 리모컨", src:"Claude 초안",
+      ex:[["How many garage remotes come with the house?","이 집에 차고 리모컨이 몇 개 딸려 오나요?"],["The garage remote needs a new battery.","차고 리모컨 건전지를 갈아야 해요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 클로징 전 남은 일 정리", src:"Claude 초안", other:"Alan", lines:[
+      ["Kay","Hi Alan, it's Kay. We close on Friday, so let's tie up the loose ends.","안녕하세요 앨런, Kay예요. 금요일이 클로징이니 남은 일들을 마무리해요."],
+      ["Alan","Good idea. What's on your list?","좋은 생각이에요. 어떤 게 남았어요?"],
+      ["Kay","At the final walkthrough, we saw some old paint cans in the garage.","마지막 방문 때 보니 차고에 오래된 페인트 통이 있었어요."],
+      ["Alan","Sorry about that. The sellers will take them away tomorrow.","죄송해요. 셀러가 내일 치울 거예요."],
+      ["Kay","Thanks. So the whole house will be broom-swept by Thursday night?","고마워요. 그럼 목요일 밤까지 집 전체를 비우고 쓸어 두시는 거죠?"],
+      ["Alan","Yes, that's the plan. Anything else?","네, 그럴 계획이에요. 또 있나요?"],
+      ["Kay","Just the garage remotes. We only saw one, so I want to avoid a mix-up.","차고 리모컨만요. 하나밖에 못 봐서 착오가 없었으면 해요."],
+      ["Alan","There are two. I'll ask them to leave both on the kitchen counter.","두 개예요. 둘 다 주방 조리대 위에 두시라고 할게요."],
+      ["Kay","Perfect. If anything comes up, just give me a heads-up.","좋아요. 무슨 일이 생기면 미리 알려 주세요."]]},
+    {name:"고객과 통화 — 클로징 주간에 할 일", src:"Claude 초안", other:"Rebecca", lines:[
+      ["Rebecca","Kay, we close on Friday, and I'm getting nervous!","Kay, 금요일이 클로징인데 점점 긴장돼요!"],
+      ["Kay","That's normal. Have you signed the closing documents?","다들 그러세요. 클로징 서류에는 서명하셨어요?"],
+      ["Rebecca","Yes, yesterday. The lawyer also asked for a bank draft.","네, 어제요. 변호사가 bank draft도 달라고 했어요."],
+      ["Kay","Call the office to confirm the amount before you go to the bank.","은행에 가시기 전에 사무실에 전화해서 금액을 확인하세요."],
+      ["Rebecca","Okay. What if I get an email with new payment instructions?","알겠어요. 돈 보내는 방법이 바뀌었다는 메일이 오면요?"],
+      ["Kay","Don't send anything. Call your lawyer first, using a number you already have.","아무것도 보내지 마세요. 이미 알고 계신 번호로 변호사에게 먼저 전화하세요."],
+      ["Rebecca","Good to know. Am I forgetting anything else?","알아 두면 좋겠네요. 제가 또 잊은 게 있을까요?"],
+      ["Kay","Forward your mail, and make sure your utilities start on Friday.","우편물 주소를 옮기시고, 공과금 계정이 금요일부터 시작되는지 확인하세요."],
+      ["Rebecca","I'll do both tonight. When will you have the keys?","오늘 밤 둘 다 할게요. 열쇠는 언제 받으세요?"],
+      ["Kay","Probably in the afternoon. I'll call you as soon as the lawyers are done.","아마 오후일 거예요. 변호사들 일이 끝나는 대로 전화드릴게요."]]}
+  ]
+},
+{
   date: "2027-01-03",
   title: "조건 — 살던 집 매매 조건·업자 견적·조건 충족 통지서",
   sentences: [
