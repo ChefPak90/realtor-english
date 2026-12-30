@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-05",
+  title: "렌트 — 반려동물·집 안 세탁기·재계약과 이사 통보",
+  sentences: [
+    {src:"Claude 초안", en:"My client has a small dog. Is the building pet-friendly?", ko:"제 고객이 작은 개를 키워요. 반려동물을 키우기 괜찮은 건물인가요?", tip:"<b>PET</b>-frend-lee · friendly의 f를 p로 하지 않기"},
+    {src:"Claude 초안", en:"She's hoping to find a place with in-unit laundry.", ko:"집 안에 세탁기가 있는 곳을 찾고 싶어 하세요.", tip:"<b>LAWN</b>-dree · laundry의 l은 혀끝을 윗잇몸에, dr은 붙여서"},
+    {src:"Claude 초안", en:"The unit is vacant, so it's available immediately.", ko:"지금 비어 있는 집이라 바로 입주하실 수 있어요.", tip:"ih-<b>MEE</b>-dee-ut-lee · available의 v는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"Would your tenants like to renew the lease for another year?", ko:"세입자분들이 리스를 1년 더 재계약하고 싶어 하시나요?", tip:"ri-<b>NOO</b> · renew의 r은 혀를 입천장에 대지 않기"},
+    {src:"Claude 초안", en:"Please talk to me before you give notice to your landlord.", ko:"집주인에게 나가겠다고 통보하시기 전에 저와 먼저 얘기해요.", tip:"give <b>NOH</b>-tiss · give의 v는 윗니를 아랫입술에 대고 짧게"}
+  ],
+  words: [
+    {w:"pet-friendly", say:"<b>PET</b>-<b>FREND</b>-lee", mean:"반려동물을 반기는, 함께 살기 좋은 (집·건물)", src:"Claude 초안",
+      ex:[["We're looking for a pet-friendly building near a park.","공원 근처에 반려동물과 살기 좋은 건물을 찾고 있어요."],["The listing says it's pet-friendly, but let me double-check.","리스팅에는 반려동물이 괜찮다고 나와 있는데 다시 확인해 볼게요."]]},
+    {w:"in-unit laundry", say:"<b>IN</b>-yoo-nit <b>LAWN</b>-dree", mean:"집 안 세탁 시설 — 공용 세탁실이 아니라 유닛 안에 세탁기·건조기가 있는 것", src:"Claude 초안",
+      ex:[["Does it have in-unit laundry, or is there a shared laundry room?","집 안에 세탁기가 있나요, 아니면 공용 세탁실을 쓰나요?"],["In-unit laundry is a must for this family.","이 가족에게는 집 안 세탁기가 꼭 필요해요."]]},
+    {w:"available immediately", say:"uh-<b>VAY</b>-luh-bul ih-<b>MEE</b>-dee-ut-lee", mean:"바로 입주할 수 있는 — 렌트 광고에 자주 나오는 말", src:"Claude 초안",
+      ex:[["Is the basement unit available immediately?","그 지하 유닛은 바로 입주할 수 있나요?"],["It's available immediately, but the landlord can wait a few weeks.","바로 입주할 수 있지만 집주인이 몇 주는 기다려 줄 수 있어요."]]},
+    {w:"renew the lease", say:"ri-<b>NOO</b> the <b>LEESS</b>", mean:"리스를 재계약하다, 계약 기간을 더 늘리다", src:"Claude 초안",
+      ex:[["The tenants want to renew the lease for one more year.","세입자가 1년 더 재계약하고 싶어 해요."],["Let's talk about your plans before you renew the lease.","재계약하시기 전에 앞으로의 계획을 얘기해 봐요."]]},
+    {w:"give notice", say:"give <b>NOH</b>-tiss", mean:"(집을 비우겠다고) 정식으로 미리 통보하다", src:"Claude 초안",
+      ex:[["Did the tenant give notice in writing?","세입자가 서면으로 통보했나요?"],["Check your lease before you give notice.","통보하시기 전에 리스 계약서를 확인하세요."]]},
+    {w:"wear and tear", say:"<b>WAIR</b> and <b>TAIR</b>", mean:"생활 마모 — 평범하게 살면서 자연스럽게 생기는 흠이나 낡음", src:"Claude 초안",
+      ex:[["The small marks on the wall look like normal wear and tear.","벽의 작은 자국들은 평범한 생활 마모로 보여요."],["The carpet shows some wear and tear, but it's clean.","카펫이 조금 닳았지만 깨끗해요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 렌트 리스팅 조건 묻기", src:"Claude 초안", other:"Amanda", lines:[
+      ["Kay","Hi Amanda, it's Kay. Is your rental on Pine Street still available?","안녕하세요 아만다, Kay예요. Pine Street 렌트 아직 나와 있나요?"],
+      ["Amanda","Yes, it is. It's vacant, so it's available immediately.","네, 있어요. 비어 있는 집이라 바로 입주할 수 있어요."],
+      ["Kay","Great. My client has an older cat. Is the building pet-friendly?","좋네요. 제 고객이 나이 든 고양이를 키워요. 반려동물이 괜찮은 건물인가요?"],
+      ["Amanda","Yes, lots of people there have pets. I'll let the landlord know.","네, 거기 반려동물 키우는 분이 많아요. 집주인에게도 말해 둘게요."],
+      ["Kay","Thanks. Does the unit have in-unit laundry?","고마워요. 집 안에 세탁기가 있나요?"],
+      ["Amanda","It does. The washer and dryer are in the hall closet.","있어요. 세탁기와 건조기가 복도 벽장 안에 있어요."],
+      ["Kay","Perfect. I know it's short notice, but could you squeeze us in tonight?","좋아요. 급한 부탁인 건 아는데, 오늘 저녁에 저희를 끼워 넣어 주실 수 있어요?"],
+      ["Amanda","How about six thirty? Just buzz me when you get here.","6시 반 어때요? 도착하시면 인터폰을 눌러 주세요."],
+      ["Kay","That works. If she likes it, I'll send the rental application tomorrow.","좋아요. 고객이 마음에 들어 하면 내일 렌트 신청서를 보낼게요."]]},
+    {name:"세입자 고객과 통화 — 재계약할까, 이사할까", src:"Claude 초안", other:"Jenny", lines:[
+      ["Jenny","Kay, my landlord asked if I want to renew the lease.","Kay, 집주인이 재계약하고 싶은지 물어봤어요."],
+      ["Kay","Okay. Are you happy there, or are you still on the fence?","그렇군요. 지금 집이 마음에 드세요, 아니면 아직 망설여지세요?"],
+      ["Jenny","I like it, but I'd love a place with in-unit laundry.","좋긴 한데, 집 안에 세탁기가 있는 곳이면 정말 좋겠어요."],
+      ["Kay","Is that a deal breaker, or just nice to have?","그게 없으면 절대 안 되는 거예요, 아니면 있으면 좋은 정도예요?"],
+      ["Jenny","Just nice to have. Should I give notice now, to be safe?","있으면 좋은 정도예요. 혹시 모르니 지금 나간다고 통보할까요?"],
+      ["Kay","Not yet. Let's see what's out there first, and read your lease carefully.","아직은 하지 마세요. 먼저 어떤 집이 나와 있는지 보고, 리스 계약서도 꼼꼼히 읽어 봐요."],
+      ["Jenny","Good idea. I'm also worried about the marks on my floor.","좋은 생각이에요. 바닥에 난 자국도 걱정돼요."],
+      ["Kay","It may just be wear and tear. Do you have photos from your move-in inspection?","그냥 생활 마모일 수도 있어요. 입주 점검 때 찍은 사진이 있으세요?"],
+      ["Jenny","Yes, I took photos of every room.","네, 방마다 찍어 뒀어요."],
+      ["Kay","Great, keep those. I'll send you a few listings tonight.","좋아요, 잘 보관하세요. 오늘 밤 리스팅 몇 개를 보내드릴게요."]]}
+  ]
+},
+{
   date: "2027-01-04",
   title: "클로징 준비 — 잔금 준비·우편물 주소 변경·집 비우기",
   sentences: [
