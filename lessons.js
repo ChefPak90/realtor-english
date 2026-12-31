@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-06",
+  title: "콘도 — 건물 규칙·단기 임대·소음·전기차 충전기",
+  sentences: [
+    {src:"Claude 초안", en:"Do the condo rules allow barbecues on the balcony?", ko:"콘도 규칙상 발코니에서 바비큐를 해도 되나요?", tip:"<b>BAL</b>-kuh-nee · balcony의 l을 빼먹지 않기, 강세는 맨 앞 ('발코니'처럼 고르게 읽지 않기)"},
+    {src:"Claude 초안", en:"Does the building allow short-term rentals?", ko:"이 건물은 단기 임대를 허용하나요?", tip:"<b>SHORT</b>-turm <b>REN</b>-tulz · rentals의 r은 혀를 입천장에 대지 않기"},
+    {src:"Claude 초안", en:"The soundproofing is good, so you won't hear much from next door.", ko:"방음이 잘돼서 옆집 소리가 별로 안 들려요.", tip:"<b>SOWND</b>-proo-fing · proofing의 p와 f를 또렷이 구분하기"},
+    {src:"Claude 초안", en:"Can an EV charger be installed at this parking spot?", ko:"이 주차 자리에 전기차 충전기를 설치할 수 있나요?", tip:"ee-<b>VEE</b> <b>CHAR</b>-jer · EV의 V는 B가 아님 (윗니를 아랫입술에)"},
+    {src:"Claude 초안", en:"It's a well-managed building, and the lobby is always clean.", ko:"관리가 잘되는 건물이고 로비가 늘 깨끗해요.", tip:"<b>WEL</b>-<b>MAN</b>-ijd · managed의 끝 ed는 짧은 d 소리 ('매니지드' 네 박자 아님)"}
+  ],
+  words: [
+    {w:"condo rules", say:"<b>KON</b>-doh <b>ROOLZ</b>", mean:"콘도 규칙 — 반려동물·소음·발코니 사용 등 건물에서 지켜야 하는 규칙", src:"Claude 초안",
+      ex:[["Please read the condo rules before you move in.","입주하시기 전에 콘도 규칙을 읽어 보세요."],["Do the condo rules say anything about large dogs?","콘도 규칙에 큰 개에 대한 내용이 있나요?"]]},
+    {w:"short-term rental", say:"<b>SHORT</b>-turm <b>REN</b>-tul", mean:"단기 임대 — 며칠이나 몇 주씩 짧게 빌려주는 것", src:"Claude 초안",
+      ex:[["This building doesn't allow short-term rentals.","이 건물은 단기 임대를 허용하지 않아요."],["My buyer is worried about short-term rentals on the same floor.","제 바이어는 같은 층에 단기 임대가 있을까 봐 걱정해요."]]},
+    {w:"balcony", say:"<b>BAL</b>-kuh-nee", mean:"발코니", src:"Claude 초안",
+      ex:[["The balcony is big enough for a small table.","발코니가 작은 테이블을 놓을 만큼 넓어요."],["You can walk out to the balcony from the living room.","거실에서 발코니로 바로 나갈 수 있어요."]]},
+    {w:"soundproofing", say:"<b>SOWND</b>-proo-fing", mean:"방음 — 옆집·위층·바깥 소리를 막는 것", src:"Claude 초안",
+      ex:[["How's the soundproofing between the units?","유닛 사이 방음은 어때요?"],["Let's be quiet for a minute and check the soundproofing.","잠깐 조용히 하고 방음이 어떤지 확인해 봐요."]]},
+    {w:"EV charger", say:"ee-<b>VEE</b> <b>CHAR</b>-jer", mean:"전기차 충전기", src:"Claude 초안",
+      ex:[["The parking spot already has an EV charger.","주차 자리에 전기차 충전기가 이미 있어요."],["Ask property management about installing an EV charger.","전기차 충전기 설치는 관리사무소에 문의해 보세요."]]},
+    {w:"well-managed", say:"<b>WEL</b>-<b>MAN</b>-ijd", mean:"관리가 잘되는 (건물)", src:"Claude 초안",
+      ex:[["My clients want a well-managed building with a good reserve fund.","제 고객은 관리가 잘되고 수선 적립금이 넉넉한 건물을 원해요."],["The hallways are spotless, so it looks well-managed.","복도가 아주 깨끗한 걸 보니 관리가 잘되는 것 같아요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 콘도 규칙과 충전기 묻기", src:"Claude 초안", other:"Sandra", lines:[
+      ["Kay","Hi Sandra, it's Kay. I have a few questions about your condo listing.","안녕하세요 산드라, Kay예요. 콘도 리스팅에 대해 몇 가지 여쭤볼게요."],
+      ["Sandra","Sure, Kay. What would you like to know?","네, Kay. 뭐가 궁금하세요?"],
+      ["Kay","My buyer drives an electric car. Is there an EV charger at the parking spot?","제 바이어가 전기차를 타요. 주차 자리에 전기차 충전기가 있나요?"],
+      ["Sandra","Not at that spot, but there are two shared chargers in visitor parking.","그 자리에는 없지만 방문자 주차장에 공용 충전기가 두 대 있어요."],
+      ["Kay","Okay. That may not be a deal breaker. Could the owner install one?","알겠어요. 그것 때문에 안 사지는 않을 것 같아요. 소유주가 설치할 수도 있나요?"],
+      ["Sandra","You'd have to ask property management. I'll send you their email.","관리사무소에 물어보셔야 해요. 메일 주소를 보내드릴게요."],
+      ["Kay","Thanks. Does the building allow short-term rentals?","고마워요. 이 건물은 단기 임대를 허용하나요?"],
+      ["Sandra","I don't believe so, but please check the condo rules.","제가 알기로는 안 되는데, 콘도 규칙을 확인해 보세요."],
+      ["Kay","Will do. We'll also have a lawyer review the status certificate.","그럴게요. status certificate도 변호사에게 검토를 맡길 거예요."]]},
+    {name:"쇼잉 — 바이어와 소음·발코니 확인하기", src:"Claude 초안", other:"Greg", lines:[
+      ["Greg","I like this unit, but I work from home. Is it noisy?","이 유닛은 마음에 드는데, 제가 집에서 일해요. 시끄러울까요?"],
+      ["Kay","Let's close the windows and listen for a minute.","창문을 닫고 잠깐 들어 봐요."],
+      ["Greg","It's pretty quiet. I can't hear the neighbours at all.","꽤 조용하네요. 이웃 소리가 전혀 안 들려요."],
+      ["Kay","The soundproofing seems good, but let's come back during rush hour.","방음이 좋은 것 같은데, 출퇴근 시간에 다시 와 봐요."],
+      ["Greg","Good idea. Can I put a barbecue on the balcony?","좋은 생각이에요. 발코니에 바비큐 그릴을 놓아도 돼요?"],
+      ["Kay","I'm not sure. I'll check the condo rules and get back to you.","확실하지 않아요. 콘도 규칙을 확인하고 다시 알려 드릴게요."],
+      ["Greg","Thanks. Does the building seem well-managed to you?","고마워요. 보시기에 관리가 잘되는 건물 같아요?"],
+      ["Kay","The lobby and hallways look great. I didn't see any red flags today.","로비와 복도는 아주 좋아 보여요. 오늘 본 데서는 위험 신호가 없었어요."],
+      ["Greg","Great. What should we do next?","좋네요. 다음엔 뭘 할까요?"],
+      ["Kay","I'll ask about special assessments and book a second showing.","특별 부과금이 있는지 물어보고 두 번째 쇼잉을 잡을게요."]]}
+  ]
+},
+{
   date: "2027-01-05",
   title: "렌트 — 반려동물·집 안 세탁기·재계약과 이사 통보",
   sentences: [
