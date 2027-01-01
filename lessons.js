@@ -3,6 +3,54 @@
 //      "Claude 초안" = 이번에 새로 쓴 내용 (박셰프 확인 전)
 window.LESSONS = [
 {
+  date: "2027-01-07",
+  title: "리스팅 상담 — 가격 조정·간단한 손질·쇼잉 기간 집 관리",
+  sentences: [
+    {src:"Claude 초안", en:"If the home is overpriced, buyers may skip it.", ko:"가격이 너무 높으면 바이어들이 그냥 지나칠 수 있어요.", tip:"oh-ver-<b>PRYST</b> · overpriced의 v는 B가 아님, 끝 ed는 t 소리"},
+    {src:"Claude 초안", en:"Let's talk about a price adjustment if we don't get any offers.", ko:"오퍼가 안 들어오면 가격 조정을 이야기해 봐요.", tip:"uh-<b>JUST</b>-ment · adjustment의 d는 소리 안 남"},
+    {src:"Claude 초안", en:"A few paint touch-ups will make a big difference.", ko:"페인트를 몇 군데만 손봐도 확 달라 보일 거예요.", tip:"<b>TUCH</b>-ups · touch-ups는 '터첩스'처럼 이어서"},
+    {src:"Claude 초안", en:"Please try to keep the house show-ready for the first two weeks.", ko:"처음 2주 동안은 언제든 보여 줄 수 있게 집을 정돈해 주세요.", tip:"<b>SHOH</b>-<b>RED</b>-ee · ready의 r은 혀를 입천장에 대지 않기"},
+    {src:"Claude 초안", en:"Your listing will go live on Thursday morning.", ko:"리스팅은 목요일 아침에 올라갈 거예요.", tip:"goh <b>LYVE</b> · 여기서 live는 '리브'가 아니라 '라이브', 끝은 v 소리"}
+  ],
+  words: [
+    {w:"overpriced", say:"oh-ver-<b>PRYST</b>", mean:"(시세보다) 가격이 너무 높은", src:"Claude 초안",
+      ex:[["My buyers feel the house is a little overpriced.","제 바이어는 그 집 가격이 좀 높다고 느껴요."],["An overpriced home can sit on the market for a long time.","가격이 너무 높은 집은 시장에 오래 남아 있을 수 있어요."]]},
+    {w:"price adjustment", say:"<b>PRYSS</b> uh-<b>JUST</b>-ment", mean:"가격 조정 — 리스팅 가격을 바꾸는 것 (보통 내린다는 말을 부드럽게 할 때 씀)", src:"Claude 초안",
+      ex:[["The sellers agreed to a price adjustment this morning.","셀러가 오늘 아침 가격 조정에 동의했어요."],["We had more showings after the price adjustment.","가격을 조정한 뒤에 쇼잉이 늘었어요."]]},
+    {w:"touch-ups", say:"<b>TUCH</b>-ups", mean:"간단한 손질 — 페인트 벗겨진 곳처럼 작은 흠을 고치는 것", src:"Claude 초안",
+      ex:[["The hallway needs a few touch-ups before the photos.","사진 찍기 전에 복도를 몇 군데 손봐야 해요."],["I know a painter who does small touch-ups.","작은 손질도 해 주는 페인트 기사를 알아요."]]},
+    {w:"show-ready", say:"<b>SHOH</b>-<b>RED</b>-ee", mean:"언제든 집을 보여 줄 수 있게 정돈된", src:"Claude 초안",
+      ex:[["Is the house show-ready for tomorrow?","내일 바로 보여 줄 수 있게 집이 정돈돼 있나요?"],["It's hard to stay show-ready with young kids.","어린아이들이 있으면 늘 정돈해 두기가 쉽지 않죠."]]},
+    {w:"go live", say:"goh <b>LYVE</b>", mean:"(리스팅이) 시스템에 올라가 공개되다", src:"Claude 초안",
+      ex:[["When does your new listing go live?","새 리스팅은 언제 올라가요?"],["We can go live as soon as the photos are ready.","사진만 준비되면 바로 올릴 수 있어요."]]},
+    {w:"net proceeds", say:"<b>NET</b> <b>PROH</b>-seedz", mean:"순수령액 — 모기지와 비용을 다 빼고 셀러 손에 남는 돈", src:"Claude 초안",
+      ex:[["Your lawyer can confirm your net proceeds before closing.","클로징 전에 변호사가 순수령액을 확인해 줄 수 있어요."],["They'll use the net proceeds to buy a smaller home.","그분들은 순수령액으로 더 작은 집을 살 거예요."]]}
+  ],
+  dialogues: [
+    {name:"상대 리얼터와 통화 — 내 리스팅 쇼잉 의견 듣기", src:"Claude 초안", other:"Scott", lines:[
+      ["Kay","Hi Scott, it's Kay. Thanks for showing my listing yesterday. Any feedback?","안녕하세요 스콧, Kay예요. 어제 제 리스팅을 보여 주셔서 고마워요. 의견 있으세요?"],
+      ["Scott","My buyers liked the layout, but they feel it's a bit overpriced.","바이어가 구조는 좋아했는데 가격이 좀 높다고 느껴요."],
+      ["Kay","Thanks for being honest. Which comparables are they looking at?","솔직하게 말씀해 주셔서 고마워요. 어떤 비교 매물을 보고 계세요?"],
+      ["Scott","Two homes on the next street. Both sold last month.","바로 옆길에 있는 두 집이요. 둘 다 지난달에 팔렸어요."],
+      ["Kay","I know those two. Neither one has a finished basement.","그 두 집 알아요. 둘 다 지하가 마감돼 있지 않아요."],
+      ["Scott","That's a fair point. Is the seller planning a price adjustment?","맞는 말씀이네요. 셀러가 가격을 조정할 계획이 있나요?"],
+      ["Kay","I can't speak to that, but I'd be happy to present an offer.","그건 제가 말씀드릴 수 없지만, 오퍼를 주시면 기꺼이 전달할게요."],
+      ["Scott","Okay. Let me talk to my buyers again tonight.","알겠어요. 오늘 밤 바이어와 다시 얘기해 볼게요."],
+      ["Kay","Great. I'll email you the feature sheet with all the upgrades.","좋아요. 업그레이드 내용이 다 있는 집 소개지를 메일로 보낼게요."]]},
+    {name:"셀러 상담 — 리스팅 올리기 전 마지막 준비", src:"Claude 초안", other:"Martha", lines:[
+      ["Martha","Kay, when will our listing go live?","Kay, 저희 리스팅은 언제 올라가요?"],
+      ["Kay","Thursday morning, if the touch-ups are done by Tuesday.","화요일까지 손질이 끝나면 목요일 아침이요."],
+      ["Martha","The painter is coming on Monday. What else should we do?","페인트 기사가 월요일에 와요. 또 뭘 해야 해요?"],
+      ["Kay","Try to keep the house show-ready. Some requests come on short notice.","언제든 보여 줄 수 있게 정돈해 두세요. 급하게 들어오는 요청도 있거든요."],
+      ["Martha","That's hard with two kids, but we'll try.","아이가 둘이라 쉽지 않지만 해 볼게요."],
+      ["Kay","Just do your best. A basket for the toys really helps.","하실 수 있는 만큼만 하세요. 장난감 담을 바구니 하나만 있어도 큰 도움이 돼요."],
+      ["Martha","Good tip. What if we don't get any offers?","좋은 방법이네요. 오퍼가 하나도 안 들어오면요?"],
+      ["Kay","We'll go over the feedback together, then decide on a price adjustment.","쇼잉 의견을 같이 살펴본 다음에 가격 조정을 할지 정해요."],
+      ["Martha","Okay. And how much will we have left after everything?","알겠어요. 다 빼고 나면 저희에게 얼마가 남을까요?"],
+      ["Kay","I'll prepare an estimate. Your lawyer can confirm the net proceeds before closing.","제가 대략 계산해 드릴게요. 순수령액은 클로징 전에 변호사가 확인해 줄 수 있어요."]]}
+  ]
+},
+{
   date: "2027-01-06",
   title: "콘도 — 건물 규칙·단기 임대·소음·전기차 충전기",
   sentences: [
